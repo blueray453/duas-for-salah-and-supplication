@@ -1,0 +1,2573 @@
+{
+ "meta": {
+  "title": "Duas for Salah and Supplication",
+  "subtitle": "",
+  "tagline": "Work in progress",
+  "running_title": "Duas for Salah and Supplication",
+  "org": "github.com/blueray453/duas-for-salah-and-supplication",
+  "lang": "en"
+ },
+ "languages": [
+  "en",
+  "bn"
+ ],
+ "sources": {
+  "AAM": "Al-Adab Al-Mufrad",
+  "BM": "Bulugh al-Maram",
+  "HM": "Hisn al-Muslim",
+  "JT": "Jami` at-Tirmidhi",
+  "MA": "Musnad Ahmad",
+  "MAM": "Mishkat al-Masabih",
+  "RAS": "Riyad as-Salihin",
+  "SAB": "Sahih al-Bukhari",
+  "SAN": "Sunan an-Nasa'i",
+  "SD": "Sunan Abi Dawud",
+  "SIM": "Sunan Ibn Majah",
+  "SM": "Sahih Muslim"
+ },
+ "about": {
+  "heading": "About this book",
+  "text": "This is a work in progress. Disclaimer: I am not an Islamic scholar. If you find any mistakes in the book, or want to include a dua that is not mentioned here, please open an issue at:",
+  "links": [
+   {
+    "label": "GitHub",
+    "url": "https://github.com/blueray453/duas-for-salah-and-supplication"
+   }
+  ]
+ },
+ "duas": [
+  {
+   "id": "d001",
+   "section": "Praise Allah Quran",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "1:1",
+     "1:2",
+     "1:3",
+     "1:4"
+    ],
+    "match": "fragment"
+   },
+   "lines": 3
+  },
+  {
+   "id": "d002",
+   "section": "Praise Allah Quran",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "3:26",
+     "3:27"
+    ],
+    "match": "full"
+   },
+   "lines": 2
+  },
+  {
+   "id": "d003",
+   "section": "Praise Allah Quran",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "6:1"
+    ],
+    "match": "full"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d004",
+   "section": "Praise Allah Quran",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "7:43"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d005",
+   "section": "Praise Allah Quran",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "17:111"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d006",
+   "section": "Praise Allah Quran",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "18:1"
+    ],
+    "match": "full"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d007",
+   "section": "Praise Allah Quran",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "18:39"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d008",
+   "section": "Praise Allah Quran",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "27:59"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d009",
+   "section": "Praise Allah Quran",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "34:1"
+    ],
+    "match": "full"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d010",
+   "section": "Praise Allah Quran",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "35:1"
+    ],
+    "match": "mismatch"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d011",
+   "section": "Praise Allah Quran",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "59:22",
+     "59:23",
+     "59:24"
+    ],
+    "match": "full"
+   },
+   "lines": 3
+  },
+  {
+   "id": "d012",
+   "section": "Praise Allah Hadith",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 4
+  },
+  {
+   "id": "d013",
+   "section": "Praise Allah Hadith",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 5
+  },
+  {
+   "id": "d014",
+   "section": "Praise Allah Hadith",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d015",
+   "section": "Praise Allah Hadith",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d016",
+   "section": "Praise Allah Hadith",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d017",
+   "section": "Praise Allah Hadith",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d018",
+   "section": "Praise Allah Hadith",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d019",
+   "section": "Praise Allah Hadith",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d020",
+   "section": "Praise Allah Hadith",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d021",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "2:32"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d022",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "2:127"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d023",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "2:128"
+    ],
+    "match": "full"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d024",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "2:201"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d025",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "2:250"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d026",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "2:286"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d027",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "3:8"
+    ],
+    "match": "full"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d028",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "3:16"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d029",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "3:147"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d030",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "3:191",
+     "3:192",
+     "3:193",
+     "3:194"
+    ],
+    "match": "fragment"
+   },
+   "lines": 4
+  },
+  {
+   "id": "d031",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "4:75"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d032",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "5:83"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d033",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "7:23"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d034",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "7:47"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d035",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "7:89"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d036",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "7:126"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d037",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "10:85",
+     "10:86"
+    ],
+    "match": "fragment"
+   },
+   "lines": 2
+  },
+  {
+   "id": "d038",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "14:38"
+    ],
+    "match": "full"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d039",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "14:40"
+    ],
+    "match": "full"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d040",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "14:41"
+    ],
+    "match": "full"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d041",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "17:24"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d042",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "18:10"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d043",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "20:114"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d044",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "21:83"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d045",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "21:87"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d046",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "23:109"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d047",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "23:118"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d048",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "25:65",
+     "25:66"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d049",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "25:74"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d050",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "28:24"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d051",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "35:34"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d052",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "46:15"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d053",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "59:10"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d054",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "60:4",
+     "60:5"
+    ],
+    "match": "fragment"
+   },
+   "lines": 2
+  },
+  {
+   "id": "d055",
+   "section": "40 Rabbana",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "66:8"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d056",
+   "section": "Salah",
+   "subsection": "What to say after the Takbir",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "heading_notes": [
+    {
+     "level": 2,
+     "text": "When someone asked the Prophet (blessings and peace of Allah be upon him) what he should say [in the opening supplication], he only told him of one supplication. This indicates that it is not prescribed to combine different types thereof.\"(Fatawa Ibn ‘Uthaymin 13/122). The Sunnah is to vary the opening supplication. The Prophet (blessings and peace of Allah be upon him) did not combine them.",
+     "lang": "en"
+    }
+   ],
+   "lines": 3
+  },
+  {
+   "id": "d057",
+   "section": "Salah",
+   "subsection": "What to say after the Takbir",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d058",
+   "section": "Salah",
+   "subsection": "What to say after the Takbir",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 9
+  },
+  {
+   "id": "d059",
+   "section": "Salah",
+   "subsection": "What to say after the Takbir",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d060",
+   "section": "Salah",
+   "subsection": "What to say after the Takbir",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d061",
+   "section": "Salah",
+   "subsection": "What to say after the Takbir",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d062",
+   "section": "Salah",
+   "subsection": "Invocation in Bowing and Prostrations",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 2
+  },
+  {
+   "id": "d063",
+   "section": "Salah",
+   "subsection": "Invocation in Bowing and Prostrations",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d064",
+   "section": "Salah",
+   "subsection": "Invocation in Bowing and Prostrations",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 3
+  },
+  {
+   "id": "d065",
+   "section": "Salah",
+   "subsection": "Invocation in Bowing and Prostrations",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d066",
+   "section": "Salah",
+   "subsection": "Invocation in Bowing",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "heading_notes": [
+    {
+     "level": 2,
+     "text": "The Muslim should preserve these Sunnahs that have been narrated from the Messenger (peace and blessings of Allaah be upon him), so he should say one of them sometimes and another of them sometimes. And he may combine all these adhkaar in one bowing.",
+     "lang": "en"
+    }
+   ],
+   "lines": 1
+  },
+  {
+   "id": "d067",
+   "section": "Salah",
+   "subsection": "Raise Head from Bowing",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d068",
+   "section": "Salah",
+   "subsection": "Raise Head from Bowing",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 10
+  },
+  {
+   "id": "d069",
+   "section": "Salah",
+   "subsection": "Raise Head from Bowing",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d070",
+   "section": "Salah",
+   "subsection": "Invocation in Prostrations",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "heading_notes": [
+    {
+     "level": 2,
+     "text": "Making the last prostration of the prayer lengthy for the purpose of offering supplication is not Sunnah; rather it is contrary to the Sunnah.",
+     "lang": "en"
+    }
+   ],
+   "lines": 3
+  },
+  {
+   "id": "d071",
+   "section": "Salah",
+   "subsection": "Invocation in Prostrations",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d072",
+   "section": "Salah",
+   "subsection": "Invocation in Prostrations",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 10
+  },
+  {
+   "id": "d073",
+   "section": "Salah",
+   "subsection": "Invocation in Prostrations",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d074",
+   "section": "Salah",
+   "subsection": "Invocation in Prostrations",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 12
+  },
+  {
+   "id": "d075",
+   "section": "Salah",
+   "subsection": "Invocation in Prostrations",
+   "subsubsection": "Sujud al-Tilawah",
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d076",
+   "section": "Salah",
+   "subsection": "Duas When sitting between two Sujood",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d077",
+   "section": "Salah",
+   "subsection": "Duas When sitting between two Sujood",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d078",
+   "section": "Salah",
+   "subsection": "Last Sitting",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d079",
+   "section": "Salah",
+   "subsection": "Last Sitting",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d080",
+   "section": "Salah",
+   "subsection": "Last Sitting",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d081",
+   "section": "Salah",
+   "subsection": "Last Sitting",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 23
+  },
+  {
+   "id": "d082",
+   "section": "Salah",
+   "subsection": "Last Sitting",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d083",
+   "section": "Salah",
+   "subsection": "Last Sitting",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 8
+  },
+  {
+   "id": "d084",
+   "section": "Salah",
+   "subsection": "Last Sitting",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 8
+  },
+  {
+   "id": "d085",
+   "section": "Salah",
+   "subsection": "Last Sitting",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 2
+  },
+  {
+   "id": "d086",
+   "section": "Salah",
+   "subsection": "Last Sitting",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 10
+  },
+  {
+   "id": "d087",
+   "section": "Salah",
+   "subsection": "Last Sitting",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d088",
+   "section": "Salah",
+   "subsection": "Dua e Qunoot",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "heading_notes": [
+    {
+     "level": 2,
+     "text": "The worshipper should raise his hands to chest height and no more , because this du'a is not a du'a of supplication in which a person needs to raise his hands high. Rather it is a du'a of hope in which a person holds out his palms towards heaven… The apparent meaning of the scholar’s words is that the worshipper should hold his hands close together like a beggar who asks someone else to give him something.",
+     "lang": "en"
+    }
+   ],
+   "lines": 14
+  },
+  {
+   "id": "d089",
+   "section": "Salah",
+   "subsection": "Dua e Qunoot",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d090",
+   "section": "Salah",
+   "subsection": "Qunoot - e - Naazilah",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d091",
+   "section": "Salah",
+   "subsection": "Qunoot - e - Naazilah",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d092",
+   "section": "Salah",
+   "subsection": "Qunoot - e - Naazilah",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 9
+  },
+  {
+   "id": "d093",
+   "section": "Salah",
+   "subsection": "After Taslim",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d094",
+   "section": "Salah",
+   "subsection": "After Taslim",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d095",
+   "section": "Salah",
+   "subsection": "After Taslim",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d096",
+   "section": "Salah",
+   "subsection": "After Taslim",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d097",
+   "section": "Salah",
+   "subsection": "After Taslim",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d098",
+   "section": "Salah",
+   "subsection": "After Taslim",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "quran": {
+    "keys": [
+     "37:180",
+     "37:181",
+     "37:182"
+    ],
+    "match": "mismatch"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d099",
+   "section": "Salah",
+   "subsection": "After Taslim",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d100",
+   "section": "Salah",
+   "subsection": "After Taslim",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d101",
+   "section": "Salah",
+   "subsection": "After Taslim",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d102",
+   "section": "Regular Amal",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d103",
+   "section": "Regular Amal",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d104",
+   "section": "Regular Amal",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 3
+  },
+  {
+   "id": "d105",
+   "section": "Regular Amal",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d106",
+   "section": "Regular Amal",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d107",
+   "section": "Regular Amal",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 2
+  },
+  {
+   "id": "d108",
+   "section": "Regular Amal",
+   "subsection": "Protection (Pre)",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d109",
+   "section": "Regular Amal",
+   "subsection": "Protection (Pre)",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 3
+  },
+  {
+   "id": "d110",
+   "section": "Regular Amal",
+   "subsection": "Protection (Pre)",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 6
+  },
+  {
+   "id": "d111",
+   "section": "Regular Amal",
+   "subsection": "Protection (Pre)",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d112",
+   "section": "Regular Amal",
+   "subsection": "Protection (Pre)",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d113",
+   "section": "Regular Zikir",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d114",
+   "section": "Regular Zikir",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d115",
+   "section": "Regular Zikir",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d116",
+   "section": "Regular Zikir",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d117",
+   "section": "Regular Zikir",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d118",
+   "section": "Regular Zikir",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 2
+  },
+  {
+   "id": "d119",
+   "section": "Regular Zikir",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d120",
+   "section": "Regular Zikir",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d121",
+   "section": "Istighfar",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d122",
+   "section": "Istighfar",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 5
+  },
+  {
+   "id": "d123",
+   "section": "Istighfar",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 3
+  },
+  {
+   "id": "d124",
+   "section": "Istighfar",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 5
+  },
+  {
+   "id": "d125",
+   "section": "Istighfar",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d126",
+   "section": "Istiqamat, Shirk & Nifak",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d127",
+   "section": "Istiqamat, Shirk & Nifak",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d128",
+   "section": "Istiqamat, Shirk & Nifak",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d129",
+   "section": "Istiqamat, Shirk & Nifak",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d130",
+   "section": "Istiqamat, Shirk & Nifak",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d131",
+   "section": "Istiqamat, Shirk & Nifak",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d132",
+   "section": "Istiqamat, Shirk & Nifak",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d133",
+   "section": "Istiqamat, Shirk & Nifak",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "7:6"
+    ],
+    "match": "mismatch"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d134",
+   "section": "Istiqamat, Shirk & Nifak",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d135",
+   "section": "Love",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 5
+  },
+  {
+   "id": "d136",
+   "section": "Love",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 3
+  },
+  {
+   "id": "d137",
+   "section": "Knowledge",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d138",
+   "section": "Knowledge",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d139",
+   "section": "Knowledge",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d140",
+   "section": "Knowledge",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d141",
+   "section": "Knowledge",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d142",
+   "section": "Knowledge",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d143",
+   "section": "Ism-Azam",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d144",
+   "section": "Ism-Azam",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d145",
+   "section": "Ism-Azam",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d146",
+   "section": "Ism-Azam",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 6
+  },
+  {
+   "id": "d147",
+   "section": "Ism-Azam",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d148",
+   "section": "Ism-Azam",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d149",
+   "section": "Ism-Azam",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d150",
+   "section": "Umrah",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d151",
+   "section": "Umrah",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d152",
+   "section": "Going to Jihad",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d153",
+   "section": "Going to Jihad",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d154",
+   "section": "When Under Surprise Attack",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d155",
+   "section": "When Enemy Retreat in Jihad",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d156",
+   "section": "Returning from Jihad",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d157",
+   "section": "After Tragedy",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d158",
+   "section": "After Tragedy",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d159",
+   "section": "After Tragedy",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d160",
+   "section": "Poverty",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d161",
+   "section": "Poverty",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d162",
+   "section": "Poverty",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d163",
+   "section": "Poverty",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 8
+  },
+  {
+   "id": "d164",
+   "section": "Poverty",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 3
+  },
+  {
+   "id": "d165",
+   "section": "Poverty",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 4
+  },
+  {
+   "id": "d166",
+   "section": "Poverty",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d167",
+   "section": "Wealth",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d168",
+   "section": "Health",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d169",
+   "section": "Health",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d170",
+   "section": "Health",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d171",
+   "section": "Health",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d172",
+   "section": "Distress",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "heading_notes": [
+    {
+     "level": 1,
+     "text": "We feel distress when we *perceive a situation as a threat and feel we cannot cope with the pressure*, which can stem from events like job loss, financial difficulties, relationship problems, trauma, or a physical or mental health condition. Distress can also be a prolonged, overwhelming version of stress that disrupts our daily life, leading to feelings of being overwhelmed, anxious, sad, or hopeless.",
+     "lang": "en"
+    }
+   ],
+   "lines": 1
+  },
+  {
+   "id": "d173",
+   "section": "Distress",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d174",
+   "section": "Distress",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d175",
+   "section": "Distress",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d176",
+   "section": "Fear",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d177",
+   "section": "Fear",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d178",
+   "section": "Fear",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 3
+  },
+  {
+   "id": "d179",
+   "section": "Ruqya (For Self)",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "heading_notes": [
+    {
+     "level": 1,
+     "text": "These verses may be read over water or oil. Part of it should be used for Ghusl (ritual bathing), and the other part should be drunk. You may rub your body with the oil. You should repeat this until you are cured.",
+     "lang": "en"
+    },
+    {
+     "level": 1,
+     "text": "The Use of Zam-Zam Water",
+     "lang": "en"
+    },
+    {
+     "level": 1,
+     "text": "According to Sahih Muslim 389c, Say Azan",
+     "lang": "en"
+    }
+   ],
+   "lines": 1
+  },
+  {
+   "id": "d180",
+   "section": "Ruqya (For Self)",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d181",
+   "section": "Ruqya (For Self)",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d182",
+   "section": "Ruqya (For Self)",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d183",
+   "section": "Ruqya (For Self)",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d184",
+   "section": "Ruqya (For Others)",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d185",
+   "section": "Ruqya (For Others)",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d186",
+   "section": "Dua Memorize (Important)",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 5
+  },
+  {
+   "id": "d187",
+   "section": "Dua Memorize (Important)",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d188",
+   "section": "Dua Memorize (Important)",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 6
+  },
+  {
+   "id": "d189",
+   "section": "Dua Memorize (Important)",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 7
+  },
+  {
+   "id": "d190",
+   "section": "Dua Memorize (Important)",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d191",
+   "section": "Dua Memorize (Important)",
+   "subsection": "Children (Protection)",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d192",
+   "section": "Dua Memorize (Important)",
+   "subsection": "Istikhara",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "heading_notes": [
+    {
+     "level": 2,
+     "text": "it is probably sufficient to be thinking of the matter whilst making this du’a. Mention it or think about it after اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأَمْرَ",
+     "lang": "en"
+    }
+   ],
+   "lines": 2
+  },
+  {
+   "id": "d193",
+   "section": "Masnoon Dua",
+   "subsection": "Going to Masjid",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d194",
+   "section": "Masnoon Dua",
+   "subsection": "Entering Masjid",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d195",
+   "section": "Masnoon Dua",
+   "subsection": "Exiting Masjid",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d196",
+   "section": "Masnoon Dua",
+   "subsection": "Exiting Masjid",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d197",
+   "section": "Masnoon Dua",
+   "subsection": "Azan",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 5
+  },
+  {
+   "id": "d198",
+   "section": "Masnoon Dua",
+   "subsection": "Azan",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d199",
+   "section": "Masnoon Dua",
+   "subsection": "Eating",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d200",
+   "section": "Masnoon Dua",
+   "subsection": "Eating",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d201",
+   "section": "Masnoon Dua",
+   "subsection": "Eating",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 2
+  },
+  {
+   "id": "d202",
+   "section": "Masnoon Dua",
+   "subsection": "Eating",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d203",
+   "section": "Masnoon Dua",
+   "subsection": "Eating",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 2
+  },
+  {
+   "id": "d204",
+   "section": "Masnoon Dua",
+   "subsection": "Eating",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d205",
+   "section": "Masnoon Dua",
+   "subsection": "Eating",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d206",
+   "section": "Masnoon Dua",
+   "subsection": "Eating",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d207",
+   "section": "Masnoon Dua",
+   "subsection": "Eating",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d208",
+   "section": "Masnoon Dua",
+   "subsection": "Eating",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d209",
+   "section": "Masnoon Dua",
+   "subsection": "Going to Toilet",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 2
+  },
+  {
+   "id": "d210",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d211",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d212",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d213",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d214",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d215",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d216",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d217",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d218",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d219",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d220",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d221",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d222",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d223",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d224",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d225",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d226",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d227",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d228",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d229",
+   "section": "Masnoon Dua",
+   "subsection": "Sleeping",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d230",
+   "section": "Masnoon Dua",
+   "subsection": "Wake Up",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d231",
+   "section": "Masnoon Dua",
+   "subsection": "Wake Up",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 2
+  },
+  {
+   "id": "d232",
+   "section": "Masnoon Dua",
+   "subsection": "Wake Up At Night",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d233",
+   "section": "Masnoon Dua",
+   "subsection": "Wake Up At Night",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 8
+  },
+  {
+   "id": "d234",
+   "section": "Masnoon Dua",
+   "subsection": "Going Out of Home",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d235",
+   "section": "Masnoon Dua",
+   "subsection": "Going Out of Home",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d236",
+   "section": "Masnoon Dua",
+   "subsection": "Going Out of Home",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d237",
+   "section": "Masnoon Dua",
+   "subsection": "Going Out of Home",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d238",
+   "section": "Masnoon Dua",
+   "subsection": "Going Out of Home",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d239",
+   "section": "Masnoon Dua",
+   "subsection": "Going Out of Home",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d240",
+   "section": "Masnoon Dua",
+   "subsection": "Get in Vehicle",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "quran": {
+    "keys": [
+     "43:13",
+     "43:14"
+    ],
+    "match": "fragment"
+   },
+   "lines": 2
+  },
+  {
+   "id": "d241",
+   "section": "Masnoon Dua",
+   "subsection": "Return from Journey",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d242",
+   "section": "Masnoon Dua",
+   "subsection": "Return from Journey",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d243",
+   "section": "Masnoon Dua",
+   "subsection": "Saying Farewell (Valediction)",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d244",
+   "section": "Masnoon Dua",
+   "subsection": "Saying Farewell (Valediction)",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d245",
+   "section": "Masnoon Dua",
+   "subsection": "Saying Farewell (Valediction)",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d246",
+   "section": "Masnoon Dua",
+   "subsection": "Saying Farewell (Valediction)",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d247",
+   "section": "Masnoon Dua",
+   "subsection": "Majlish",
+   "subsubsection": null,
+   "source_type": "quran",
+   "quran": {
+    "keys": [
+     "37:180",
+     "37:181",
+     "37:182"
+    ],
+    "match": "full"
+   },
+   "lines": 3
+  },
+  {
+   "id": "d248",
+   "section": "Masnoon Dua",
+   "subsection": "Majlish",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d249",
+   "section": "Masnoon Dua",
+   "subsection": "Majlish",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d250",
+   "section": "Masnoon Dua",
+   "subsection": "Majlish",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 7
+  },
+  {
+   "id": "d251",
+   "section": "Masnoon Dua",
+   "subsection": "For Host",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d252",
+   "section": "Misc",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "quran",
+   "heading_notes": [
+    {
+     "level": 1,
+     "text": "it is permissible to offer supplications in a language other than Arabic in the prayer, for one whose language that is, especially if it is difficult for him to learn Arabic. He may offer supplication and ask for whatever he wishes of goodness in this world and the hereafter, and it is not stipulated that it should have been narrated in reports.",
+     "lang": "en"
+    }
+   ],
+   "quran": {
+    "keys": [
+     "76:9"
+    ],
+    "match": "fragment"
+   },
+   "lines": 1
+  },
+  {
+   "id": "d253",
+   "section": "Misc",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d254",
+   "section": "Misc",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d255",
+   "section": "Misc",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d256",
+   "section": "Misc",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d257",
+   "section": "Misc",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d258",
+   "section": "Misc",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d259",
+   "section": "Misc",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d260",
+   "section": "Misc",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d261",
+   "section": "Misc",
+   "subsection": null,
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d262",
+   "section": "Misc",
+   "subsection": "Dua For Muslim Ummah",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d263",
+   "section": "Misc",
+   "subsection": "Dua For Muslim Ummah",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 4
+  },
+  {
+   "id": "d264",
+   "section": "Misc",
+   "subsection": "Dua For Muslim Ummah",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  },
+  {
+   "id": "d265",
+   "section": "Misc",
+   "subsection": "Dua For Muslim Ummah",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 3
+  },
+  {
+   "id": "d266",
+   "section": "Misc",
+   "subsection": "Dua For Muslim Ummah",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 3
+  },
+  {
+   "id": "d267",
+   "section": "Misc",
+   "subsection": "Dua For Muslim Ummah",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 3
+  },
+  {
+   "id": "d268",
+   "section": "Misc",
+   "subsection": "Rain",
+   "subsubsection": null,
+   "source_type": "hadith",
+   "lines": 1
+  }
+ ]
+}
