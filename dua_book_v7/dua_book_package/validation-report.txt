@@ -1,6 +1,0 @@
-OK  every annotation key resolves to an Arabic item
-INFO  268 duas: 159 with word-by-word, 249 with English, 211 with Bangla translation
-TODO  19 duas without any English translation: d001, d004, d005, d007, d008, d010, d076, d077, d096, d097, d102, d108, d113, d114, d115, d116, d140, d209, d252
-CHECK 19 duas where the word rows do not match the Arabic text: d013, d056, d057, d058, d059, d060, d061, d067, d068, d070, d074, d081, d084, d086, d088, d090, d098, d256, d260
-INFO  Quran: 51 duas linked to verses (11 full verses, 37 fragments)
-CHECK 3 Quran duas whose Arabic is not inside the cited verse(s): d010, d098, d133
