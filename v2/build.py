@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Render layered data or JSON into a PDF with WeasyPrint.
 
-    python build.py                            # data/book.json -> output/book.pdf
+    python build.py                            # data/layers -> output/book.pdf
     python build.py --data data/layers         # layered data created from AsciiDoc
     python build.py --style bw                 # black & white print version
     python build.py --style both               # colour and black & white PDFs
@@ -212,8 +212,8 @@ def build_one(data, languages, grid, style, out, keep_html, layout="flow",
 
 def main():
     ap = argparse.ArgumentParser(description="Build the dua book PDF")
-    ap.add_argument("--data", default=str(ROOT / "data" / "book.json"),
-                    help="book data: a layers folder or .json file (default: data/book.json)")
+    ap.add_argument("--data", default=str(ROOT / "data" / "layers"),
+                    help="book data: a layers folder or .json file (default: data/layers; run adoc_to_json.py first)")
     ap.add_argument("--out", help="output PDF (default: output/book.pdf, or output/book-bw.pdf for --style bw)")
     ap.add_argument("--style", choices=["color", "bw", "both"], default="color",
                     help="color (default), bw = black & white print version, both = build both")
@@ -241,6 +241,7 @@ def main():
     args = ap.parse_args()
 
     data = load_data(args.data)
+    print(f"using data from {Path(args.data).resolve()}")
     languages = args.lang.split(",") if args.lang else data.get("languages", ["en"])
 
     styles = ["color", "bw"] if args.style == "both" else [args.style]

@@ -1,0 +1,4537 @@
+{
+ "d001": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "1:1-4"
+    ]
+   }
+  ]
+ },
+ "d002": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "3:26-27"
+    ]
+   }
+  ]
+ },
+ "d003": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "6:1"
+    ]
+   }
+  ]
+ },
+ "d004": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "7:43"
+    ]
+   }
+  ]
+ },
+ "d005": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "17:111"
+    ]
+   }
+  ]
+ },
+ "d006": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "18:1"
+    ]
+   }
+  ]
+ },
+ "d007": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "18:39"
+    ]
+   }
+  ]
+ },
+ "d008": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "27:59"
+    ]
+   }
+  ]
+ },
+ "d009": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "34:1"
+    ]
+   }
+  ]
+ },
+ "d010": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "35:1"
+    ]
+   }
+  ]
+ },
+ "d011": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "59:22-24"
+    ]
+   }
+  ]
+ },
+ "d012": {
+  "labels": [
+   {
+    "text": "Khutbah",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "1893"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "3278"
+    ]
+   },
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "868"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "2118"
+    ]
+   }
+  ]
+ },
+ "d013": {
+  "other": [
+   "Al-Mu’jamul-Awsat of Tabarani, Hadith: 9448"
+  ],
+  "comments": [
+   {
+    "text": "Hafiz Haythami (rahimahullah) said the narrators in this chain are authentic.",
+    "lang": "en"
+   }
+  ],
+  "links": [
+   "https://hadithanswers.com/a-beautiful-dua-of-a-bedouin/",
+   "https://www.muslimduas.com/daily-dhikr",
+   "https://shamela.ws/book/61/3219#p1",
+   "https://shamela.ws/book/28171/9858"
+  ]
+ },
+ "d014": {
+  "other": [
+   "Al Mu’jamul Kabir, Hadith: 13562"
+  ],
+  "comments": [
+   {
+    "text": "Imam Bayhaqi (rahimahullah) has stated that this Hadith is weak. However he then says that this narration has two (mawquf) supports. Hafiz Mundhiri (rahimahullah) has indicated towards its weakness and Hafiz Haythami (rahimahullah) has also declared the Hadith as weak.",
+    "lang": "en"
+   }
+  ],
+  "links": [
+   "https://hadithanswers.com/a-great-reward-for-saying-a-certain-hamd-praise-of-allah/"
+  ]
+ },
+ "d015": {
+  "labels": [
+   {
+    "text": "No Grade (Dhahabī)",
+    "lang": "en"
+   }
+  ],
+  "other": [
+   "Hākim 1920"
+  ],
+  "links": [
+   "https://hadithunlocked.com/hakim:1920"
+  ]
+ },
+ "d016": {
+  "labels": [
+   {
+    "text": "Weak",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3801"
+    ]
+   }
+  ],
+  "links": [
+   "https://hadithanswers.com/allah-personally-re-compensating-the-one-who-says-a-certain-hamd-praise-of-allah/"
+  ]
+ },
+ "d017": {
+  "sources": [
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "931"
+    ]
+   }
+  ]
+ },
+ "d018": {
+  "labels": [
+   {
+    "text": "Daif",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Musnad Ahmad",
+    "abbr": "MA",
+    "numbers": [
+     "23355"
+    ]
+   }
+  ],
+  "other": [
+   "Al-Ṭabarānī 1746"
+  ],
+  "links": [
+   "https://al-hadees.com/musnad-ahmed/23355",
+   "https://shamela.ws/book/13016/1906"
+  ]
+ },
+ "d019": {
+  "labels": [
+   {
+    "text": "Daif",
+    "lang": "en"
+   }
+  ],
+  "other": [
+   "The Hadith Book of Abu al-Faḍl al-Zuhri 307"
+  ],
+  "links": [
+   "https://shamela.ws/book/8227/298"
+  ]
+ },
+ "d020": {
+  "labels": [
+   {
+    "text": "No Grade",
+    "lang": "en"
+   }
+  ],
+  "other": [
+   "Al-Mustatir min Al-Ahadith As-Sahihah wa Dha'ifah 16",
+   "Shamela website (book 9307, page 84)"
+  ],
+  "links": [
+   "https://shamela.ws/book/9307/84"
+  ]
+ },
+ "d021": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "2:32"
+    ]
+   }
+  ]
+ },
+ "d022": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "2:127"
+    ]
+   }
+  ]
+ },
+ "d023": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "2:128"
+    ]
+   }
+  ]
+ },
+ "d024": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "2:201"
+    ]
+   }
+  ]
+ },
+ "d025": {
+  "labels": [
+   {
+    "text": "when they faced Jālūt and his troops",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "2:250"
+    ]
+   }
+  ]
+ },
+ "d026": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "2:286"
+    ]
+   }
+  ]
+ },
+ "d027": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "3:8"
+    ]
+   }
+  ]
+ },
+ "d028": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "3:16"
+    ]
+   }
+  ]
+ },
+ "d029": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "3:147"
+    ]
+   }
+  ]
+ },
+ "d030": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "3:191-194"
+    ]
+   }
+  ]
+ },
+ "d031": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "4:75"
+    ]
+   }
+  ]
+ },
+ "d032": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "5:83"
+    ]
+   }
+  ]
+ },
+ "d033": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "7:23"
+    ]
+   }
+  ]
+ },
+ "d034": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "7:47"
+    ]
+   }
+  ]
+ },
+ "d035": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "7:89"
+    ]
+   }
+  ]
+ },
+ "d036": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "7:126"
+    ]
+   }
+  ]
+ },
+ "d037": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "10:85-86"
+    ]
+   }
+  ]
+ },
+ "d038": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "14:38"
+    ]
+   }
+  ]
+ },
+ "d039": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "14:40"
+    ]
+   }
+  ]
+ },
+ "d040": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "14:41"
+    ]
+   }
+  ]
+ },
+ "d041": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "17:24"
+    ]
+   }
+  ]
+ },
+ "d042": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "18:10"
+    ]
+   }
+  ]
+ },
+ "d043": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "20:114"
+    ]
+   }
+  ]
+ },
+ "d044": {
+  "labels": [
+   {
+    "text": "In Distress",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "21:83"
+    ]
+   }
+  ]
+ },
+ "d045": {
+  "labels": [
+   {
+    "text": "the Man of the Whale",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "21:87"
+    ]
+   }
+  ]
+ },
+ "d046": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "23:109"
+    ]
+   }
+  ]
+ },
+ "d047": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "23:118"
+    ]
+   }
+  ]
+ },
+ "d048": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "25:65-66"
+    ]
+   }
+  ]
+ },
+ "d049": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "25:74"
+    ]
+   }
+  ]
+ },
+ "d050": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "28:24"
+    ]
+   }
+  ]
+ },
+ "d051": {
+  "labels": [
+   {
+    "text": "Praise",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "35:34"
+    ]
+   }
+  ]
+ },
+ "d052": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "46:15"
+    ]
+   }
+  ]
+ },
+ "d053": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "59:10"
+    ]
+   }
+  ]
+ },
+ "d054": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "60:4-5"
+    ]
+   }
+  ]
+ },
+ "d055": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "66:8"
+    ]
+   }
+  ]
+ },
+ "d056": {
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "744",
+     "598a-b"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "805"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "781"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "60",
+     "895"
+    ]
+   }
+  ],
+  "links": [
+   "https://islamqa.info/en/answers/225452/did-any-of-the-scholars-say-that-it-is-permissible-to-recite-two-of-the-opening-supplications-in-prayer"
+  ]
+ },
+ "d057": {
+  "sources": [
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "897"
+    ]
+   },
+   {
+    "name": "Mishkat al-Masabih",
+    "abbr": "MAM",
+    "numbers": [
+     "813"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3421",
+     "3422",
+     "3423"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "760"
+    ]
+   },
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "771a (Tahajjud)"
+    ]
+   }
+  ]
+ },
+ "d058": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "1355 (Tahajjud)"
+    ]
+   },
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "7499 (Tahajjud)"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3418 (Tahajjud)"
+    ]
+   },
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "769a (Tahajjud)"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "771 (Tahajjud)"
+    ]
+   }
+  ]
+ },
+ "d059": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "807"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "885",
+     "886"
+    ]
+   },
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "601"
+    ]
+   }
+  ]
+ },
+ "d060": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "1357 (Nafl Prayer)"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3420 (Nafl Prayer)"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1625 (Tahajjud)"
+    ]
+   }
+  ]
+ },
+ "d061": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "243",
+     "242 (Tahajjud)"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "899"
+    ]
+   }
+  ]
+ },
+ "d062": {
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "794",
+     "817",
+     "4293",
+     "4967",
+     "4968"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1122",
+     "1123",
+     "1047"
+    ]
+   },
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "484a"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "1356"
+    ]
+   }
+  ]
+ },
+ "d063": {
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "872"
+    ]
+   },
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "487a"
+    ]
+   },
+   {
+    "name": "Mishkat al-Masabih",
+    "abbr": "MAM",
+    "numbers": [
+     "872"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1048",
+     "1134"
+    ]
+   }
+  ]
+ },
+ "d064": {
+  "sources": [
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1131 (Tahajjud)"
+    ]
+   }
+  ]
+ },
+ "d065": {
+  "sources": [
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1049",
+     "1132 (Tahajjud)"
+    ]
+   },
+   {
+    "name": "Mishkat al-Masabih",
+    "abbr": "MAM",
+    "numbers": [
+     "882"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "873"
+    ]
+   }
+  ]
+ },
+ "d066": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3421"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1050",
+     "1051",
+     "1052 (Nafl Prayer)"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "760"
+    ]
+   },
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "771a (Tahajjud)"
+    ]
+   }
+  ],
+  "links": [
+   "https://islamqa.info/en/answers/39172/varying-and-combining-the-adhkaar-to-be-recited-when-bowing"
+  ]
+ },
+ "d067": {
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "799"
+    ]
+   }
+  ]
+ },
+ "d068": {
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "478a",
+     "771a (Tahajjud)"
+    ]
+   },
+   {
+    "name": "Mishkat al-Masabih",
+    "abbr": "MAM",
+    "numbers": [
+     "876"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1068"
+    ]
+   }
+  ]
+ },
+ "d069": {
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "477"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "847"
+    ]
+   }
+  ]
+ },
+ "d070": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3421"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "760"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "1054"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1126",
+     "1127",
+     "1128 (Tahajjud)"
+    ]
+   },
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "771a (Tahajjud)"
+    ]
+   }
+  ],
+  "links": [
+   "https://islamqa.info/en/answers/111889/making-the-last-prostration-of-the-prayer-lengthy-for-the-purpose-of-offering-supplication"
+  ]
+ },
+ "d071": {
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "483"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "878"
+    ]
+   }
+  ]
+ },
+ "d072": {
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "486 (Tahajjud)"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1130 (Tahajjud)",
+     "169 (Tahajjud)"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3841 (Tahajjud)"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "879 (Tahajjud)"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3493 (Tahajjud)"
+    ]
+   }
+  ]
+ },
+ "d073": {
+  "sources": [
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1124 (Tahajjud)",
+     "1125 (Tahajjud)"
+    ]
+   }
+  ]
+ },
+ "d074": {
+  "sources": [
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1121 (Tahajjud)"
+    ]
+   }
+  ]
+ },
+ "d075": {
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "1414"
+    ]
+   }
+  ]
+ },
+ "d076": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "897"
+    ]
+   }
+  ]
+ },
+ "d077": {
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "850"
+    ]
+   }
+  ]
+ },
+ "d078": {
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "3369",
+     "6360"
+    ]
+   },
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "407"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "979"
+    ]
+   }
+  ]
+ },
+ "d079": {
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "3370",
+     "6357"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1287"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "976",
+     "978"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "904"
+    ]
+   }
+  ]
+ },
+ "d080": {
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "588a",
+     "590"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "983",
+     "1542"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3494"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "5512",
+     "2063"
+    ]
+   }
+  ],
+  "other": [
+   "Sahih al-Bukhari 832, 833"
+  ]
+ },
+ "d081": {
+  "sources": [
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1305"
+    ]
+   }
+  ]
+ },
+ "d082": {
+  "labels": [
+   {
+    "text": "You can say it in the parts where dua is prescribed",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1304"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3407"
+    ]
+   }
+  ],
+  "links": [
+   "https://islam.stackexchange.com/a/85121/14527"
+  ]
+ },
+ "d083": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3233"
+    ]
+   }
+  ]
+ },
+ "d084": {
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "985"
+    ]
+   }
+  ]
+ },
+ "d085": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3835"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1302"
+    ]
+   },
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "6326"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3531"
+    ]
+   }
+  ]
+ },
+ "d086": {
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "760"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3421"
+    ]
+   },
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "771a (Tahajjud)"
+    ]
+   }
+  ]
+ },
+ "d087": {
+  "labels": [
+   {
+    "text": "তখন তিনি নামায আদায় করছিলেন। তিনি তার বাম হাত বাম ঊরুর উপর এবং ডান হাত ডান ঊরুর উপর রাখেন এবং তর্জনী উঠিয়ে অবশিষ্ট আঙ্গুলগুলো মুষ্টিবদ্ধ করে রেখে বলেনঃ",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3587",
+     "3522"
+    ]
+   }
+  ]
+ },
+ "d088": {
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "1425"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1745"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "1178",
+     "464"
+    ]
+   }
+  ],
+  "links": [
+   "https://islamqa.info/en/answers/14093/dua-al-qunut-in-witr-prayer"
+  ]
+ },
+ "d089": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3830"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "1510"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3551"
+    ]
+   }
+  ]
+ },
+ "d090": {
+  "other": [
+   "Musannaf Abdur Razzaq Hadees No: 4978",
+   "AL Sunanul Kubra: Hadees No: 3144",
+   "Musannaf Ibn Abi Shaybah, Hadith: 6965"
+  ],
+  "comments": [
+   {
+    "text": "This du`a comes to us principally through an athar (narration) of `Abdullah ibn Mas`ud and collected in the Musannaf of Ibn Abi Shaybah, in Kitab as-Salah",
+    "lang": "en"
+   }
+  ],
+  "links": [
+   "https://islam.stackexchange.com/questions/5585/what-is-the-source-of-this-dua-read-in-witr-prayer",
+   "https://www.askimam.org/public/question_detail/22316"
+  ]
+ },
+ "d091": {
+  "comments": [
+   {
+    "text": "as-Sunan al-Kubra lil-Bayhaqī 3143; Grade: Sahih (authentic) according to Ibn Hajar.",
+    "lang": "en"
+   }
+  ],
+  "links": [
+   "https://quranohadith.com/bayhaqi/3143",
+   "https://www.abuaminaelias.com/dailyhadithonline/2014/07/15/umar-dua-qunut/",
+   "https://islamqa.info/en/answers/271214/the-duaa-supplication-that-the-sahaabah-used-to-recite-in-qunut-al-witr-in-the-second-half-of-ramadan-during-the-caliphate-of-umar-ibn-al-khattaab",
+   "https://shamela.ws/book/7861/3570",
+   "https://www.islamicurdubooks.com/hadith/hadith-.php?bookid=42&hadith_number=3143"
+  ]
+ },
+ "d092": {
+  "comments": [
+   {
+    "text": "narrated by Ibn Khuzaymah in his Saheeh (1100) via ‘Urwah ibn az-Zubayr. Its isnad is saheeh. It was classed as saheeh by Shaykh al-Albaani (may Allah have mercy on him) in Qiyaam Ramadaan (p. 31).",
+    "lang": "en"
+   }
+  ],
+  "links": [
+   "https://islamqa.info/en/answers/271214/the-duaa-supplication-that-the-sahaabah-used-to-recite-in-qunoot-al-witr-in-the-second-half-of-ramadan-during-the-caliphate-of-umar-ibn-al-khattaab"
+  ]
+ },
+ "d093": {
+  "labels": [
+   {
+    "text": "After Subh (morning prayer)",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "925"
+    ]
+   }
+  ]
+ },
+ "d094": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3567"
+    ]
+   }
+  ]
+ },
+ "d095": {
+  "labels": [
+   {
+    "text": "নবী (সাল্লাল্লাহু ‘আলাইহি ওয়া সাল্লাম) বিত্‌রের সলাতের শেষে বলতেন",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "1179"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3566"
+    ]
+   }
+  ]
+ },
+ "d096": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "298"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "1512"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1338",
+     "1337"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "924",
+     "928"
+    ]
+   },
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "592a",
+     "591"
+    ]
+   }
+  ]
+ },
+ "d097": {
+  "sources": [
+   {
+    "name": "Al-Adab Al-Mufrad",
+    "abbr": "AAM",
+    "numbers": [
+     "690"
+    ]
+   }
+  ]
+ },
+ "d098": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "37:180-182"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "299"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "1505"
+    ]
+   }
+  ]
+ },
+ "d099": {
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "1506"
+    ]
+   }
+  ]
+ },
+ "d100": {
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "1509"
+    ]
+   }
+  ]
+ },
+ "d101": {
+  "sources": [
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1339"
+    ]
+   }
+  ]
+ },
+ "d102": {
+  "labels": [
+   {
+    "text": "In the morning and evening: কিয়ামতের দিন তার উপর সন্তুষ্ট হওয়া আল্লাহর কর্তব্য হয়ে যায়",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3870"
+    ]
+   }
+  ]
+ },
+ "d103": {
+  "labels": [
+   {
+    "text": "Whoever says in the morning Allah will forgive him for whatever he does that day, and if he says it in the evening, Allah will forgive him for whatever sin he commits that night.",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3501"
+    ]
+   }
+  ]
+ },
+ "d104": {
+  "labels": [
+   {
+    "text": "Three Times Morning and Evening",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "5090"
+    ]
+   },
+   {
+    "name": "Al-Adab Al-Mufrad",
+    "abbr": "AAM",
+    "numbers": [
+     "701"
+    ]
+   }
+  ]
+ },
+ "d105": {
+  "labels": [
+   {
+    "text": "তোমরা ভোরে উপনীত হয়ে বলবে",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3868"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3391"
+    ]
+   }
+  ]
+ },
+ "d106": {
+  "labels": [
+   {
+    "text": "তোমরা সন্ধ্যায় উপনীত হয়ে বলবে",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3868"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3391"
+    ]
+   }
+  ]
+ },
+ "d107": {
+  "labels": [
+   {
+    "text": "When he reached the evening, the Prophet (ﷺ) used to say",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3390"
+    ]
+   }
+  ]
+ },
+ "d108": {
+  "labels": [
+   {
+    "text": "Three Times At Night",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3604b"
+    ]
+   }
+  ],
+  "other": [
+   "Muwatta Malik Book 51, Hadith 1743 (No Grade)"
+  ]
+ },
+ "d109": {
+  "labels": [
+   {
+    "text": "Protection Against Saitan: In the morning and evening",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3867"
+    ]
+   }
+  ]
+ },
+ "d110": {
+  "labels": [
+   {
+    "text": "never failed to utter these supplications in the evening and in the morning",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "5074"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3871"
+    ]
+   },
+   {
+    "name": "Al-Adab Al-Mufrad",
+    "abbr": "AAM",
+    "numbers": [
+     "1200"
+    ]
+   }
+  ]
+ },
+ "d111": {
+  "labels": [
+   {
+    "text": "Protection: 3 Times Morning, and 3 Times Evening",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "5088"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3869"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3388"
+    ]
+   },
+   {
+    "name": "Musnad Ahmad",
+    "abbr": "MA",
+    "numbers": [
+     "446"
+    ]
+   }
+  ]
+ },
+ "d112": {
+  "labels": [
+   {
+    "text": "Say it when you reach morning, and evening, and when you go to bed",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3529",
+     "3392"
+    ]
+   }
+  ]
+ },
+ "d113": {
+  "labels": [
+   {
+    "text": "After Duha (sunrise to 11 noon), a hundred times",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Al-Adab Al-Mufrad",
+    "abbr": "AAM",
+    "numbers": [
+     "619"
+    ]
+   }
+  ]
+ },
+ "d114": {
+  "labels": [
+   {
+    "text": "The dearest phrases to Allah are four",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "2137a"
+    ]
+   }
+  ]
+ },
+ "d115": {
+  "labels": [
+   {
+    "text": "expression that is most loved by Allah, easy for the tongue to say, and very heavy in the balance, will be forgiven all his sins even if they were as much as the foam of the sea.",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "6682",
+     "6405"
+    ]
+   },
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "2694"
+    ]
+   },
+   {
+    "name": "Riyad as-Salihin",
+    "abbr": "RAS",
+    "numbers": [
+     "1412"
+    ]
+   }
+  ]
+ },
+ "d116": {
+  "labels": [
+   {
+    "text": "it is one of the treasures of Paradise",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "6384",
+     "7386"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3824"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3601"
+    ]
+   }
+  ]
+ },
+ "d117": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3525"
+    ]
+   }
+  ]
+ },
+ "d118": {
+  "labels": [
+   {
+    "text": "Weak",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3585"
+    ]
+   }
+  ]
+ },
+ "d119": {
+  "labels": [
+   {
+    "text": "Weak: Allah will forgive you, even if you were already forgiven",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3504"
+    ]
+   }
+  ]
+ },
+ "d120": {
+  "other": [
+   "Saheeh al-Targheeb wa’l-Tarheeb, no. 1575",
+   "Silsilah Saheehah' No. 2578"
+  ],
+  "links": [
+   "https://islamqa.info/en/answers/139841/a-superior-dhikr",
+   "https://al-miftah.com/a-beautiful-recitation-to-attain-the-reward-of-constant-dhikr/",
+   "https://www.islamland.com/hau/fatawas/7346"
+  ]
+ },
+ "d121": {
+  "labels": [
+   {
+    "text": "recited four words three times",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Riyad as-Salihin",
+    "abbr": "RAS",
+    "numbers": [
+     "1433"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "1503"
+    ]
+   }
+  ]
+ },
+ "d122": {
+  "sources": [
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1352"
+    ]
+   }
+  ]
+ },
+ "d123": {
+  "labels": [
+   {
+    "text": "Allah will forgive him, even if he fled from battle",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3577"
+    ]
+   }
+  ]
+ },
+ "d124": {
+  "labels": [
+   {
+    "text": "Afdal Al-Istighfar: In the morning and evening",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "6306"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3872"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3393"
+    ]
+   }
+  ]
+ },
+ "d125": {
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "6399"
+    ]
+   }
+  ]
+ },
+ "d126": {
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "2719a"
+    ]
+   },
+   {
+    "name": "Al-Adab Al-Mufrad",
+    "abbr": "AAM",
+    "numbers": [
+     "688"
+    ]
+   }
+  ]
+ },
+ "d127": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3850"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3513"
+    ]
+   }
+  ]
+ },
+ "d128": {
+  "sources": [
+   {
+    "name": "Al-Adab Al-Mufrad",
+    "abbr": "AAM",
+    "numbers": [
+     "716"
+    ]
+   }
+  ]
+ },
+ "d129": {
+  "sources": [
+   {
+    "name": "Mishkat al-Masabih",
+    "abbr": "MAM",
+    "numbers": [
+     "2501"
+    ]
+   }
+  ]
+ },
+ "d130": {
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "2655"
+    ]
+   }
+  ]
+ },
+ "d131": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3834"
+    ]
+   }
+  ]
+ },
+ "d132": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "199"
+    ]
+   }
+  ]
+ },
+ "d133": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3547"
+    ]
+   }
+  ]
+ },
+ "d134": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "250",
+     "3837"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "5470"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "1548"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3482"
+    ]
+   }
+  ]
+ },
+ "d135": {
+  "labels": [
+   {
+    "text": "The supplication “Allahumma habib ilaina iman” is taken from a Quran verse (Surah Hujurat verse 7).",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "7:6"
+    ]
+   }
+  ]
+ },
+ "d136": {
+  "comments": [
+   {
+    "text": "it’s okay for a person to make supplications that aren’t mentioned in reports, as long as they use permissible words and avoid sin or harming others. “Then let him choose whatever supplications he wishes.” (Narrated by Al-Bukhari (835) and Muslim (402) This is referring to supplication before the Taslim in the prayer.",
+    "lang": "en"
+   }
+  ],
+  "links": [
+   "https://islamqa.info/en/answers/262254/is-it-permissible-to-make-dua-in-other-than-arabic"
+  ]
+ },
+ "d137": {
+  "labels": [
+   {
+    "text": "study it and learn it",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3235"
+    ]
+   }
+  ]
+ },
+ "d138": {
+  "labels": [
+   {
+    "text": "supplication of Dawud (Alayhi al-salam)",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3490"
+    ]
+   }
+  ]
+ },
+ "d139": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3843"
+    ]
+   }
+  ]
+ },
+ "d140": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "925"
+    ]
+   }
+  ]
+ },
+ "d141": {
+  "sources": [
+   {
+    "name": "Hisn al-Muslim",
+    "abbr": "HM",
+    "numbers": [
+     "139"
+    ]
+   }
+  ],
+  "links": [
+   "https://sunnah.com/hisn/140",
+   "https://islamqa.org/hanafi/hadithanswers/123364/a-follow-up-query-on-the-dua-o-allah-there-is-nothing-made-easy-except-what-you-make-easy/"
+  ]
+ },
+ "d142": {
+  "comments": [
+   {
+    "text": "it’s okay for a person to make supplications that aren’t mentioned in reports, as long as they use permissible words and avoid sin or harming others. “Then let him choose whatever supplications he wishes.” (Narrated by Al-Bukhari (835) and Muslim (402) This is referring to supplication before the Taslim in the prayer.",
+    "lang": "en"
+   }
+  ],
+  "links": [
+   "https://islamqa.info/en/answers/262254/is-it-permissible-to-make-dua-in-other-than-arabic"
+  ]
+ },
+ "d143": {
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "2722"
+    ]
+   }
+  ]
+ },
+ "d144": {
+  "sources": [
+   {
+    "name": "Mishkat al-Masabih",
+    "abbr": "MAM",
+    "numbers": [
+     "2493"
+    ]
+   }
+  ]
+ },
+ "d145": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3475"
+    ]
+   }
+  ]
+ },
+ "d146": {
+  "labels": [
+   {
+    "text": "এ ব্যক্তি ইসমে আযম দ্বারা দু’আ করেছে, যে নামে ডাকলে তিনি সাড়া দেন এবং যে নামে তাঁর নিকট চাওয়া হলে তিনি দান করেন।",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "1495"
+    ]
+   }
+  ]
+ },
+ "d147": {
+  "labels": [
+   {
+    "text": "নিশ্চয় এ ব্যক্তি আল্লাহর নিকট তাঁর মহান নামের উসীলায় প্রার্থনা করেছে, যার উসীলায় প্রার্থনা করলে তিনি অবশ্যই দান করেন এবং যার উসীলায় দোয়া করলে তিনি অবশ্যই কবুল করেন।",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3857"
+    ]
+   }
+  ]
+ },
+ "d148": {
+  "labels": [
+   {
+    "text": "সে আল্লাহর নিকট তাঁর ইসমে আযমের (মহান নামের) উসীলায় প্রার্থনা করেছে, যার উসীলায় প্রার্থনা করলে তিনি দান করেন এবং যার উসীলায় দোয়া করলে তিনি কবুল করেন।",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3858"
+    ]
+   }
+  ]
+ },
+ "d149": {
+  "sources": [
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1300"
+    ]
+   }
+  ]
+ },
+ "d150": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3544"
+    ]
+   }
+  ]
+ },
+ "d151": {
+  "sources": [
+   {
+    "name": "Al-Adab Al-Mufrad",
+    "abbr": "AAM",
+    "numbers": [
+     "705"
+    ]
+   }
+  ]
+ },
+ "d152": {
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "1218a"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "1905"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "862"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3074"
+    ]
+   }
+  ]
+ },
+ "d153": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3820"
+    ]
+   }
+  ]
+ },
+ "d154": {
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "2632"
+    ]
+   }
+  ]
+ },
+ "d155": {
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "4115",
+     "6392"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "2631"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "1678"
+    ]
+   }
+  ]
+ },
+ "d156": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "1682"
+    ]
+   }
+  ]
+ },
+ "d157": {
+  "sources": [
+   {
+    "name": "Al-Adab Al-Mufrad",
+    "abbr": "AAM",
+    "numbers": [
+     "699"
+    ]
+   }
+  ]
+ },
+ "d158": {
+  "labels": [
+   {
+    "text": "যখন নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম জিহাদ হতে ফিরতেন, তখন তিনবার তাকবীর বলতেন। অতঃপর বলতেন",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "3084"
+    ]
+   }
+  ]
+ },
+ "d159": {
+  "labels": [
+   {
+    "text": "Allah will give him reward for affliction, and would give him something better than it in exchange",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "918b"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3511"
+    ]
+   }
+  ]
+ },
+ "d160": {
+  "labels": [
+   {
+    "text": "কোন কাজ তোমাকে পরাভূত করলে তুমি বলো, আল্লাহ নির্দ্ধারণ করেছেন এবং নিজ মর্জি মাফিক করে রেখেছেন। ’’যদি’’ শব্দ সম্পর্কে সাবধান থাকো। কেননা ’’যদি’’ শয়তানের কর্মের পথ উন্মুক্ত করে।",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "4168"
+    ]
+   }
+  ]
+ },
+ "d161": {
+  "other": [
+   "Ar-Raheeq-Al-Makhtum, Tabarani and Seerah of Ibn Hisham"
+  ]
+ },
+ "d162": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3354"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "1547"
+    ]
+   }
+  ]
+ },
+ "d163": {
+  "labels": [
+   {
+    "text": "If you had a debt upon you similar to the mountain of Sir, Allah would fulfill it for you",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3563"
+    ]
+   }
+  ]
+ },
+ "d164": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3481"
+    ]
+   }
+  ]
+ },
+ "d165": {
+  "labels": [
+   {
+    "text": "Wealth (ফাতিমা (রাঃ))",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3831"
+    ]
+   }
+  ]
+ },
+ "d166": {
+  "sources": [
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "5460"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3842"
+    ]
+   },
+   {
+    "name": "Al-Adab Al-Mufrad",
+    "abbr": "AAM",
+    "numbers": [
+     "678"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "1544"
+    ]
+   }
+  ]
+ },
+ "d167": {
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "5425",
+     "6369"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3484"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "5503",
+     "5453",
+     "5476"
+    ]
+   }
+  ]
+ },
+ "d168": {
+  "labels": [
+   {
+    "text": "Hasan (fair) according to Al-Albani",
+    "lang": "en"
+   }
+  ],
+  "other": [
+   "al-Mu’jam al-Ṣaghīr lil-Ṭabarānī 558"
+  ],
+  "links": [
+   "https://www.abuaminaelias.com/dailyhadithonline/2022/08/31/dua-debt-like-mountains/",
+   "https://www.islamestic.com/praises-of-allah/"
+  ]
+ },
+ "d169": {
+  "labels": [
+   {
+    "text": "To make it for myself, changed the pronouns from لَهُ / مَالَهُ / وَلَدَهُ (“his/him”) to لِي / مَالِي / وَلَدِي (“my/me”)",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "6344"
+    ]
+   }
+  ]
+ },
+ "d170": {
+  "labels": [
+   {
+    "text": "treat some of his wives by passing his right hand over the place of ailment and used to say",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "5743"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3565"
+    ]
+   }
+  ]
+ },
+ "d171": {
+  "labels": [
+   {
+    "text": "If anyone visits a sick whose time (of death) has not come, and says with him seven times, Allah will cure him from that disease",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "3106"
+    ]
+   }
+  ]
+ },
+ "d172": {
+  "labels": [
+   {
+    "text": "when you suffer from some ailment, then place your hand at the place of the ailment, Then lift your hand and repeat that an odd number of times.",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3588"
+    ]
+   }
+  ]
+ },
+ "d173": {
+  "labels": [
+   {
+    "text": "Put your hand on the part of your body where you feel pain and say ‘Bismillah (in the name of Allah) three times, then say seven times",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "2202"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3522"
+    ]
+   }
+  ]
+ },
+ "d174": {
+  "labels": [
+   {
+    "text": "যখন কোন বিষয় চিন্তিত করে তুলত",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3524",
+     "3525"
+    ]
+   }
+  ],
+  "links": []
+ },
+ "d175": {
+  "labels": [
+   {
+    "text": "The Messenger of Allah (ﷺ) taught me some words to say at times of distress",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3882"
+    ]
+   }
+  ]
+ },
+ "d176": {
+  "labels": [
+   {
+    "text": "Nun (Prophet Yunus) when he supplicated, while in the belly of the whale",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3505"
+    ]
+   }
+  ]
+ },
+ "d177": {
+  "labels": [
+   {
+    "text": "আল্লাহর নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বিপদকালে এই দুআ পাঠ করতেন (say at a time of distress)",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3435"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3883"
+    ]
+   },
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "2730a"
+    ]
+   },
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "6346",
+     "6345",
+     "7431"
+    ]
+   }
+  ]
+ },
+ "d178": {
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "3005"
+    ]
+   }
+  ]
+ },
+ "d179": {
+  "labels": [
+   {
+    "text": "নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম কোনো সম্প্রদায় দ্বারা ক্ষতিগ্রস্ত হওয়ার আশংকা করলে বলতেন",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "1537"
+    ]
+   }
+  ]
+ },
+ "d180": {
+  "labels": [
+   {
+    "text": "go to an ruler and fear that he will attack you",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Al-Adab Al-Mufrad",
+    "abbr": "AAM",
+    "numbers": [
+     "708"
+    ]
+   }
+  ]
+ },
+ "d181": {
+  "labels": [
+   {
+    "text": "No Grade",
+    "lang": "en"
+   }
+  ],
+  "other": [
+   "Musannaf Ibn Abi Shayba 29041",
+   "Muwatta Malik Book 51, Hadith 1742"
+  ],
+  "links": [
+   "https://sunnah.com/urn/7545205"
+  ]
+ },
+ "d182": {
+  "labels": [
+   {
+    "text": "Grade: Sahih (authentic) according to Al-Albani. Jibril (AS) taught",
+    "lang": "en"
+   }
+  ],
+  "other": [
+   "Musnad Aḥmad 15460"
+  ]
+ },
+ "d183": {
+  "labels": [
+   {
+    "text": "No Grade: Khalid ibn al-Walid's nightmares",
+    "lang": "en"
+   }
+  ],
+  "other": [
+   "Muwatta Malik Book 51, Hadith 1741"
+  ],
+  "links": [
+   "https://sunnah.com/malik/51"
+  ]
+ },
+ "d184": {
+  "labels": [
+   {
+    "text": "No Grade: Kab al-Ahbar, jews would have made me into a donkey.",
+    "lang": "en"
+   }
+  ],
+  "other": [
+   "Muwatta Malik Book 51, Hadith 1744"
+  ]
+ },
+ "d185": {
+  "labels": [
+   {
+    "text": "হাসান গরীব",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "3893"
+    ]
+   }
+  ]
+ },
+ "d186": {
+  "labels": [
+   {
+    "text": "Jibril (AS)",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3527"
+    ]
+   }
+  ]
+ },
+ "d187": {
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "2186",
+     "2185"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3523"
+    ]
+   }
+  ]
+ },
+ "d188": {
+  "labels": [
+   {
+    "text": "Distress, Grief, Sorrow, Stress, Anxiety, Depression: Whoever hears this should learn (memorize) it.",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Musnad Ahmad",
+    "abbr": "MA",
+    "numbers": [
+     "3712",
+     "3528"
+    ]
+   }
+  ],
+  "links": [
+   "https://www.abuaminaelias.com/dailyhadithonline/2011/12/05/dua-depression-anxiety/",
+   "https://islamqa.info/en/answers/149276/du%60a-for-relief-from-anxiety-and-stress",
+   "https://yaqeeninstitute.org/read/post/duas-to-relieve-stress-and-anxiety"
+  ]
+ },
+ "d189": {
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "2739"
+    ]
+   }
+  ]
+ },
+ "d190": {
+  "sources": [
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "5533"
+    ]
+   }
+  ]
+ },
+ "d191": {
+  "labels": [
+   {
+    "text": "আয়িশাহ (রাঃ) হতে বর্ণিতঃ নবী (সাল্লাল্লাহু ‘আলাইহি ওয়া সাল্লাম) তাকে এই দু’আ শিখিয়েছেন",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3846"
+    ]
+   }
+  ]
+ },
+ "d192": {
+  "labels": [
+   {
+    "text": "I heard the Messenger of Allah (ﷺ) saying at his death",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3496"
+    ]
+   }
+  ]
+ },
+ "d193": {
+  "labels": [
+   {
+    "text": "Protection Children",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3525"
+    ]
+   },
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "3371"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "4737"
+    ]
+   }
+  ]
+ },
+ "d194": {
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "1166",
+     "6382"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "3253"
+    ]
+   },
+   {
+    "name": "Al-Adab Al-Mufrad",
+    "abbr": "AAM",
+    "numbers": [
+     "703"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "1383"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "480"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "1538"
+    ]
+   }
+  ],
+  "links": [
+   "https://islamqa.info/en/answers/2217/how-to-pray-istikharah"
+  ]
+ },
+ "d195": {
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "763l"
+    ]
+   }
+  ]
+ },
+ "d196": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "772"
+    ]
+   }
+  ]
+ },
+ "d197": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "772"
+    ]
+   }
+  ]
+ },
+ "d198": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "773"
+    ]
+   }
+  ]
+ },
+ "d199": {
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "614"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "722"
+    ]
+   }
+  ]
+ },
+ "d200": {
+  "labels": [
+   {
+    "text": "মুয়ায্‌যিনের আযান শোনার পর নিম্নোক্ত দুআ’ পড়লে তার গুনাহ ক্ষমা করা হবেঃ",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "721"
+    ]
+   }
+  ]
+ },
+ "d201": {
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "3730"
+    ]
+   }
+  ]
+ },
+ "d202": {
+  "labels": [
+   {
+    "text": "Milk",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "3730"
+    ]
+   }
+  ]
+ },
+ "d203": {
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "3767"
+    ]
+   }
+  ]
+ },
+ "d204": {
+  "labels": [
+   {
+    "text": "when his food in front of him was cleared away",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3284"
+    ]
+   }
+  ]
+ },
+ "d205": {
+  "labels": [
+   {
+    "text": "নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এর দস্তরখান যখন তুলে নেয়া হতো তখন তিনি বলতেন",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "5459"
+    ]
+   }
+  ]
+ },
+ "d206": {
+  "labels": [
+   {
+    "text": "নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এর দস্তরখান যখন তুলে নেয়া হতো তখন তিনি বলতেন",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3456"
+    ]
+   }
+  ]
+ },
+ "d207": {
+  "labels": [
+   {
+    "text": "his past sins shall be forgiven",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3458"
+    ]
+   }
+  ]
+ },
+ "d208": {
+  "labels": [
+   {
+    "text": "his previous sins will be forgiven",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3285"
+    ]
+   }
+  ]
+ },
+ "d209": {
+  "labels": [
+   {
+    "text": "When he ﷺ had finished eating and had washed his hands, he said",
+    "lang": "en"
+   }
+  ],
+  "other": [
+   "Ibn Ḥibbān 5219"
+  ],
+  "links": [
+   "https://preciousgemsfromthequranandsunnah.wordpress.com/2020/06/13/duas-of-praise-after-eating/",
+   "https://www.islamestic.com/praises-of-allah/"
+  ]
+ },
+ "d210": {
+  "labels": [
+   {
+    "text": "No Grade",
+    "lang": "en"
+   }
+  ],
+  "other": [
+   "Sunan an-Nasa'i al-Kubra Book 64, Hadith 9713"
+  ]
+ },
+ "d211": {
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "4"
+    ]
+   }
+  ]
+ },
+ "d212": {
+  "labels": [
+   {
+    "text": "When you go to your bed, perform the Wudu’ as you would perform for Salat. Then lie on your right side, then say",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3574"
+    ]
+   }
+  ]
+ },
+ "d213": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3873"
+    ]
+   }
+  ]
+ },
+ "d214": {
+  "labels": [
+   {
+    "text": "let him undo the edge of his Izar (waist wrap) and dust of his bed with it, for he does not know what came to it after him. Then let him lie down on his right side and say",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3874"
+    ]
+   }
+  ]
+ },
+ "d215": {
+  "labels": [
+   {
+    "text": "if you die that night, you will die in a state of the Fitrah",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3876"
+    ]
+   }
+  ]
+ },
+ "d216": {
+  "labels": [
+   {
+    "text": "যখন তুমি শোয়ার বিছানায় যেতে চাও, তখন তুমি সালাতের অযূর মত অযূ করবে। এরপর ডান পাশের উপর কাত হয়ে শুয়ে পড়বে। আর এ দু’আ পড়বে। তোমার এ দু’আগুলো যেন তোমার এ রাতের সর্বশেষ কথা হয়",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "6311"
+    ]
+   }
+  ]
+ },
+ "d217": {
+  "labels": [
+   {
+    "text": "When you go to bed, perform ablution as is done for prayer",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "2710a"
+    ]
+   }
+  ]
+ },
+ "d218": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3394"
+    ]
+   }
+  ]
+ },
+ "d219": {
+  "labels": [
+   {
+    "text": "when he went to his bed, the Messenger of Allah (ﷺ) used to say",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3396"
+    ]
+   }
+  ]
+ },
+ "d220": {
+  "labels": [
+   {
+    "text": "The Messenger of Allah (ﷺ) used to lay his head upon his right hand when going to sleep, then say",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3399"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3877"
+    ]
+   }
+  ]
+ },
+ "d221": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3400"
+    ]
+   }
+  ]
+ },
+ "d222": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3401"
+    ]
+   }
+  ]
+ },
+ "d223": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3401"
+    ]
+   }
+  ]
+ },
+ "d224": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3417"
+    ]
+   }
+  ]
+ },
+ "d225": {
+  "labels": [
+   {
+    "text": "যদি তোমাদের কোন ব্যক্তি শয্যা গ্রহণ করতে যায়, তখন সে যেন তার লুঙ্গির ভেতর দিক দিয়ে নিজ বিছানাটা ঝেড়ে নেয়। কারণ, সে জানে না যে, বিছানার উপর তার অনুপস্থিতিতে পীড়াদায়ক কোন কিছু আছে কিনা।",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "6320"
+    ]
+   }
+  ]
+ },
+ "d226": {
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "2714a"
+    ]
+   }
+  ]
+ },
+ "d227": {
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "5058"
+    ]
+   }
+  ]
+ },
+ "d228": {
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "2713a"
+    ]
+   }
+  ]
+ },
+ "d229": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3880"
+    ]
+   }
+  ]
+ },
+ "d230": {
+  "labels": [
+   {
+    "text": "Imams Ibn Hibban and Hakim (rahimahumallah) have declared the Hadith authentic",
+    "lang": "en"
+   }
+  ],
+  "other": [
+   "Ibn Hibbān 5530"
+  ],
+  "links": [
+   "https://islamqa.org/hanafi/hadithanswers/123627/a-dua-to-recite-when-changing-position-while-sleeping/"
+  ]
+ },
+ "d231": {
+  "labels": [
+   {
+    "text": "No Grade (Dhahabī): Whoever says [the above] when retiring to bed has praised Allah with all the praises of His entire creation.",
+    "lang": "en"
+   }
+  ],
+  "other": [
+   "Hākim 2001"
+  ],
+  "links": [
+   "https://hadithunlocked.com/hakim:2001",
+   "https://www.islamestic.com/praises-of-allah/"
+  ]
+ },
+ "d232": {
+  "labels": [
+   {
+    "text": "when would wake",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3417"
+    ]
+   }
+  ]
+ },
+ "d233": {
+  "labels": [
+   {
+    "text": "wakes up in the morning and says upon waking",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3878"
+    ]
+   }
+  ]
+ },
+ "d234": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3414"
+    ]
+   }
+  ]
+ },
+ "d235": {
+  "labels": [
+   {
+    "text": "Wake Up At Night: last ten Verses of Surat-al-`Imran till he finished it",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "4570"
+    ]
+   }
+  ]
+ },
+ "d236": {
+  "labels": [
+   {
+    "text": "Wake Up At Night",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "7499",
+     "1120"
+    ]
+   },
+   {
+    "name": "Al-Adab Al-Mufrad",
+    "abbr": "AAM",
+    "numbers": [
+     "697"
+    ]
+   },
+   {
+    "name": "Sunan an-Nasa'i",
+    "abbr": "SAN",
+    "numbers": [
+     "1619"
+    ]
+   }
+  ]
+ },
+ "d237": {
+  "labels": [
+   {
+    "text": "When the Prophet (ﷺ) wanted to travel",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3439"
+    ]
+   }
+  ]
+ },
+ "d238": {
+  "labels": [
+   {
+    "text": "Protection: set out on a journey",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "2718"
+    ]
+   }
+  ]
+ },
+ "d239": {
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "5095"
+    ]
+   }
+  ]
+ },
+ "d240": {
+  "labels": [
+   {
+    "text": "raise eye to the sky and say",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "5094"
+    ]
+   }
+  ]
+ },
+ "d241": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3447"
+    ]
+   }
+  ]
+ },
+ "d242": {
+  "labels": [
+   {
+    "text": "when he traveled",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3888"
+    ]
+   }
+  ]
+ },
+ "d243": {
+  "labels": [
+   {
+    "text": "When the Prophet (ﷺ) wanted to travel, when he mounted his riding camel, he would say the Takbir three times and say",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "43:13-14"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3447"
+    ]
+   }
+  ]
+ },
+ "d244": {
+  "labels": [
+   {
+    "text": "whenever the Prophet (ﷺ) would return from a trip",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3440"
+    ]
+   }
+  ]
+ },
+ "d245": {
+  "labels": [
+   {
+    "text": "when he would return",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3447"
+    ]
+   }
+  ]
+ },
+ "d246": {
+  "labels": [
+   {
+    "text": "bid farewell to a man",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3443"
+    ]
+   }
+  ]
+ },
+ "d247": {
+  "labels": [
+   {
+    "text": "বিদায় দিয়ে বলেন",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "2825"
+    ]
+   }
+  ]
+ },
+ "d248": {
+  "labels": [
+   {
+    "text": "farewell to an army",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "2601"
+    ]
+   }
+  ]
+ },
+ "d249": {
+  "labels": [
+   {
+    "text": "Dua for person who is leaving",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3445"
+    ]
+   }
+  ]
+ },
+ "d250": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "37:180-182"
+    ]
+   }
+  ]
+ },
+ "d251": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3433"
+    ]
+   },
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "4859"
+    ]
+   }
+  ]
+ },
+ "d252": {
+  "labels": [
+   {
+    "text": "one could count that he said a hundred time",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3434"
+    ]
+   },
+   {
+    "name": "Al-Adab Al-Mufrad",
+    "abbr": "AAM",
+    "numbers": [
+     "618"
+    ]
+   }
+  ]
+ },
+ "d253": {
+  "labels": [
+   {
+    "text": "রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম নিম্নোক্ত বাক্যে তার সাহাবীগণের জন্য দু’আ না করে হঠাৎ কোন মাজলিস হতে খুব কমই বিদায় হতেন",
+    "lang": "bn"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3502"
+    ]
+   }
+  ]
+ },
+ "d254": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3576"
+    ]
+   }
+  ]
+ },
+ "d255": {
+  "sources": [
+   {
+    "name": "Quran",
+    "abbr": "Quran",
+    "numbers": [
+     "76:9"
+    ]
+   }
+  ],
+  "links": [
+   "https://islamqa.info/en/answers/262254/is-it-permissible-to-make-dua-in-other-than-arabic"
+  ]
+ },
+ "d256": {
+  "sources": [
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "2858"
+    ]
+   }
+  ],
+  "links": [
+   "https://islamqa.info/en/answers/21722/what-is-the-meaning-of-the-basmalah"
+  ]
+ },
+ "d257": {
+  "labels": [
+   {
+    "text": "Pain of Death",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "978"
+    ]
+   }
+  ]
+ },
+ "d258": {
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "2721a"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3832"
+    ]
+   },
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3489"
+    ]
+   }
+  ]
+ },
+ "d259": {
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "4522"
+    ]
+   }
+  ]
+ },
+ "d260": {
+  "sources": [
+   {
+    "name": "Sahih Muslim",
+    "abbr": "SM",
+    "numbers": [
+     "2716a"
+    ]
+   },
+   {
+    "name": "Sunan Ibn Majah",
+    "abbr": "SIM",
+    "numbers": [
+     "3839"
+    ]
+   }
+  ]
+ },
+ "d261": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3492"
+    ]
+   }
+  ]
+ },
+ "d262": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3604h"
+    ]
+   }
+  ]
+ },
+ "d263": {
+  "sources": [
+   {
+    "name": "Sahih al-Bukhari",
+    "abbr": "SAB",
+    "numbers": [
+     "6616"
+    ]
+   }
+  ]
+ },
+ "d264": {
+  "sources": [
+   {
+    "name": "Jami` at-Tirmidhi",
+    "abbr": "JT",
+    "numbers": [
+     "3591"
+    ]
+   }
+  ]
+ },
+ "d265": {
+  "labels": [
+   {
+    "text": "This is mostly recited at funeral",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "3201"
+    ]
+   }
+  ]
+ },
+ "d266": {
+  "comments": [
+   {
+    "text": "it’s okay for a person to make supplications that aren’t mentioned in reports, as long as they use permissible words and avoid sin or harming others. “Then let him choose whatever supplications he wishes.” (Narrated by Al-Bukhari (835) and Muslim (402) This is referring to supplication before the Taslim in the prayer.",
+    "lang": "en"
+   }
+  ],
+  "links": [
+   "https://islamqa.info/en/answers/262254/is-it-permissible-to-make-dua-in-other-than-arabic"
+  ]
+ },
+ "d267": {
+  "comments": [
+   {
+    "text": "it’s okay for a person to make supplications that aren’t mentioned in reports, as long as they use permissible words and avoid sin or harming others. “Then let him choose whatever supplications he wishes.” (Narrated by Al-Bukhari (835) and Muslim (402) This is referring to supplication before the Taslim in the prayer.",
+    "lang": "en"
+   }
+  ],
+  "links": [
+   "https://islamqa.info/en/answers/262254/is-it-permissible-to-make-dua-in-other-than-arabic"
+  ]
+ },
+ "d268": {
+  "comments": [
+   {
+    "text": "it’s okay for a person to make supplications that aren’t mentioned in reports, as long as they use permissible words and avoid sin or harming others. “Then let him choose whatever supplications he wishes.” (Narrated by Al-Bukhari (835) and Muslim (402) This is referring to supplication before the Taslim in the prayer.",
+    "lang": "en"
+   }
+  ],
+  "links": [
+   "https://islamqa.info/en/answers/262254/is-it-permissible-to-make-dua-in-other-than-arabic"
+  ]
+ },
+ "d269": {
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "2747"
+    ]
+   }
+  ]
+ },
+ "d270": {
+  "other": [
+   "Surah 1: 250"
+  ]
+ },
+ "d271": {
+  "labels": [
+   {
+    "text": "Praise Allah with Expressing Your Dire Need of Him",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sunan Abi Dawud",
+    "abbr": "SD",
+    "numbers": [
+     "1173"
+    ]
+   }
+  ]
+ }
+}
