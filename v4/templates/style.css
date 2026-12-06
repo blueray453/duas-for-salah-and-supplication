@@ -1,0 +1,493 @@
+/* ==========================================================
+   FONTS - bundled in /fonts so nothing needs installing
+   ========================================================== */
+@font-face { font-family: "BookArabic";  src: url("../fonts/ScheherazadeNew-Regular.ttf");  font-weight: 400; }
+@font-face { font-family: "BookArabic";  src: url("../fonts/ScheherazadeNew-Medium.ttf");   font-weight: 500; }
+@font-face { font-family: "BookArabic";  src: url("../fonts/ScheherazadeNew-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "BookArabic";  src: url("../fonts/ScheherazadeNew-Bold.ttf");     font-weight: 700; }
+/* variable fonts: one file covers every weight */
+@font-face { font-family: "BookBangla";  src: url("../fonts/NotoSansBengali-VariableFont_wdth,wght.ttf"); font-weight: 100 900; }
+@font-face { font-family: "BookEnglish"; src: url("../fonts/NotoSans-VariableFont_wdth,wght.ttf");        font-weight: 100 900; }
+/* Exactly three fonts in this book:  Arabic = Scheherazade New,  Bangla = Noto Sans Bengali,
+   English / Latin = Noto Sans.  There is no generic fallback (serif / sans-serif) on purpose: a missing
+   font must show up as an error, not as a quietly different typeface. */
+
+:root {
+  /* palette sampled from cover.jpg */
+  --ink:    #2a3a27;   /* body text (very dark green)   */
+  --accent: #365430;   /* headings, badges (cover title) */
+  --leaf:   #587544;   /* secondary accent (eucalyptus)  */
+  --sage:   #879369;   /* soft accent (sprigs)           */
+  --line:   #c9d3bb;   /* hairlines                      */
+  --tint:   #eef3e6;   /* note boxes                     */
+  --paper:  #f9f8f4;   /* page colour (cover paper)      */
+}
+
+/* ==========================================================
+   PAGES - a real book: facing pages (recto = right, verso = left),
+   a wider inner margin for the binding, folio + running head at the TOP
+   outer corner, nothing in the footer.
+   ========================================================== */
+@page { size: A4; margin: 24mm 18mm 22mm 24mm; background: #f9f8f4; }
+@page :right { margin: 24mm 18mm 22mm 24mm; }   /* recto: binding on the left  */
+@page :left  { margin: 24mm 24mm 22mm 18mm; }   /* verso: binding on the right */
+
+/* cover: full bleed, no furniture */
+@page cover { margin: 0; background: #f9f8f4; }
+
+/* shared look of the running head */
+@page main:left, @page main:right, @page toc:left, @page toc:right {
+}
+
+/* ---- main matter: Arabic page numbers starting at 1 ---- */
+@page :nth(1 of main) { counter-reset: page 1; }
+
+@page main:left {
+  @top-left  { content: counter(page); font: 700 10pt "BookEnglish"; color: var(--accent);
+               vertical-align: bottom; padding-bottom: 5mm; border-bottom: 0.5pt solid #c9d3bb; }
+  @top-right { content: string(booktitle); font: italic 400 9pt "BookEnglish"; color: var(--leaf);
+               vertical-align: bottom; padding-bottom: 5mm; border-bottom: 0.5pt solid #c9d3bb; text-align: right; }
+}
+@page main:right {
+  @top-left  { content: string(chapter); font: italic 400 9pt "BookEnglish"; color: var(--leaf);
+               vertical-align: bottom; padding-bottom: 5mm; border-bottom: 0.5pt solid #c9d3bb; }
+  @top-right { content: counter(page); font: 700 10pt "BookEnglish"; color: var(--accent);
+               vertical-align: bottom; padding-bottom: 5mm; border-bottom: 0.5pt solid #c9d3bb; text-align: right; }
+}
+
+/* ---- front matter (contents): roman numerals continuing from the cover ---- */
+@page toc:left {
+  @top-left  { content: counter(page, lower-roman); font: 700 10pt "BookEnglish"; color: var(--accent);
+               vertical-align: bottom; padding-bottom: 5mm; border-bottom: 0.5pt solid #c9d3bb; }
+  @top-right { content: string(booktitle); font: italic 400 9pt "BookEnglish"; color: var(--leaf);
+               vertical-align: bottom; padding-bottom: 5mm; border-bottom: 0.5pt solid #c9d3bb; text-align: right; }
+}
+@page toc:right {
+  @top-left  { content: "Contents"; font: italic 400 9pt "BookEnglish"; color: var(--leaf);
+               vertical-align: bottom; padding-bottom: 5mm; border-bottom: 0.5pt solid #c9d3bb; }
+  @top-right { content: counter(page, lower-roman); font: 700 10pt "BookEnglish"; color: var(--accent);
+               vertical-align: bottom; padding-bottom: 5mm; border-bottom: 0.5pt solid #c9d3bb; text-align: right; }
+}
+
+/* title page + colophon: no running head. Blank pages: nothing at all. */
+@page plain { }
+@page :blank { @top-left { content: none; } @top-right { content: none; } }
+@page main:blank { @top-left { content: none; border: none; } @top-right { content: none; border: none; } }
+@page toc:blank  { @top-left { content: none; border: none; } @top-right { content: none; border: none; } }
+
+/* Hidden carriers for running strings */
+.hidden-strings { position: absolute; width: 0; height: 0; overflow: hidden; font-size: 0;
+                  string-set: booktitle content(); }
+
+html, body { margin: 0; padding: 0; }   /* no default 8px body margin */
+html { font: 400 10.5pt/1.6 "BookEnglish", "BookBangla", "BookArabic"; color: var(--ink); }
+
+/* ==========================================================
+   COVER
+   ========================================================== */
+.cover {
+  page: cover;
+  position: relative;
+  width: 210mm; height: 297mm;
+  background: linear-gradient(180deg, #f9f8f4 0%, #eef3e6 60%, #dfe8d2 100%);
+  break-after: page;
+  overflow: hidden;
+}
+.cover.cover-img { background-color: #f9f8f4; background-size: cover;
+                   background-position: center; background-repeat: no-repeat; }
+.cover-art  { position: absolute; left: 0; bottom: 0; width: 210mm; height: 297mm; }
+.cover-text { position: absolute; left: 22mm; top: 24mm; width: 110mm; }
+.cover-logo { height: 11mm; margin-bottom: 38mm; }
+.cover h1 {
+  font: 700 34pt/1.15 "BookEnglish"; color: var(--accent); margin: 0;
+}
+.cover .subtitle { font: 700 22pt/1.2 "BookEnglish"; color: var(--ink); margin-top: 5mm; }
+.cover .tagline  { position: absolute; left: 22mm; bottom: 20mm; width: 120mm;
+                   font: 400 12pt/1.4 "BookEnglish"; color: #fff; }
+
+/* ==========================================================
+   TABLE OF CONTENTS  (chapters + sub-chapters)
+   ========================================================== */
+.titlepage { page: plain; break-before: right; padding-top: 70mm; text-align: center; }
+.tp-title { font: 700 34pt/1.2 "BookEnglish"; color: var(--accent); }
+.tp-subtitle { font: italic 400 16pt/1.3 "BookEnglish"; color: var(--leaf); margin-top: 5mm; }
+.tp-tagline { font: 600 9pt "BookEnglish"; letter-spacing: 0.22em; text-transform: uppercase;
+              color: var(--leaf); margin-top: 6mm; }
+.ornament { width: 30mm; margin: 6mm auto 9mm; border-top: 0.9pt solid var(--sage); }
+
+.colophon { page: plain; break-before: left; padding-top: 150mm; text-align: center;
+            font-size: 9pt; line-height: 1.6; color: var(--ink); }
+.colophon-title { font: 600 8pt "BookEnglish"; letter-spacing: 0.18em; text-transform: uppercase;
+                  color: var(--leaf); margin: 0 0 3mm; }
+.colophon p { margin: 0 auto 2mm; max-width: 120mm; }
+.colophon-link a { color: var(--leaf); text-decoration: none; }
+
+.toc { page: toc; break-before: right; }
+.toc-title { font: 700 24pt "BookEnglish"; color: var(--accent); margin: 0 0 7mm;
+             padding-bottom: 3mm; border-bottom: 1.2pt solid var(--leaf); }
+.toc ul { list-style: none; margin: 0; padding: 0; }
+.toc li { padding: 1.7mm 0; break-inside: avoid; }
+.toc a  { color: var(--ink); text-decoration: none; display: block; }
+.toc a::after { content: leader(". ") target-counter(attr(href), page);
+                font: 600 9.5pt "BookEnglish"; color: var(--leaf); }
+.toc .num { display: inline-block; width: 9mm; font-weight: 700; color: var(--leaf); }
+
+.toc li.toc-1 { margin-top: 2.5mm; border-top: 0.5pt solid var(--line); padding-top: 3mm; }
+.toc li.toc-1 a { font: 700 11.5pt "BookEnglish"; color: var(--accent); }
+.toc li.toc-2 { padding-left: 9mm; }
+.toc li.toc-2 a { font: 400 10.5pt "BookEnglish"; }
+.toc li.toc-3 { padding-left: 18mm; }
+.toc li.toc-3 a { font: italic 400 9.5pt "BookEnglish"; }
+.toc li.toc-3 a::after, .toc li.toc-2 a::after { font-size: 9pt; }
+
+/* ==========================================================
+   BODY: chapters, sub-chapters, duas
+   ========================================================== */
+.mainmatter { page: main; break-before: right; }   /* the book proper starts on a right-hand page */
+.backmatter { break-before: page; }
+.dua.starts-chapter { break-before: page; }
+.chapters-recto .dua.starts-chapter, .chapters-recto .backmatter { break-before: right; }
+
+/* chapter opener: generous head space, number, centred title, ornament */
+.chapter { padding-top: 16mm; text-align: center; break-after: avoid; }
+.chapter-title { display: block; margin: 0; font: 700 25pt/1.25 "BookEnglish"; color: var(--accent);
+                 break-after: avoid; }
+.chapter-num { display: block; width: 14mm; height: 14mm; margin: 0 auto 6mm; border-radius: 50%;
+               background: var(--accent); color: #fff;
+               font: 700 14pt/14mm "BookEnglish"; text-align: center; }
+.chapter-name { display: block; string-set: chapter content(); }
+.chapter .heading-note { text-align: left; }
+
+.back-title { display: block; padding-top: 16mm; text-align: center; margin: 0;
+              font: 700 25pt/1.25 "BookEnglish"; color: var(--accent); string-set: chapter content(); }
+.sources { width: 100%; border-collapse: collapse; margin-top: 2mm; }
+.sources td { padding: 2.2mm 0; border-bottom: 0.5pt solid var(--line); font-size: 10pt; }
+.sources .abbr { width: 28mm; font: 700 9.5pt "BookEnglish"; color: var(--leaf); }
+
+.head-2, .head-3, .chapter { break-after: avoid; }
+.sub-title {
+  font: 700 14pt/1.3 "BookEnglish"; color: var(--leaf);
+  margin: 9mm 0 4mm; padding-left: 3.5mm; border-left: 1.4mm solid var(--sage);
+  break-after: avoid;
+}
+.subsub-title { font: italic 700 11.5pt/1.3 "BookEnglish"; color: var(--leaf);
+                margin: 7mm 0 3mm; break-after: avoid; }
+
+.dua { margin: 0 0 12mm; }
+.dua-top { break-inside: avoid; }          /* heading + reference + Arabic stay together */
+.layout-page .dua { break-before: page; }
+
+/* number badge sitting on a hairline (plain blocks: flex boxes ignore keep-with-next) */
+.dua-head { position: relative; height: 6.5mm; margin: 0 0 3mm; break-after: avoid; }
+.dua-head::before { content: ""; position: absolute; left: 0; right: 0; top: 3.25mm;
+                    border-top: 0.5pt solid var(--line); }
+.dua-num { position: relative; display: inline-block; background: var(--leaf); color: #fff;
+           border-radius: 1.2mm; font: 600 9pt/1 "BookEnglish"; padding: 1.5mm 2.8mm; }
+
+/* fallback heading for flat JSON data without sections */
+.dua-title, .about .dua-title { font: 700 17pt/1.3 "BookEnglish"; color: var(--accent); margin: 0 0 6mm; }
+.dua-title .num { margin-right: 2mm; }
+
+.note {
+  background: var(--tint);
+  border-inline-start: 1.2mm solid var(--leaf);
+  padding: 3.5mm 5mm;
+  margin: 3mm 0 6mm;
+  break-inside: avoid;
+}
+.note p { margin: 0 0 1.5mm; }
+.note p:last-child { margin: 0; }
+.heading-note { margin-top: 0; font-size: 9.5pt; }
+
+/* AsciiDoc compound blocks retained by the syntax parser. */
+.adoc-sidebar, .adoc-admonition, .adoc-open, .adoc-quote, .adoc-example {
+  margin: 3mm 0 6mm; padding: 3mm 4mm; border: 0.5pt solid var(--line);
+  border-inline-start: 1.2mm solid var(--leaf); break-inside: avoid; text-align: left;
+  font-size: 9.2pt; line-height: 1.5;
+}
+.adoc-sidebar h4, .adoc-admonition strong, .adoc-open h4, .adoc-quote h4, .adoc-example h4 {
+  display: block; margin: 0 0 1.8mm; color: var(--leaf);
+  font: 600 8pt "BookEnglish"; letter-spacing: 0.08em;
+}
+.adoc-sidebar p, .adoc-admonition p, .adoc-open p, .adoc-quote p, .adoc-example p {
+  margin: 0 0 1.7mm;
+}
+.adoc-sidebar p:last-child, .adoc-admonition p:last-child { margin-bottom: 0; }
+.adoc-sidebar ul, .adoc-sidebar ol, .adoc-admonition ul, .adoc-admonition ol {
+  margin: 1mm 0 2mm; padding-left: 6mm;
+}
+.adoc-sidebar li, .adoc-admonition li { margin: 0 0 0.6mm; }
+.credit { font: italic 400 8pt "BookEnglish"; color: var(--leaf); margin-top: 1.5mm !important; text-align: right; }
+
+/* the one fixed place for notes: after translation, before the reference */
+.dua-note { margin: 3mm 0 4mm; padding-left: 4mm; border-left: 0.8mm solid var(--sage);
+            font-size: 9.5pt; line-height: 1.55; break-inside: avoid; }
+.dua-note p { margin: 0 0 1.5mm; }
+.dua-note p:last-child { margin: 0; }
+.dua-note-head { display: block; font: 600 7.5pt "BookEnglish"; letter-spacing: 0.14em;
+                 text-transform: uppercase; color: var(--leaf); margin-bottom: 1mm; }
+
+.tr-bn { font-family: "BookBangla", "BookEnglish"; line-height: 1.8; }
+
+.line { break-inside: avoid; }
+
+/* ---------- WORD GRID ----------
+   Right-to-left reading order, wrapping rows, centred last row. */
+.words { direction: rtl; margin: 5mm 0 2mm; }
+
+.word .ar {
+  font: 400 21pt/1.9 "BookArabic";
+  text-align: center;
+  color: var(--ink);
+}
+.quran .word .ar, .quran .arabic-flow { font-family: "BookArabic"; }
+.word .tl {
+  font: italic 400 8pt/1.2 "BookEnglish"; color: var(--leaf);
+  text-align: center; direction: ltr; margin: -1mm 0 1.2mm; padding: 0 1mm;
+}
+.word .gloss {
+  border: 0.5pt solid var(--line);
+  padding: 2mm 4mm;
+  text-align: center;
+  font: 400 10pt/1.4 "BookEnglish";
+  direction: ltr;
+}
+.gloss .g-bn { display: block; font-family: "BookBangla", "BookEnglish"; font-size: 9.5pt; color: var(--accent); }
+
+/* Variant A: flexbox */
+.grid-flex { display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center; }
+.grid-flex .word { margin-bottom: 3mm; }
+.grid-flex .word .gloss { margin-inline-start: -0.5pt; }
+
+/* Variant B: inline-block fallback */
+.grid-inline { text-align: center; }
+.grid-inline .word { display: inline-block; vertical-align: top; margin-bottom: 3mm; }
+.grid-inline .word .gloss { margin-inline-start: -0.5pt; }
+
+/* plain Arabic (duas without word-by-word data) */
+.arabic-flow { font: 400 21pt/2.1 "BookArabic"; text-align: right; color: var(--ink);
+               margin: 2mm 0 3mm; }
+
+/* meaning of a short phrase (follows its word grid) */
+.phrase {
+  margin: 0 0 5mm; padding: 0.5mm 0 0.5mm 4mm; border-left: 0.8mm solid var(--sage);
+  font: 400 9.5pt/1.5 "BookEnglish"; color: var(--accent); break-inside: avoid;
+}
+.phrase span { display: block; }
+.phrase .tr-bn { font-size: 9.5pt; }
+
+.translit { margin: 2mm 0 4mm; font: italic 400 9.5pt/1.6 "BookEnglish"; color: var(--leaf); }
+.translit-head { display: block; font: 600 7.5pt "BookEnglish"; font-style: normal;
+                 letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 1mm; }
+
+/* ---------- REFERENCE BLOCK ---------- */
+.reference {
+  margin: 5mm 0 0; padding-top: 2.5mm; border-top: 0.5pt solid var(--line);
+  font-size: 9pt; line-height: 1.5; break-inside: avoid;
+  break-before: avoid;            /* keep the reference with the end of its dua */
+}
+.ref-head { font: 600 7.5pt "BookEnglish"; letter-spacing: 0.14em;
+            text-transform: uppercase; color: var(--leaf); margin: 0 0 1.5mm; }
+.ref-label { font-style: italic; color: var(--accent); margin: 0 0 1.2mm; }
+.ref-sources { list-style: none; margin: 0 0 1.2mm; padding: 0; }
+.ref-sources li { margin: 0 0 0.6mm; }
+.ref-sources .src  { font-weight: 700; color: var(--accent); }
+.ref-sources .nums { color: var(--ink); }
+.ref-comment { font-size: 8.5pt; color: #55644d; margin: 1.2mm 0; }
+.ref-links { margin: 1.2mm 0 0; font-size: 7.5pt; line-height: 1.35; }
+.ref-links a { display: block; color: var(--leaf); text-decoration: none;
+               word-break: break-all; overflow-wrap: anywhere; margin: 0 0 0.6mm; }
+
+.ref { font: italic 400 9pt "BookEnglish"; color: var(--accent); margin: 2mm 0 0; }
+
+/* ==========================================================
+   ABOUT
+   ========================================================== */
+.about p { margin: 0 0 5mm; }
+.about .links { list-style: none; padding: 0; margin: 0 0 10mm; }
+.about .links li { padding: 2mm 0; border-bottom: 0.5pt solid var(--line); }
+.about .links span { display: inline-block; width: 38mm; font-weight: 700; }
+.about .links a { color: var(--leaf); }
+.free-note { font: 600 9pt "BookEnglish"; letter-spacing: 0.15em; color: var(--accent);
+             text-align: center; margin-top: 20mm; }
+
+
+/* ==========================================================
+   DUA SECTIONS: Reference / Arabic / Word-by-Word / Bangla / English / Note
+   ========================================================== */
+.sect { margin: 0 0 5mm; }
+.sect-label { font: 600 7.5pt "BookEnglish"; letter-spacing: 0.14em; text-transform: uppercase;
+              color: var(--leaf); margin: 0 0 1.6mm; break-after: avoid; }
+
+/* the reference block sits ABOVE the Arabic and is a quiet line of small print */
+.sect.reference { margin: 0 0 4mm; padding: 0 0 2mm; border-bottom: 0.5pt solid var(--line); }
+
+/* the dua: Arabic only. English notes stay between the lines where the source has them */
+.arabic-text { margin: 0 0 6mm; }
+.arabic-line { font: 400 22pt/2.05 "BookArabic"; text-align: right; color: var(--ink);
+               margin: 0; orphans: 2; widows: 2; }
+.arabic-text.quran .arabic-line { font-family: "BookArabic"; }
+.inline-note { font: italic 400 9.5pt/1.5 "BookEnglish"; color: var(--leaf); text-align: left;
+               margin: 1.5mm 0 2mm; padding: 1mm 0 1mm 3.5mm; border-left: 0.8mm solid var(--sage);
+               break-inside: avoid; }
+.inline-note.tr-bn { font-family: "BookBangla", "BookEnglish"; font-style: normal; }
+
+/* word-by-word: its own section, a table */
+.wbw-sect { margin: 0 0 6mm; }
+table.wbw { width: 100%; border-collapse: collapse; table-layout: fixed; }
+table.wbw thead { display: table-header-group; }          /* repeated when the table runs over a page */
+table.wbw tr { break-inside: avoid; }
+.wbw-title th { text-align: left; padding: 0 0 1.6mm; font: 600 7.5pt "BookEnglish";
+                letter-spacing: 0.14em; text-transform: uppercase; color: var(--leaf);
+                border: none; break-after: avoid; }
+.wbw-cols th { padding: 1.4mm 2mm; font: 600 7pt "BookEnglish"; letter-spacing: 0.1em;
+               text-transform: uppercase; color: #fff; background: var(--leaf); text-align: left; }
+.wbw-cols th.c-ar { text-align: right; }
+.wbw td { padding: 0.7mm 2mm; border-bottom: 0.4pt solid var(--line); vertical-align: middle;
+          font: 400 9pt/1.4 "BookEnglish"; }
+.wbw td.c-bn { font-family: "BookBangla", "BookEnglish"; font-size: 8.8pt; color: var(--accent); }
+.wbw td.c-ar { text-align: right; direction: rtl; width: 34%; }
+.wbw td .ar { font: 400 16pt/1.55 "BookArabic"; color: var(--ink); }
+.wbw-sect.quran td .ar { font-family: "BookArabic"; }
+.wbw td .tl { display: block; direction: ltr; text-align: right; font: italic 400 7.5pt/1.2 "BookEnglish";
+              color: var(--leaf); margin-top: -0.8mm; }
+.wbw tr.gstart + tr.gstart td, .wbw tr.phrase-row + tr.gstart td { border-top: 0.9pt solid var(--sage); }
+.wbw tr.phrase-row td { background: var(--tint); border-bottom: 0.4pt solid var(--line);
+                        font: italic 400 9.5pt/1.5 "BookEnglish"; color: var(--accent); }
+.wbw tr.phrase-row span { display: block; }
+.wbw tr.note-row td { border: none; padding: 1.5mm 0 1mm 3.5mm; border-left: 0.8mm solid var(--sage);
+                      font: italic 400 9.5pt/1.5 "BookEnglish"; color: var(--leaf); }
+
+/* translations: label + text, one section each */
+.trans-sect p { margin: 0; line-height: 1.75; }
+.trans-sect .tr-bn { font-size: 10.5pt; }
+.trans-sect { padding-left: 4mm; border-left: 0.8mm solid var(--sage); break-inside: avoid; }
+.translit-sect { break-inside: avoid; }
+
+/* references appendix at the back of the book */
+.refs-chapter { font: 700 13pt/1.3 "BookEnglish"; color: var(--accent); margin: 8mm 0 3mm;
+                padding-bottom: 1.2mm; border-bottom: 0.9pt solid var(--sage); break-after: avoid; }
+.refs-entry { display: flex; gap: 4mm; padding: 2mm 0; border-bottom: 0.4pt solid var(--line); break-inside: avoid; }
+.refs-num { flex: none; width: 24mm; font: 600 9pt "BookEnglish"; color: var(--leaf); }
+.refs-link { color: var(--leaf); text-decoration: none; }
+.refs-link::after { content: "  p. " target-counter(attr(href), page); color: var(--sage); font-weight: 400; }
+.refs-body { flex: 1; font-size: 9pt; line-height: 1.5; }
+.refs-body p { margin: 0 0 1mm; }
+
+.credits { margin: 2mm 0 0; padding-left: 5mm; font-size: 9pt; line-height: 1.6; color: var(--ink); }
+
+/* ==========================================================
+   SCHOLARLY DESIGN REFINEMENT
+   Plain section labels, quiet references, and a lighter table.
+   ========================================================== */
+:root {
+  --row-line: #e2e7dd;
+}
+
+/* Running heads remain useful navigation, but no longer need rules. */
+@page main:left {
+  @top-left { border-bottom: none; padding-bottom: 3mm; }
+  @top-right { border-bottom: none; padding-bottom: 3mm; }
+}
+@page main:right {
+  @top-left { border-bottom: none; padding-bottom: 3mm; }
+  @top-right { border-bottom: none; padding-bottom: 3mm; }
+}
+@page toc:left {
+  @top-left { border-bottom: none; padding-bottom: 3mm; }
+  @top-right { border-bottom: none; padding-bottom: 3mm; }
+}
+@page toc:right {
+  @top-left { border-bottom: none; padding-bottom: 3mm; }
+  @top-right { border-bottom: none; padding-bottom: 3mm; }
+}
+
+/* Dua numbers stand on their own instead of interrupting a long rule. */
+.dua-head { height: auto; min-height: 6.5mm; }
+.dua-head::before { content: none; display: none; }
+
+/* Section labels are simple typographic signposts. */
+.sect { margin: 0 0 6mm; }
+.sect-label,
+.ref-head,
+.dua-note-head {
+  font-size: 7.8pt;
+  letter-spacing: 0.12em;
+  color: var(--leaf);
+  margin-bottom: 1.8mm;
+}
+
+/* References: no enclosing rules or box. */
+.reference,
+.sect.reference {
+  margin: 2mm 0 5mm;
+  padding: 0;
+  border: 0;
+  font-size: 9pt;
+}
+.reference .ref-sources { margin-bottom: 0; }
+.reference .ref-sources li { margin-bottom: 0.8mm; }
+
+/* Word-by-word translation: keep structure, reduce visual weight. */
+.wbw-sect { margin: 0 0 7mm; }
+table.wbw th,
+table.wbw td {
+  border-left: 0;
+  border-right: 0;
+}
+.wbw-title th {
+  padding: 0 0 2mm;
+  font-size: 7.8pt;
+  letter-spacing: 0.12em;
+  border: 0;
+}
+.wbw-cols th {
+  padding: 1.5mm 2.2mm;
+  color: var(--accent);
+  background: #edf1e8;
+  border: 0;
+  border-bottom: 0.55pt solid #d5ddce;
+  font-size: 7pt;
+  letter-spacing: 0.08em;
+}
+.wbw td {
+  padding: 1mm 2.2mm;
+  border-bottom: 0.35pt solid var(--row-line);
+  font-size: 9.1pt;
+  line-height: 1.45;
+}
+.wbw td .ar { font-size: 16.5pt; line-height: 1.5; }
+.wbw tr.gstart + tr.gstart td,
+.wbw tr.phrase-row + tr.gstart td {
+  border-top: 0;
+}
+.wbw tr.phrase-row td {
+  background: #f6f8f2;
+  border-bottom: 0.35pt solid var(--row-line);
+  padding-top: 1.2mm;
+  padding-bottom: 1.2mm;
+}
+
+/* Translation paragraphs use spacing and typography, not vertical bars. */
+.trans-sect {
+  margin: 0 0 6mm;
+  padding: 0;
+  border: 0;
+  break-inside: avoid;
+}
+.trans-sect p { line-height: 1.8; }
+.trans-sect .tr-bn { font-size: 10.7pt; line-height: 1.9; }
+.trans-sect .tr-en { font-size: 10.3pt; }
+
+/* Secondary headings are plain and typographic rather than boxed or ruled. */
+.sub-title {
+  padding-left: 0;
+  border-left: 0;
+  font-size: 13.5pt;
+  margin: 8mm 0 3.5mm;
+}
+.subsub-title { margin: 6mm 0 2.5mm; }
+.refs-chapter { padding-bottom: 0; border-bottom: 0; }
+
+/* Notes keep their semantic distinction, but the label carries the hierarchy. */
+.dua-note { padding-left: 0; border-left: 0; margin: 4mm 0 5mm; }
