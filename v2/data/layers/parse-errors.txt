@@ -1,0 +1,8 @@
+PARSE ERRORS: 3  (nothing was auto-corrected; fix duas.adoc and run again)
+==============================================================================
+
+     3  ENTRY_WITHOUT_ARABIC
+
+duas.adoc line 2179: [ENTRY_WITHOUT_ARABIC] no Arabic text and no word-by-word at all: SAN 1617 (T); SAN 5535 (T); SAN 898 (N); SD 766 (T); SIM 1356 (N); SM 770 (T)   (Salah > What to say after the Takbir)
+duas.adoc line 2338: [ENTRY_WITHOUT_ARABIC] no Arabic text and no word-by-word at all: SD 871; MAM 1200; SAN 1046; SM 485 (T)   (Salah > Invocation in Bowing and Prostrations)
+duas.adoc line 2577: [ENTRY_WITHOUT_ARABIC] no Arabic text and no word-by-word at all: SAN 1060; SAN 1069   (Salah > Raise Head from Bowing)
