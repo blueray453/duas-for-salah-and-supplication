@@ -1,353 +1,353 @@
 DUA BOOK - DATA REPORT
 ============================================================
 
-268 duas in the book, 171 with word-by-word.
+271 duas in the book, 159 with word-by-word.
 
 Annotation keys vs Arabic: OK, every key resolves to Arabic
 
 Summary (number of duas affected)
 ------------------------------------------------------------
-     3  SKIPPED_NO_ARABIC        entries left out of the book (no Arabic text)
      0  NO_REFERENCE             duas without any source
      7  REFERENCE_TEXT_ONLY      duas whose reference is free text only (no book + number)
-    97  NO_WBW                   duas without word-by-word
-    12  AUTO_FILLED_WBW          word-by-word filled from the Quran word file (no Bangla)
+   112  NO_WBW                   duas without word-by-word
+     0  AUTO_FILLED_WBW          word-by-word filled from the Quran word file (no Bangla)
     18  WBW_NO_ENGLISH           duas with word-by-word cells lacking English
      1  WBW_NO_BANGLA            duas with word-by-word cells lacking Bangla
     19  WBW_ARABIC_MISMATCH      word rows that do not rebuild the Arabic text
-   108  NO_BANGLA_TRANSLATION    duas without a Bangla translation (nothing printed)
-    34  NO_ENGLISH_TRANSLATION   duas without an original English translation (nothing printed)
-     5  AUTO_FILLED_ENGLISH      English filled from Sahih International
+   112  NO_BANGLA_TRANSLATION    duas without a Bangla translation (nothing printed)
+    42  NO_ENGLISH_TRANSLATION   duas without an original English translation (nothing printed)
+     0  AUTO_FILLED_ENGLISH      English filled from Sahih International
      3  QURAN_MISMATCH           Quran duas whose Arabic is not inside the cited verse
 
 Details: book number, dua id, chapter > sub-chapter, line in duas.adoc
 ------------------------------------------------------------
 
-[SKIPPED_NO_ARABIC] entries left out of the book (no Arabic text)
-  -      -     Salah > What to say after the Takbir  (adoc line 2180)  left out of the book, no Arabic text: SAN 1617 (T); SAN 5535 (T); SAN 898 (N); SD 766 (T); SIM 1356 (N); SM 770 (T)
-  -      -     Salah > Invocation in Bowing and Prostrations  (adoc line 2339)  left out of the book, no Arabic text: SD 871; MAM 872; MAM 1200; SAN 1046; SM 485 (T)
-  -      -     Salah > Raise Head from Bowing  (adoc line 2579)  left out of the book, no Arabic text: SAN 1060; SAN 1069
-
 [REFERENCE_TEXT_ONLY] duas whose reference is free text only (no book + number)
-  4.36   d091  Salah > Qunoot - e - Naazilah  (adoc line 3717)  only a free-text citation, no book + number: as-Sunan al-Kubra lil-Bayhaqī 3143; Grade: Sahih (authentic) accordin
-  4.37   d092  Salah > Qunoot - e - Naazilah  (adoc line 3749)  only a free-text citation, no book + number: narrated by Ibn Khuzaymah in his Saheeh (1100) via ‘Urwah ibn az-Zubay
-  8.9    d134  Istiqamat, Shirk & Nifak  (adoc line 5323)  only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in 
-  10.4   d140  Knowledge  (adoc line 5561)  only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in 
-  27.12  d263  Misc > Dua For Muslim Ummah  (adoc line 10409)  only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in 
-  27.13  d264  Misc > Dua For Muslim Ummah  (adoc line 10457)  only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in 
-  27.14  d265  Misc > Dua For Muslim Ummah  (adoc line 10494)  only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in 
+  4.36   d091  Salah > Qunoot - e - Naazilah  (adoc line 3697)  only a free-text citation, no book + number: as-Sunan al-Kubra lil-Bayhaqī 3143; Grade: Sahih (authentic) accordin
+  4.37   d092  Salah > Qunoot - e - Naazilah  (adoc line 3729)  only a free-text citation, no book + number: narrated by Ibn Khuzaymah in his Saheeh (1100) via ‘Urwah ibn az-Zubay
+  8.9    d136  Istiqamat, Shirk & Nifak  (adoc line 5290)  only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in 
+  10.4   d142  Knowledge  (adoc line 5528)  only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in 
+  27.12  d266  Misc > Dua For Muslim Ummah  (adoc line 10398)  only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in 
+  27.13  d267  Misc > Dua For Muslim Ummah  (adoc line 10447)  only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in 
+  27.14  d268  Misc > Dua For Muslim Ummah  (adoc line 10483)  only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in 
 
 [NO_WBW] duas without word-by-word
-  1.10   d010  Praise Allah Quran  (adoc line 114)  no word-by-word
-  2.3    d014  Praise Allah Hadith  (adoc line 294)  no word-by-word
-  2.4    d015  Praise Allah Hadith  (adoc line 323)  no word-by-word
-  2.5    d016  Praise Allah Hadith  (adoc line 353)  no word-by-word
-  2.6    d017  Praise Allah Hadith  (adoc line 383)  no word-by-word
-  2.7    d018  Praise Allah Hadith  (adoc line 410)  no word-by-word
-  2.8    d019  Praise Allah Hadith  (adoc line 441)  no word-by-word
-  2.9    d020  Praise Allah Hadith  (adoc line 470)  no word-by-word
-  4.23   d078  Salah > Last Sitting  (adoc line 2907)  no word-by-word
-  4.36   d091  Salah > Qunoot - e - Naazilah  (adoc line 3717)  no word-by-word
-  4.38   d093  Salah > After Taslim  (adoc line 3841)  no word-by-word
-  4.39   d094  Salah > After Taslim  (adoc line 3868)  no word-by-word
-  4.40   d095  Salah > After Taslim  (adoc line 3896)  no word-by-word
-  4.46   d101  Salah > After Taslim  (adoc line 4155)  no word-by-word
-  5.1    d102  Regular Amal  (adoc line 4185)  no word-by-word
-  5.2    d103  Regular Amal  (adoc line 4192)  no word-by-word
-  5.4    d105  Regular Amal  (adoc line 4316)  no word-by-word
-  5.5    d106  Regular Amal  (adoc line 4343)  no word-by-word
-  5.6    d107  Regular Amal  (adoc line 4370)  no word-by-word
-  5.7    d108  Regular Amal > Protection (Pre)  (adoc line 4404)  no word-by-word
-  5.11   d112  Regular Amal > Protection (Pre)  (adoc line 4565)  no word-by-word
-  6.1    d113  Regular Zikir  (adoc line 4597)  no word-by-word
-  6.2    d114  Regular Zikir  (adoc line 4605)  no word-by-word
-  6.3    d115  Regular Zikir  (adoc line 4656)  no word-by-word
-  6.4    d116  Regular Zikir  (adoc line 4662)  no word-by-word
-  6.5    d117  Regular Zikir  (adoc line 4669)  no word-by-word
-  6.6    d118  Regular Zikir  (adoc line 4705)  no word-by-word
-  6.8    d120  Regular Zikir  (adoc line 4763)  no word-by-word
-  7.1    d121  Istighfar  (adoc line 4776)  no word-by-word
-  8.6    d131  Istiqamat, Shirk & Nifak  (adoc line 5201)  no word-by-word
-  10.1   d137  Knowledge  (adoc line 5464)  no word-by-word
-  10.4   d140  Knowledge  (adoc line 5561)  no word-by-word
-  11.1   d143  Ism-Azam  (adoc line 5695)  no word-by-word
-  11.5   d147  Ism-Azam  (adoc line 5870)  no word-by-word
-  11.6   d148  Ism-Azam  (adoc line 5897)  no word-by-word
-  11.7   d149  Ism-Azam  (adoc line 5925)  no word-by-word
-  12.2   d151  Umrah  (adoc line 6021)  no word-by-word
-  14.1   d154  When Under Surprise Attack  (adoc line 6136)  no word-by-word
-  17.2   d158  After Tragedy  (adoc line 6381)  no word-by-word
-  18.2   d161  Poverty  (adoc line 6549)  no word-by-word
-  18.3   d162  Poverty  (adoc line 6578)  no word-by-word
-  18.7   d166  Poverty  (adoc line 6748)  no word-by-word
-  19.1   d167  Wealth  (adoc line 6778)  no word-by-word
-  20.2   d169  Health  (adoc line 6846)  no word-by-word
-  20.3   d170  Health  (adoc line 6873)  no word-by-word
-  20.4   d171  Health  (adoc line 6902)  no word-by-word
-  21.2   d173  Distress  (adoc line 6972)  no word-by-word
-  23.1   d179  Ruqya (For Self)  (adoc line 7281)  no word-by-word
-  23.2   d180  Ruqya (For Self)  (adoc line 7312)  no word-by-word
-  23.3   d181  Ruqya (For Self)  (adoc line 7338)  no word-by-word
-  23.4   d182  Ruqya (For Self)  (adoc line 7364)  no word-by-word
-  23.5   d183  Ruqya (For Self)  (adoc line 7390)  no word-by-word
-  24.1   d184  Ruqya (For Others)  (adoc line 7419)  no word-by-word
-  24.2   d185  Ruqya (For Others)  (adoc line 7446)  no word-by-word
-  25.5   d190  Dua Memorize (Important)  (adoc line 7713)  no word-by-word
-  26.2   d194  Masnoon Dua > Entering Masjid  (adoc line 7932)  no word-by-word
-  26.3   d195  Masnoon Dua > Exiting Masjid  (adoc line 7962)  no word-by-word
-  26.4   d196  Masnoon Dua > Exiting Masjid  (adoc line 7990)  no word-by-word
-  26.6   d198  Masnoon Dua > Azan  (adoc line 8070)  no word-by-word
-  26.7   d199  Masnoon Dua > Eating  (adoc line 8101)  no word-by-word
-  26.8   d200  Masnoon Dua > Eating  (adoc line 8112)  no word-by-word
-  26.9   d201  Masnoon Dua > Eating  (adoc line 8124)  no word-by-word
-  26.13  d205  Masnoon Dua > Eating  (adoc line 8284)  no word-by-word
-  26.14  d206  Masnoon Dua > Eating  (adoc line 8313)  no word-by-word
-  26.15  d207  Masnoon Dua > Eating  (adoc line 8340)  no word-by-word
-  26.16  d208  Masnoon Dua > Eating  (adoc line 8368)  no word-by-word
-  26.17  d209  Masnoon Dua > Going to Toilet  (adoc line 8406)  no word-by-word
-  26.18  d210  Masnoon Dua > Sleeping  (adoc line 8415)  no word-by-word
-  26.21  d213  Masnoon Dua > Sleeping  (adoc line 8574)  no word-by-word
-  26.25  d217  Masnoon Dua > Sleeping  (adoc line 8770)  no word-by-word
-  26.26  d218  Masnoon Dua > Sleeping  (adoc line 8799)  no word-by-word
-  26.27  d219  Masnoon Dua > Sleeping  (adoc line 8829)  no word-by-word
-  26.28  d220  Masnoon Dua > Sleeping  (adoc line 8857)  no word-by-word
-  26.29  d221  Masnoon Dua > Sleeping  (adoc line 8883)  no word-by-word
-  26.30  d222  Masnoon Dua > Sleeping  (adoc line 8909)  no word-by-word
-  26.33  d225  Masnoon Dua > Sleeping  (adoc line 9032)  no word-by-word
-  26.34  d226  Masnoon Dua > Sleeping  (adoc line 9060)  no word-by-word
-  26.35  d227  Masnoon Dua > Sleeping  (adoc line 9088)  no word-by-word
-  26.36  d228  Masnoon Dua > Sleeping  (adoc line 9116)  no word-by-word
-  26.37  d229  Masnoon Dua > Sleeping  (adoc line 9146)  no word-by-word
-  26.38  d230  Masnoon Dua > Wake Up  (adoc line 9176)  no word-by-word
-  26.39  d231  Masnoon Dua > Wake Up  (adoc line 9205)  no word-by-word
-  26.40  d232  Masnoon Dua > Wake Up At Night  (adoc line 9244)  no word-by-word
-  26.42  d234  Masnoon Dua > Going Out of Home  (adoc line 9352)  no word-by-word
-  26.46  d238  Masnoon Dua > Going Out of Home  (adoc line 9510)  no word-by-word
-  26.47  d239  Masnoon Dua > Going Out of Home  (adoc line 9538)  no word-by-word
-  26.49  d241  Masnoon Dua > Return from Journey  (adoc line 9596)  no word-by-word
-  26.50  d242  Masnoon Dua > Return from Journey  (adoc line 9625)  no word-by-word
-  26.51  d243  Masnoon Dua > Saying Farewell (Valediction)  (adoc line 9656)  no word-by-word
-  26.52  d244  Masnoon Dua > Saying Farewell (Valediction)  (adoc line 9685)  no word-by-word
-  26.53  d245  Masnoon Dua > Saying Farewell (Valediction)  (adoc line 9714)  no word-by-word
-  26.54  d246  Masnoon Dua > Saying Farewell (Valediction)  (adoc line 9742)  no word-by-word
-  26.59  d251  Masnoon Dua > For Host  (adoc line 9979)  no word-by-word
-  27.2   d253  Misc  (adoc line 10017)  no word-by-word
-  27.7   d258  Misc  (adoc line 10202)  no word-by-word
-  27.8   d259  Misc  (adoc line 10229)  no word-by-word
-  27.17  d268  Misc > Rain  (adoc line 10622)  no word-by-word
-
-[AUTO_FILLED_WBW] word-by-word filled from the Quran word file (no Bangla)
-  1.1    d001  Praise Allah Quran  (adoc line 28)  English word-by-word from english-wbw-translation.json; no Bangla (please review)
-  1.2    d002  Praise Allah Quran  (adoc line 38)  English word-by-word from english-wbw-translation.json; no Bangla (please review)
-  1.3    d003  Praise Allah Quran  (adoc line 58)  English word-by-word from english-wbw-translation.json; no Bangla (please review)
-  1.4    d004  Praise Allah Quran  (adoc line 66)  English word-by-word from english-wbw-translation.json; no Bangla (please review)
-  1.5    d005  Praise Allah Quran  (adoc line 74)  English word-by-word from english-wbw-translation.json; no Bangla (please review)
-  1.6    d006  Praise Allah Quran  (adoc line 82)  English word-by-word from english-wbw-translation.json; no Bangla (please review)
-  1.7    d007  Praise Allah Quran  (adoc line 90)  English word-by-word from english-wbw-translation.json; no Bangla (please review)
-  1.8    d008  Praise Allah Quran  (adoc line 98)  English word-by-word from english-wbw-translation.json; no Bangla (please review)
-  1.9    d009  Praise Allah Quran  (adoc line 106)  English word-by-word from english-wbw-translation.json; no Bangla (please review)
-  1.11   d011  Praise Allah Quran  (adoc line 122)  English word-by-word from english-wbw-translation.json; no Bangla (please review)
-  26.48  d240  Masnoon Dua > Get in Vehicle  (adoc line 9569)  English word-by-word from english-wbw-translation.json; no Bangla (please review)
-  27.1   d252  Misc  (adoc line 10011)  English word-by-word from english-wbw-translation.json; no Bangla (please review)
+  1.1    d001  Praise Allah Quran  (adoc line 29)  no word-by-word
+  1.2    d002  Praise Allah Quran  (adoc line 39)  no word-by-word
+  1.3    d003  Praise Allah Quran  (adoc line 59)  no word-by-word
+  1.4    d004  Praise Allah Quran  (adoc line 67)  no word-by-word
+  1.5    d005  Praise Allah Quran  (adoc line 75)  no word-by-word
+  1.6    d006  Praise Allah Quran  (adoc line 83)  no word-by-word
+  1.7    d007  Praise Allah Quran  (adoc line 91)  no word-by-word
+  1.8    d008  Praise Allah Quran  (adoc line 99)  no word-by-word
+  1.9    d009  Praise Allah Quran  (adoc line 107)  no word-by-word
+  1.10   d010  Praise Allah Quran  (adoc line 115)  no word-by-word
+  1.11   d011  Praise Allah Quran  (adoc line 123)  no word-by-word
+  2.3    d014  Praise Allah Hadith  (adoc line 295)  no word-by-word
+  2.4    d015  Praise Allah Hadith  (adoc line 325)  no word-by-word
+  2.5    d016  Praise Allah Hadith  (adoc line 355)  no word-by-word
+  2.6    d017  Praise Allah Hadith  (adoc line 384)  no word-by-word
+  2.7    d018  Praise Allah Hadith  (adoc line 412)  no word-by-word
+  2.8    d019  Praise Allah Hadith  (adoc line 443)  no word-by-word
+  2.9    d020  Praise Allah Hadith  (adoc line 472)  no word-by-word
+  4.23   d078  Salah > Last Sitting  (adoc line 2887)  no word-by-word
+  4.36   d091  Salah > Qunoot - e - Naazilah  (adoc line 3697)  no word-by-word
+  4.38   d093  Salah > After Taslim  (adoc line 3822)  no word-by-word
+  4.39   d094  Salah > After Taslim  (adoc line 3848)  no word-by-word
+  4.40   d095  Salah > After Taslim  (adoc line 3877)  no word-by-word
+  4.46   d101  Salah > After Taslim  (adoc line 4134)  no word-by-word
+  5.1    d102  Regular Amal  (adoc line 4165)  no word-by-word
+  5.2    d103  Regular Amal  (adoc line 4172)  no word-by-word
+  5.4    d105  Regular Amal  (adoc line 4296)  no word-by-word
+  5.5    d106  Regular Amal  (adoc line 4323)  no word-by-word
+  5.6    d107  Regular Amal  (adoc line 4350)  no word-by-word
+  5.7    d108  Regular Amal > Protection (Pre)  (adoc line 4384)  no word-by-word
+  5.11   d112  Regular Amal > Protection (Pre)  (adoc line 4545)  no word-by-word
+  6.1    d113  Regular Zikir  (adoc line 4577)  no word-by-word
+  6.2    d114  Regular Zikir  (adoc line 4584)  no word-by-word
+  6.3    d115  Regular Zikir  (adoc line 4591)  no word-by-word
+  6.4    d116  Regular Zikir  (adoc line 4601)  no word-by-word
+  6.5    d117  Regular Zikir  (adoc line 4630)  no word-by-word
+  6.6    d118  Regular Zikir  (adoc line 4637)  no word-by-word
+  6.7    d119  Regular Zikir  (adoc line 4644)  no word-by-word
+  6.8    d120  Regular Zikir  (adoc line 4672)  no word-by-word
+  6.10   d122  Regular Zikir  (adoc line 4730)  no word-by-word
+  7.1    d123  Istighfar  (adoc line 4744)  no word-by-word
+  8.6    d133  Istiqamat, Shirk & Nifak  (adoc line 5168)  no word-by-word
+  10.1   d139  Knowledge  (adoc line 5431)  no word-by-word
+  10.4   d142  Knowledge  (adoc line 5528)  no word-by-word
+  11.1   d145  Ism-Azam  (adoc line 5662)  no word-by-word
+  11.5   d149  Ism-Azam  (adoc line 5837)  no word-by-word
+  11.6   d150  Ism-Azam  (adoc line 5864)  no word-by-word
+  11.7   d151  Ism-Azam  (adoc line 5892)  no word-by-word
+  12.2   d153  Umrah  (adoc line 5988)  no word-by-word
+  14.1   d156  When Under Surprise Attack  (adoc line 6103)  no word-by-word
+  17.2   d160  After Tragedy  (adoc line 6349)  no word-by-word
+  18.2   d163  Poverty  (adoc line 6517)  no word-by-word
+  18.3   d164  Poverty  (adoc line 6545)  no word-by-word
+  18.7   d168  Poverty  (adoc line 6716)  no word-by-word
+  19.1   d169  Wealth  (adoc line 6746)  no word-by-word
+  20.2   d171  Health  (adoc line 6814)  no word-by-word
+  20.3   d172  Health  (adoc line 6841)  no word-by-word
+  20.4   d173  Health  (adoc line 6870)  no word-by-word
+  21.2   d175  Distress  (adoc line 6940)  no word-by-word
+  23.1   d181  Ruqya (For Self)  (adoc line 7252)  no word-by-word
+  23.2   d182  Ruqya (For Self)  (adoc line 7283)  no word-by-word
+  23.3   d183  Ruqya (For Self)  (adoc line 7309)  no word-by-word
+  23.4   d184  Ruqya (For Self)  (adoc line 7335)  no word-by-word
+  23.5   d185  Ruqya (For Self)  (adoc line 7361)  no word-by-word
+  24.1   d186  Ruqya (For Others)  (adoc line 7390)  no word-by-word
+  24.2   d187  Ruqya (For Others)  (adoc line 7416)  no word-by-word
+  25.5   d192  Dua Memorize (Important)  (adoc line 7684)  no word-by-word
+  26.2   d196  Masnoon Dua > Entering Masjid  (adoc line 7902)  no word-by-word
+  26.3   d197  Masnoon Dua > Exiting Masjid  (adoc line 7932)  no word-by-word
+  26.4   d198  Masnoon Dua > Exiting Masjid  (adoc line 7960)  no word-by-word
+  26.6   d200  Masnoon Dua > Azan  (adoc line 8041)  no word-by-word
+  26.7   d201  Masnoon Dua > Eating  (adoc line 8071)  no word-by-word
+  26.8   d202  Masnoon Dua > Eating  (adoc line 8083)  no word-by-word
+  26.9   d203  Masnoon Dua > Eating  (adoc line 8094)  no word-by-word
+  26.13  d207  Masnoon Dua > Eating  (adoc line 8258)  no word-by-word
+  26.14  d208  Masnoon Dua > Eating  (adoc line 8287)  no word-by-word
+  26.15  d209  Masnoon Dua > Eating  (adoc line 8314)  no word-by-word
+  26.16  d210  Masnoon Dua > Eating  (adoc line 8342)  no word-by-word
+  26.17  d211  Masnoon Dua > Going to Toilet  (adoc line 8379)  no word-by-word
+  26.18  d212  Masnoon Dua > Sleeping  (adoc line 8389)  no word-by-word
+  26.21  d215  Masnoon Dua > Sleeping  (adoc line 8548)  no word-by-word
+  26.25  d219  Masnoon Dua > Sleeping  (adoc line 8744)  no word-by-word
+  26.26  d220  Masnoon Dua > Sleeping  (adoc line 8773)  no word-by-word
+  26.27  d221  Masnoon Dua > Sleeping  (adoc line 8802)  no word-by-word
+  26.28  d222  Masnoon Dua > Sleeping  (adoc line 8830)  no word-by-word
+  26.29  d223  Masnoon Dua > Sleeping  (adoc line 8856)  no word-by-word
+  26.30  d224  Masnoon Dua > Sleeping  (adoc line 8882)  no word-by-word
+  26.33  d227  Masnoon Dua > Sleeping  (adoc line 9005)  no word-by-word
+  26.34  d228  Masnoon Dua > Sleeping  (adoc line 9033)  no word-by-word
+  26.35  d229  Masnoon Dua > Sleeping  (adoc line 9061)  no word-by-word
+  26.36  d230  Masnoon Dua > Sleeping  (adoc line 9090)  no word-by-word
+  26.37  d231  Masnoon Dua > Sleeping  (adoc line 9120)  no word-by-word
+  26.38  d232  Masnoon Dua > Wake Up  (adoc line 9150)  no word-by-word
+  26.39  d233  Masnoon Dua > Wake Up  (adoc line 9179)  no word-by-word
+  26.40  d234  Masnoon Dua > Wake Up At Night  (adoc line 9217)  no word-by-word
+  26.41  d235  Masnoon Dua > Wake Up At Night  (adoc line 9248)  no word-by-word
+  26.43  d237  Masnoon Dua > Going Out of Home  (adoc line 9342)  no word-by-word
+  26.47  d241  Masnoon Dua > Going Out of Home  (adoc line 9499)  no word-by-word
+  26.48  d242  Masnoon Dua > Going Out of Home  (adoc line 9528)  no word-by-word
+  26.49  d243  Masnoon Dua > Get in Vehicle  (adoc line 9559)  no word-by-word
+  26.50  d244  Masnoon Dua > Return from Journey  (adoc line 9586)  no word-by-word
+  26.51  d245  Masnoon Dua > Return from Journey  (adoc line 9615)  no word-by-word
+  26.52  d246  Masnoon Dua > Saying Farewell (Valediction)  (adoc line 9646)  no word-by-word
+  26.53  d247  Masnoon Dua > Saying Farewell (Valediction)  (adoc line 9675)  no word-by-word
+  26.54  d248  Masnoon Dua > Saying Farewell (Valediction)  (adoc line 9704)  no word-by-word
+  26.55  d249  Masnoon Dua > Saying Farewell (Valediction)  (adoc line 9732)  no word-by-word
+  26.60  d254  Masnoon Dua > For Host  (adoc line 9968)  no word-by-word
+  27.1   d255  Misc  (adoc line 10000)  no word-by-word
+  27.2   d256  Misc  (adoc line 10006)  no word-by-word
+  27.7   d261  Misc  (adoc line 10191)  no word-by-word
+  27.8   d262  Misc  (adoc line 10218)  no word-by-word
+  27.17  d271  Misc > Rain  (adoc line 10612)  no word-by-word
 
 [WBW_NO_ENGLISH] duas with word-by-word cells lacking English
-  2.2    d013  Praise Allah Hadith  (adoc line 187)  73 of 73 cells: يَا | مَنْ | لَا | تَرَاهُ
-  4.11   d066  Salah > Invocation in Bowing  (adoc line 2350)  1 of 14 cells: وَعَصَبِي
-  4.16   d071  Salah > Invocation in Prostrations  (adoc line 2642)  16 of 16 cells: اللَّهُمَّ | اغْفِرْ | لِي | ذَنْبِي
-  4.18   d073  Salah > Invocation in Prostrations  (adoc line 2735)  7 of 7 cells: اللَّهُمَّ | اغْفِرْ | لِي | مَا
-  4.21   d076  Salah > Duas When sitting between two Sujood  (adoc line 2872)  6 of 6 cells: رَبِّ | اغْفِرْ | لِي | رَبِّ
-  4.22   d077  Salah > Duas When sitting between two Sujood  (adoc line 2888)  7 of 7 cells: اللَّهُمَّ | اغْفِرْ | لِي | وَارْحَمْنِي
-  4.25   d080  Salah > Last Sitting  (adoc line 3008)  19 of 19 cells: اللَّهُمَّ | إِنِّي | أَعُوذُ | بِكَ
-  4.26   d081  Salah > Last Sitting  (adoc line 3054)  3 of 4 cells: وَاجْعَلْنَا | هُدَاةً | مُهْتَدِينَ
-  4.29   d084  Salah > Last Sitting  (adoc line 3285)  1 of 3 cells: أَنْ تَغْفِرَ لِي ذُنُوبِي– আপনি আমার পাপসমূহ ক্ষমা করুন
-  4.30   d085  Salah > Last Sitting  (adoc line 3336)  5 of 5 cells: وَارْحَمْنِي | إِنَّكَ | أَنْتَ | الْغَفُورُ
-  4.33   d088  Salah > Dua e Qunoot  (adoc line 3489)  11 of 15 cells: إِنَّكَ | تَقْضِي | وَلاَ | يُقْضَى
-  4.41   d096  Salah > After Taslim  (adoc line 3926)  10 of 10 cells: اللَّهُمَّ | أَنْتَ | السَّلاَمُ | وَمِنْكَ
-  4.42   d097  Salah > After Taslim  (adoc line 3955)  7 of 7 cells: اللَّهُمَّ | أَعِنِّي | عَلَى | ذِكْرِكَ
-  7.5    d125  Istighfar  (adoc line 4964)  4 of 6 cells: تُحِبُّ | الْعَفْوَ | فَاعْفُ | عَنِّي
-  17.3   d159  After Tragedy  (adoc line 6409)  1 of 68 cells: عَلَيْهِ
-  25.7   d192  Dua Memorize (Important) > Istikhara  (adoc line 7794)  1 of 39 cells: أَنَّ
-  26.1   d193  Masnoon Dua > Going to Masjid  (adoc line 7877)  33 of 33 cells: اللَّهُمَّ | اجْعَلْ | فِي | قَلْبِي
-  27.5   d256  Misc  (adoc line 10121)  5 of 8 cells: فِي الدُّنْيَا | وَفِي الآخِرَةِ | حَسَنَة | وَقِنَا
+  2.2    d013  Praise Allah Hadith  (adoc line 188)  73 of 73 cells: يَا | مَنْ | لَا | تَرَاهُ
+  4.11   d066  Salah > Invocation in Bowing  (adoc line 2334)  1 of 14 cells: وَعَصَبِي
+  4.16   d071  Salah > Invocation in Prostrations  (adoc line 2622)  16 of 16 cells: اللَّهُمَّ | اغْفِرْ | لِي | ذَنْبِي
+  4.18   d073  Salah > Invocation in Prostrations  (adoc line 2715)  7 of 7 cells: اللَّهُمَّ | اغْفِرْ | لِي | مَا
+  4.21   d076  Salah > Duas When sitting between two Sujood  (adoc line 2852)  6 of 6 cells: رَبِّ | اغْفِرْ | لِي | رَبِّ
+  4.22   d077  Salah > Duas When sitting between two Sujood  (adoc line 2868)  7 of 7 cells: اللَّهُمَّ | اغْفِرْ | لِي | وَارْحَمْنِي
+  4.25   d080  Salah > Last Sitting  (adoc line 2988)  19 of 19 cells: اللَّهُمَّ | إِنِّي | أَعُوذُ | بِكَ
+  4.26   d081  Salah > Last Sitting  (adoc line 3034)  3 of 4 cells: وَاجْعَلْنَا | هُدَاةً | مُهْتَدِينَ
+  4.29   d084  Salah > Last Sitting  (adoc line 3265)  1 of 3 cells: أَنْ تَغْفِرَ لِي ذُنُوبِي– আপনি আমার পাপসমূহ ক্ষমা করুন
+  4.30   d085  Salah > Last Sitting  (adoc line 3316)  5 of 5 cells: وَارْحَمْنِي | إِنَّكَ | أَنْتَ | الْغَفُورُ
+  4.33   d088  Salah > Dua e Qunoot  (adoc line 3469)  11 of 15 cells: إِنَّكَ | تَقْضِي | وَلاَ | يُقْضَى
+  4.41   d096  Salah > After Taslim  (adoc line 3906)  10 of 10 cells: اللَّهُمَّ | أَنْتَ | السَّلاَمُ | وَمِنْكَ
+  4.42   d097  Salah > After Taslim  (adoc line 3934)  7 of 7 cells: اللَّهُمَّ | أَعِنِّي | عَلَى | ذِكْرِكَ
+  7.5    d127  Istighfar  (adoc line 4931)  4 of 6 cells: تُحِبُّ | الْعَفْوَ | فَاعْفُ | عَنِّي
+  17.3   d161  After Tragedy  (adoc line 6376)  1 of 68 cells: عَلَيْهِ
+  25.7   d194  Dua Memorize (Important) > Istikhara  (adoc line 7764)  1 of 39 cells: أَنَّ
+  26.1   d195  Masnoon Dua > Going to Masjid  (adoc line 7847)  33 of 33 cells: اللَّهُمَّ | اجْعَلْ | فِي | قَلْبِي
+  27.5   d259  Misc  (adoc line 10110)  5 of 8 cells: فِي الدُّنْيَا | وَفِي الآخِرَةِ | حَسَنَة | وَقِنَا
 
 [WBW_NO_BANGLA] duas with word-by-word cells lacking Bangla
-  4.29   d084  Salah > Last Sitting  (adoc line 3285)  1 of 3 cells: أَنْ تَغْفِرَ لِي ذُنُوبِي– আপনি আমার পাপসমূহ ক্ষমা করুন
+  4.29   d084  Salah > Last Sitting  (adoc line 3265)  1 of 3 cells: أَنْ تَغْفِرَ لِي ذُنُوبِي– আপনি আমার পাপসমূহ ক্ষমা করুন
 
 [WBW_ARABIC_MISMATCH] word rows that do not rebuild the Arabic text
-  2.2    d013  Praise Allah Hadith  (adoc line 187)  word rows do not rebuild the Arabic text
-  4.1    d056  Salah > What to say after the Takbir  (adoc line 1681)  word rows do not rebuild the Arabic text
-  4.2    d057  Salah > What to say after the Takbir  (adoc line 1743)  word rows do not rebuild the Arabic text
-  4.3    d058  Salah > What to say after the Takbir  (adoc line 1873)  word rows do not rebuild the Arabic text
-  4.4    d059  Salah > What to say after the Takbir  (adoc line 2018)  word rows do not rebuild the Arabic text
-  4.5    d060  Salah > What to say after the Takbir  (adoc line 2080)  word rows do not rebuild the Arabic text
-  4.6    d061  Salah > What to say after the Takbir  (adoc line 2139)  word rows do not rebuild the Arabic text
-  4.12   d067  Salah > Raise Head from Bowing  (adoc line 2396)  word rows do not rebuild the Arabic text
-  4.13   d068  Salah > Raise Head from Bowing  (adoc line 2439)  word rows do not rebuild the Arabic text
-  4.15   d070  Salah > Invocation in Prostrations  (adoc line 2587)  word rows do not rebuild the Arabic text
-  4.19   d074  Salah > Invocation in Prostrations  (adoc line 2763)  word rows do not rebuild the Arabic text
-  4.26   d081  Salah > Last Sitting  (adoc line 3054)  word rows do not rebuild the Arabic text
-  4.29   d084  Salah > Last Sitting  (adoc line 3285)  word rows do not rebuild the Arabic text
-  4.31   d086  Salah > Last Sitting  (adoc line 3386)  word rows do not rebuild the Arabic text
-  4.33   d088  Salah > Dua e Qunoot  (adoc line 3489)  word rows do not rebuild the Arabic text
-  4.35   d090  Salah > Qunoot - e - Naazilah  (adoc line 3654)  word rows do not rebuild the Arabic text
-  4.43   d098  Salah > After Taslim  (adoc line 3972)  word rows do not rebuild the Arabic text
-  27.5   d256  Misc  (adoc line 10121)  word rows do not rebuild the Arabic text
-  27.9   d260  Misc  (adoc line 10257)  word rows do not rebuild the Arabic text
+  2.2    d013  Praise Allah Hadith  (adoc line 188)  word rows do not rebuild the Arabic text
+  4.1    d056  Salah > What to say after the Takbir  (adoc line 1680)  word rows do not rebuild the Arabic text
+  4.2    d057  Salah > What to say after the Takbir  (adoc line 1742)  word rows do not rebuild the Arabic text
+  4.3    d058  Salah > What to say after the Takbir  (adoc line 1872)  word rows do not rebuild the Arabic text
+  4.4    d059  Salah > What to say after the Takbir  (adoc line 2017)  word rows do not rebuild the Arabic text
+  4.5    d060  Salah > What to say after the Takbir  (adoc line 2079)  word rows do not rebuild the Arabic text
+  4.6    d061  Salah > What to say after the Takbir  (adoc line 2138)  word rows do not rebuild the Arabic text
+  4.12   d067  Salah > Raise Head from Bowing  (adoc line 2380)  word rows do not rebuild the Arabic text
+  4.13   d068  Salah > Raise Head from Bowing  (adoc line 2423)  word rows do not rebuild the Arabic text
+  4.15   d070  Salah > Invocation in Prostrations  (adoc line 2567)  word rows do not rebuild the Arabic text
+  4.19   d074  Salah > Invocation in Prostrations  (adoc line 2743)  word rows do not rebuild the Arabic text
+  4.26   d081  Salah > Last Sitting  (adoc line 3034)  word rows do not rebuild the Arabic text
+  4.29   d084  Salah > Last Sitting  (adoc line 3265)  word rows do not rebuild the Arabic text
+  4.31   d086  Salah > Last Sitting  (adoc line 3366)  word rows do not rebuild the Arabic text
+  4.33   d088  Salah > Dua e Qunoot  (adoc line 3469)  word rows do not rebuild the Arabic text
+  4.35   d090  Salah > Qunoot - e - Naazilah  (adoc line 3634)  word rows do not rebuild the Arabic text
+  4.43   d098  Salah > After Taslim  (adoc line 3951)  word rows do not rebuild the Arabic text
+  27.5   d259  Misc  (adoc line 10110)  word rows do not rebuild the Arabic text
+  27.9   d263  Misc  (adoc line 10246)  word rows do not rebuild the Arabic text
 
 [NO_BANGLA_TRANSLATION] duas without a Bangla translation (nothing printed)
-  1.1    d001  Praise Allah Quran  (adoc line 28)  no original Bangla translation
-  1.2    d002  Praise Allah Quran  (adoc line 38)  no original Bangla translation
-  1.3    d003  Praise Allah Quran  (adoc line 58)  no original Bangla translation
-  1.4    d004  Praise Allah Quran  (adoc line 66)  no original Bangla translation
-  1.5    d005  Praise Allah Quran  (adoc line 74)  no original Bangla translation
-  1.6    d006  Praise Allah Quran  (adoc line 82)  no original Bangla translation
-  1.7    d007  Praise Allah Quran  (adoc line 90)  no original Bangla translation
-  1.8    d008  Praise Allah Quran  (adoc line 98)  no original Bangla translation
-  1.9    d009  Praise Allah Quran  (adoc line 106)  no original Bangla translation
-  1.10   d010  Praise Allah Quran  (adoc line 114)  no original Bangla translation
-  1.11   d011  Praise Allah Quran  (adoc line 122)  no original Bangla translation
-  2.2    d013  Praise Allah Hadith  (adoc line 187)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  2.3    d014  Praise Allah Hadith  (adoc line 294)  no original Bangla translation
-  2.4    d015  Praise Allah Hadith  (adoc line 323)  no original Bangla translation
-  2.6    d017  Praise Allah Hadith  (adoc line 383)  no original Bangla translation
-  2.7    d018  Praise Allah Hadith  (adoc line 410)  no original Bangla translation
-  2.8    d019  Praise Allah Hadith  (adoc line 441)  no original Bangla translation
-  2.9    d020  Praise Allah Hadith  (adoc line 470)  no original Bangla translation
-  4.1    d056  Salah > What to say after the Takbir  (adoc line 1681)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.2    d057  Salah > What to say after the Takbir  (adoc line 1743)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.3    d058  Salah > What to say after the Takbir  (adoc line 1873)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.4    d059  Salah > What to say after the Takbir  (adoc line 2018)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.5    d060  Salah > What to say after the Takbir  (adoc line 2080)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.6    d061  Salah > What to say after the Takbir  (adoc line 2139)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.7    d062  Salah > Invocation in Bowing and Prostrations  (adoc line 2190)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.8    d063  Salah > Invocation in Bowing and Prostrations  (adoc line 2232)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.9    d064  Salah > Invocation in Bowing and Prostrations  (adoc line 2266)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.10   d065  Salah > Invocation in Bowing and Prostrations  (adoc line 2301)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.11   d066  Salah > Invocation in Bowing  (adoc line 2350)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.12   d067  Salah > Raise Head from Bowing  (adoc line 2396)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.14   d069  Salah > Raise Head from Bowing  (adoc line 2511)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.17   d072  Salah > Invocation in Prostrations  (adoc line 2679)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.19   d074  Salah > Invocation in Prostrations  (adoc line 2763)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.20   d075  Salah > Invocation in Prostrations  (adoc line 2836)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.21   d076  Salah > Duas When sitting between two Sujood  (adoc line 2872)  no original Bangla translation
-  4.22   d077  Salah > Duas When sitting between two Sujood  (adoc line 2888)  no original Bangla translation
-  4.23   d078  Salah > Last Sitting  (adoc line 2907)  no original Bangla translation
-  4.26   d081  Salah > Last Sitting  (adoc line 3054)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.27   d082  Salah > Last Sitting  (adoc line 3177)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.28   d083  Salah > Last Sitting  (adoc line 3236)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.29   d084  Salah > Last Sitting  (adoc line 3285)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.30   d085  Salah > Last Sitting  (adoc line 3336)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.31   d086  Salah > Last Sitting  (adoc line 3386)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.33   d088  Salah > Dua e Qunoot  (adoc line 3489)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.35   d090  Salah > Qunoot - e - Naazilah  (adoc line 3654)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.36   d091  Salah > Qunoot - e - Naazilah  (adoc line 3717)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.37   d092  Salah > Qunoot - e - Naazilah  (adoc line 3749)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.41   d096  Salah > After Taslim  (adoc line 3926)  no original Bangla translation
-  4.42   d097  Salah > After Taslim  (adoc line 3955)  no original Bangla translation
-  4.43   d098  Salah > After Taslim  (adoc line 3972)  no original Bangla translation
-  4.44   d099  Salah > After Taslim  (adoc line 4037)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  4.45   d100  Salah > After Taslim  (adoc line 4104)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  5.1    d102  Regular Amal  (adoc line 4185)  no original Bangla translation
-  5.4    d105  Regular Amal  (adoc line 4316)  no original Bangla translation
-  5.5    d106  Regular Amal  (adoc line 4343)  no original Bangla translation
-  5.7    d108  Regular Amal > Protection (Pre)  (adoc line 4404)  no original Bangla translation
-  6.1    d113  Regular Zikir  (adoc line 4597)  no original Bangla translation
-  6.2    d114  Regular Zikir  (adoc line 4605)  no original Bangla translation
-  6.3    d115  Regular Zikir  (adoc line 4656)  no original Bangla translation
-  6.4    d116  Regular Zikir  (adoc line 4662)  no original Bangla translation
-  6.6    d118  Regular Zikir  (adoc line 4705)  no original Bangla translation
-  6.8    d120  Regular Zikir  (adoc line 4763)  no original Bangla translation
-  8.3    d128  Istiqamat, Shirk & Nifak  (adoc line 5097)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  8.9    d134  Istiqamat, Shirk & Nifak  (adoc line 5323)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  10.1   d137  Knowledge  (adoc line 5464)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  10.3   d139  Knowledge  (adoc line 5526)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  10.4   d140  Knowledge  (adoc line 5561)  no original Bangla translation
-  11.7   d149  Ism-Azam  (adoc line 5925)  no original Bangla translation
-  12.1   d150  Umrah  (adoc line 5953)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  14.1   d154  When Under Surprise Attack  (adoc line 6136)  no original Bangla translation
-  15.1   d155  When Enemy Retreat in Jihad  (adoc line 6149)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  17.3   d159  After Tragedy  (adoc line 6409)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  18.5   d164  Poverty  (adoc line 6662)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  18.6   d165  Poverty  (adoc line 6702)  no original Bangla translation
-  18.7   d166  Poverty  (adoc line 6748)  no original Bangla translation
-  19.1   d167  Wealth  (adoc line 6778)  no original Bangla translation
-  20.2   d169  Health  (adoc line 6846)  no original Bangla translation
-  20.4   d171  Health  (adoc line 6902)  no original Bangla translation
-  21.1   d172  Distress  (adoc line 6934)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  21.3   d174  Distress  (adoc line 7001)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  22.1   d176  Fear  (adoc line 7088)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  22.3   d178  Fear  (adoc line 7155)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  23.1   d179  Ruqya (For Self)  (adoc line 7281)  no original Bangla translation
-  23.2   d180  Ruqya (For Self)  (adoc line 7312)  no original Bangla translation
-  23.3   d181  Ruqya (For Self)  (adoc line 7338)  no original Bangla translation
-  23.4   d182  Ruqya (For Self)  (adoc line 7364)  no original Bangla translation
-  24.1   d184  Ruqya (For Others)  (adoc line 7419)  no original Bangla translation
-  24.2   d185  Ruqya (For Others)  (adoc line 7446)  no original Bangla translation
-  25.1   d186  Dua Memorize (Important)  (adoc line 7476)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  25.3   d188  Dua Memorize (Important)  (adoc line 7584)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  26.1   d193  Masnoon Dua > Going to Masjid  (adoc line 7877)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  26.7   d199  Masnoon Dua > Eating  (adoc line 8101)  no original Bangla translation
-  26.8   d200  Masnoon Dua > Eating  (adoc line 8112)  no original Bangla translation
-  26.9   d201  Masnoon Dua > Eating  (adoc line 8124)  no original Bangla translation
-  26.15  d207  Masnoon Dua > Eating  (adoc line 8340)  no original Bangla translation
-  26.16  d208  Masnoon Dua > Eating  (adoc line 8368)  no original Bangla translation
-  26.17  d209  Masnoon Dua > Going to Toilet  (adoc line 8406)  no original Bangla translation
-  26.23  d215  Masnoon Dua > Sleeping  (adoc line 8655)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  26.36  d228  Masnoon Dua > Sleeping  (adoc line 9116)  no original Bangla translation
-  26.37  d229  Masnoon Dua > Sleeping  (adoc line 9146)  no original Bangla translation
-  26.43  d235  Masnoon Dua > Going Out of Home  (adoc line 9381)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  26.44  d236  Masnoon Dua > Going Out of Home  (adoc line 9422)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  26.53  d245  Masnoon Dua > Saying Farewell (Valediction)  (adoc line 9714)  no original Bangla translation
-  27.1   d252  Misc  (adoc line 10011)  no original Bangla translation
-  27.12  d263  Misc > Dua For Muslim Ummah  (adoc line 10409)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  27.13  d264  Misc > Dua For Muslim Ummah  (adoc line 10457)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  27.14  d265  Misc > Dua For Muslim Ummah  (adoc line 10494)  no original Bangla translation (a computer-generated one exists, it is not printed)
-  27.16  d267  Misc > Dua For Muslim Ummah  (adoc line 10584)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  1.1    d001  Praise Allah Quran  (adoc line 29)  no original Bangla translation
+  1.2    d002  Praise Allah Quran  (adoc line 39)  no original Bangla translation
+  1.3    d003  Praise Allah Quran  (adoc line 59)  no original Bangla translation
+  1.4    d004  Praise Allah Quran  (adoc line 67)  no original Bangla translation
+  1.5    d005  Praise Allah Quran  (adoc line 75)  no original Bangla translation
+  1.6    d006  Praise Allah Quran  (adoc line 83)  no original Bangla translation
+  1.7    d007  Praise Allah Quran  (adoc line 91)  no original Bangla translation
+  1.8    d008  Praise Allah Quran  (adoc line 99)  no original Bangla translation
+  1.9    d009  Praise Allah Quran  (adoc line 107)  no original Bangla translation
+  1.10   d010  Praise Allah Quran  (adoc line 115)  no original Bangla translation
+  1.11   d011  Praise Allah Quran  (adoc line 123)  no original Bangla translation
+  2.2    d013  Praise Allah Hadith  (adoc line 188)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  2.3    d014  Praise Allah Hadith  (adoc line 295)  no original Bangla translation
+  2.4    d015  Praise Allah Hadith  (adoc line 325)  no original Bangla translation
+  2.6    d017  Praise Allah Hadith  (adoc line 384)  no original Bangla translation
+  2.7    d018  Praise Allah Hadith  (adoc line 412)  no original Bangla translation
+  2.8    d019  Praise Allah Hadith  (adoc line 443)  no original Bangla translation
+  2.9    d020  Praise Allah Hadith  (adoc line 472)  no original Bangla translation
+  4.1    d056  Salah > What to say after the Takbir  (adoc line 1680)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.2    d057  Salah > What to say after the Takbir  (adoc line 1742)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.3    d058  Salah > What to say after the Takbir  (adoc line 1872)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.4    d059  Salah > What to say after the Takbir  (adoc line 2017)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.5    d060  Salah > What to say after the Takbir  (adoc line 2079)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.6    d061  Salah > What to say after the Takbir  (adoc line 2138)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.7    d062  Salah > Invocation in Bowing and Prostrations  (adoc line 2181)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.8    d063  Salah > Invocation in Bowing and Prostrations  (adoc line 2223)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.9    d064  Salah > Invocation in Bowing and Prostrations  (adoc line 2257)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.10   d065  Salah > Invocation in Bowing and Prostrations  (adoc line 2292)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.11   d066  Salah > Invocation in Bowing  (adoc line 2334)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.12   d067  Salah > Raise Head from Bowing  (adoc line 2380)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.14   d069  Salah > Raise Head from Bowing  (adoc line 2495)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.17   d072  Salah > Invocation in Prostrations  (adoc line 2659)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.19   d074  Salah > Invocation in Prostrations  (adoc line 2743)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.20   d075  Salah > Invocation in Prostrations  (adoc line 2816)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.21   d076  Salah > Duas When sitting between two Sujood  (adoc line 2852)  no original Bangla translation
+  4.22   d077  Salah > Duas When sitting between two Sujood  (adoc line 2868)  no original Bangla translation
+  4.23   d078  Salah > Last Sitting  (adoc line 2887)  no original Bangla translation
+  4.26   d081  Salah > Last Sitting  (adoc line 3034)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.27   d082  Salah > Last Sitting  (adoc line 3158)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.28   d083  Salah > Last Sitting  (adoc line 3216)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.29   d084  Salah > Last Sitting  (adoc line 3265)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.30   d085  Salah > Last Sitting  (adoc line 3316)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.31   d086  Salah > Last Sitting  (adoc line 3366)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.33   d088  Salah > Dua e Qunoot  (adoc line 3469)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.35   d090  Salah > Qunoot - e - Naazilah  (adoc line 3634)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.36   d091  Salah > Qunoot - e - Naazilah  (adoc line 3697)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.37   d092  Salah > Qunoot - e - Naazilah  (adoc line 3729)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.38   d093  Salah > After Taslim  (adoc line 3822)  no original Bangla translation
+  4.41   d096  Salah > After Taslim  (adoc line 3906)  no original Bangla translation
+  4.42   d097  Salah > After Taslim  (adoc line 3934)  no original Bangla translation
+  4.43   d098  Salah > After Taslim  (adoc line 3951)  no original Bangla translation
+  4.44   d099  Salah > After Taslim  (adoc line 4016)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  4.45   d100  Salah > After Taslim  (adoc line 4083)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  5.1    d102  Regular Amal  (adoc line 4165)  no original Bangla translation
+  5.4    d105  Regular Amal  (adoc line 4296)  no original Bangla translation
+  5.5    d106  Regular Amal  (adoc line 4323)  no original Bangla translation
+  5.7    d108  Regular Amal > Protection (Pre)  (adoc line 4384)  no original Bangla translation
+  6.1    d113  Regular Zikir  (adoc line 4577)  no original Bangla translation
+  6.2    d114  Regular Zikir  (adoc line 4584)  no original Bangla translation
+  6.3    d115  Regular Zikir  (adoc line 4591)  no original Bangla translation
+  6.4    d116  Regular Zikir  (adoc line 4601)  no original Bangla translation
+  6.5    d117  Regular Zikir  (adoc line 4630)  no original Bangla translation
+  6.6    d118  Regular Zikir  (adoc line 4637)  no original Bangla translation
+  6.8    d120  Regular Zikir  (adoc line 4672)  no original Bangla translation
+  6.10   d122  Regular Zikir  (adoc line 4730)  no original Bangla translation
+  8.3    d130  Istiqamat, Shirk & Nifak  (adoc line 5064)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  8.9    d136  Istiqamat, Shirk & Nifak  (adoc line 5290)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  10.1   d139  Knowledge  (adoc line 5431)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  10.3   d141  Knowledge  (adoc line 5493)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  10.4   d142  Knowledge  (adoc line 5528)  no original Bangla translation
+  11.7   d151  Ism-Azam  (adoc line 5892)  no original Bangla translation
+  12.1   d152  Umrah  (adoc line 5920)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  14.1   d156  When Under Surprise Attack  (adoc line 6103)  no original Bangla translation
+  15.1   d157  When Enemy Retreat in Jihad  (adoc line 6116)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  17.3   d161  After Tragedy  (adoc line 6376)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  18.5   d166  Poverty  (adoc line 6629)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  18.6   d167  Poverty  (adoc line 6669)  no original Bangla translation
+  18.7   d168  Poverty  (adoc line 6716)  no original Bangla translation
+  19.1   d169  Wealth  (adoc line 6746)  no original Bangla translation
+  20.2   d171  Health  (adoc line 6814)  no original Bangla translation
+  20.4   d173  Health  (adoc line 6870)  no original Bangla translation
+  21.1   d174  Distress  (adoc line 6902)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  21.3   d176  Distress  (adoc line 6969)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  22.1   d178  Fear  (adoc line 7055)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  22.3   d180  Fear  (adoc line 7123)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  23.1   d181  Ruqya (For Self)  (adoc line 7252)  no original Bangla translation
+  23.2   d182  Ruqya (For Self)  (adoc line 7283)  no original Bangla translation
+  23.3   d183  Ruqya (For Self)  (adoc line 7309)  no original Bangla translation
+  23.4   d184  Ruqya (For Self)  (adoc line 7335)  no original Bangla translation
+  24.1   d186  Ruqya (For Others)  (adoc line 7390)  no original Bangla translation
+  24.2   d187  Ruqya (For Others)  (adoc line 7416)  no original Bangla translation
+  25.1   d188  Dua Memorize (Important)  (adoc line 7447)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  25.3   d190  Dua Memorize (Important)  (adoc line 7554)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  26.1   d195  Masnoon Dua > Going to Masjid  (adoc line 7847)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  26.7   d201  Masnoon Dua > Eating  (adoc line 8071)  no original Bangla translation
+  26.8   d202  Masnoon Dua > Eating  (adoc line 8083)  no original Bangla translation
+  26.9   d203  Masnoon Dua > Eating  (adoc line 8094)  no original Bangla translation
+  26.15  d209  Masnoon Dua > Eating  (adoc line 8314)  no original Bangla translation
+  26.16  d210  Masnoon Dua > Eating  (adoc line 8342)  no original Bangla translation
+  26.17  d211  Masnoon Dua > Going to Toilet  (adoc line 8379)  no original Bangla translation
+  26.23  d217  Masnoon Dua > Sleeping  (adoc line 8629)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  26.36  d230  Masnoon Dua > Sleeping  (adoc line 9090)  no original Bangla translation
+  26.37  d231  Masnoon Dua > Sleeping  (adoc line 9120)  no original Bangla translation
+  26.41  d235  Masnoon Dua > Wake Up At Night  (adoc line 9248)  no original Bangla translation
+  26.44  d238  Masnoon Dua > Going Out of Home  (adoc line 9371)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  26.45  d239  Masnoon Dua > Going Out of Home  (adoc line 9411)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  26.54  d248  Masnoon Dua > Saying Farewell (Valediction)  (adoc line 9704)  no original Bangla translation
+  27.1   d255  Misc  (adoc line 10000)  no original Bangla translation
+  27.12  d266  Misc > Dua For Muslim Ummah  (adoc line 10398)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  27.13  d267  Misc > Dua For Muslim Ummah  (adoc line 10447)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  27.14  d268  Misc > Dua For Muslim Ummah  (adoc line 10483)  no original Bangla translation (a computer-generated one exists, it is not printed)
+  27.16  d270  Misc > Dua For Muslim Ummah  (adoc line 10573)  no original Bangla translation (a computer-generated one exists, it is not printed)
 
 [NO_ENGLISH_TRANSLATION] duas without an original English translation (nothing printed)
-  1.1    d001  Praise Allah Quran  (adoc line 28)  no original English translation
-  1.4    d004  Praise Allah Quran  (adoc line 66)  no original English translation
-  1.5    d005  Praise Allah Quran  (adoc line 74)  no original English translation
-  1.7    d007  Praise Allah Quran  (adoc line 90)  no original English translation
-  1.8    d008  Praise Allah Quran  (adoc line 98)  no original English translation
-  1.10   d010  Praise Allah Quran  (adoc line 114)  no original English translation
-  2.4    d015  Praise Allah Hadith  (adoc line 323)  no original English translation (a computer-generated one exists, it is not printed)
-  2.7    d018  Praise Allah Hadith  (adoc line 410)  no original English translation (a computer-generated one exists, it is not printed)
-  2.8    d019  Praise Allah Hadith  (adoc line 441)  no original English translation (a computer-generated one exists, it is not printed)
-  2.9    d020  Praise Allah Hadith  (adoc line 470)  no original English translation (a computer-generated one exists, it is not printed)
-  4.21   d076  Salah > Duas When sitting between two Sujood  (adoc line 2872)  no original English translation
-  4.22   d077  Salah > Duas When sitting between two Sujood  (adoc line 2888)  no original English translation
-  4.41   d096  Salah > After Taslim  (adoc line 3926)  no original English translation
-  4.42   d097  Salah > After Taslim  (adoc line 3955)  no original English translation
-  4.43   d098  Salah > After Taslim  (adoc line 3972)  no original English translation (a computer-generated one exists, it is not printed)
-  5.1    d102  Regular Amal  (adoc line 4185)  no original English translation
-  5.7    d108  Regular Amal > Protection (Pre)  (adoc line 4404)  no original English translation
-  6.1    d113  Regular Zikir  (adoc line 4597)  no original English translation
-  6.2    d114  Regular Zikir  (adoc line 4605)  no original English translation
-  6.3    d115  Regular Zikir  (adoc line 4656)  no original English translation
-  6.4    d116  Regular Zikir  (adoc line 4662)  no original English translation
-  7.2    d122  Istighfar  (adoc line 4805)  no original English translation (a computer-generated one exists, it is not printed)
-  7.3    d123  Istighfar  (adoc line 4854)  no original English translation (a computer-generated one exists, it is not printed)
-  8.8    d133  Istiqamat, Shirk & Nifak  (adoc line 5282)  no original English translation (a computer-generated one exists, it is not printed)
-  10.1   d137  Knowledge  (adoc line 5464)  no original English translation (a computer-generated one exists, it is not printed)
-  10.4   d140  Knowledge  (adoc line 5561)  no original English translation
-  19.1   d167  Wealth  (adoc line 6778)  no original English translation (a computer-generated one exists, it is not printed)
-  23.1   d179  Ruqya (For Self)  (adoc line 7281)  no original English translation (a computer-generated one exists, it is not printed)
-  26.1   d193  Masnoon Dua > Going to Masjid  (adoc line 7877)  no original English translation (a computer-generated one exists, it is not printed)
-  26.16  d208  Masnoon Dua > Eating  (adoc line 8368)  no original English translation (a computer-generated one exists, it is not printed)
-  26.17  d209  Masnoon Dua > Going to Toilet  (adoc line 8406)  no original English translation
-  26.22  d214  Masnoon Dua > Sleeping  (adoc line 8602)  no original English translation (a computer-generated one exists, it is not printed)
-  26.31  d223  Masnoon Dua > Sleeping  (adoc line 8937)  no original English translation (a computer-generated one exists, it is not printed)
-  27.1   d252  Misc  (adoc line 10011)  no original English translation
-
-[AUTO_FILLED_ENGLISH] English filled from Sahih International
-  1.2    d002  Praise Allah Quran  (adoc line 38)  English = Sahih International (please review)
-  1.3    d003  Praise Allah Quran  (adoc line 58)  English = Sahih International (please review)
-  1.6    d006  Praise Allah Quran  (adoc line 82)  English = Sahih International (please review)
-  1.9    d009  Praise Allah Quran  (adoc line 106)  English = Sahih International (please review)
-  1.11   d011  Praise Allah Quran  (adoc line 122)  English = Sahih International (please review)
+  1.1    d001  Praise Allah Quran  (adoc line 29)  no original English translation
+  1.2    d002  Praise Allah Quran  (adoc line 39)  no original English translation
+  1.3    d003  Praise Allah Quran  (adoc line 59)  no original English translation
+  1.4    d004  Praise Allah Quran  (adoc line 67)  no original English translation
+  1.5    d005  Praise Allah Quran  (adoc line 75)  no original English translation
+  1.6    d006  Praise Allah Quran  (adoc line 83)  no original English translation
+  1.7    d007  Praise Allah Quran  (adoc line 91)  no original English translation
+  1.8    d008  Praise Allah Quran  (adoc line 99)  no original English translation
+  1.9    d009  Praise Allah Quran  (adoc line 107)  no original English translation
+  1.10   d010  Praise Allah Quran  (adoc line 115)  no original English translation
+  1.11   d011  Praise Allah Quran  (adoc line 123)  no original English translation
+  2.4    d015  Praise Allah Hadith  (adoc line 325)  no original English translation (a computer-generated one exists, it is not printed)
+  2.7    d018  Praise Allah Hadith  (adoc line 412)  no original English translation (a computer-generated one exists, it is not printed)
+  2.8    d019  Praise Allah Hadith  (adoc line 443)  no original English translation (a computer-generated one exists, it is not printed)
+  2.9    d020  Praise Allah Hadith  (adoc line 472)  no original English translation (a computer-generated one exists, it is not printed)
+  4.21   d076  Salah > Duas When sitting between two Sujood  (adoc line 2852)  no original English translation
+  4.22   d077  Salah > Duas When sitting between two Sujood  (adoc line 2868)  no original English translation
+  4.41   d096  Salah > After Taslim  (adoc line 3906)  no original English translation
+  4.42   d097  Salah > After Taslim  (adoc line 3934)  no original English translation
+  4.43   d098  Salah > After Taslim  (adoc line 3951)  no original English translation (a computer-generated one exists, it is not printed)
+  5.1    d102  Regular Amal  (adoc line 4165)  no original English translation
+  5.7    d108  Regular Amal > Protection (Pre)  (adoc line 4384)  no original English translation
+  6.1    d113  Regular Zikir  (adoc line 4577)  no original English translation
+  6.2    d114  Regular Zikir  (adoc line 4584)  no original English translation
+  6.3    d115  Regular Zikir  (adoc line 4591)  no original English translation
+  6.4    d116  Regular Zikir  (adoc line 4601)  no original English translation
+  6.5    d117  Regular Zikir  (adoc line 4630)  no original English translation
+  6.6    d118  Regular Zikir  (adoc line 4637)  no original English translation
+  7.2    d124  Istighfar  (adoc line 4773)  no original English translation (a computer-generated one exists, it is not printed)
+  7.3    d125  Istighfar  (adoc line 4821)  no original English translation (a computer-generated one exists, it is not printed)
+  8.8    d135  Istiqamat, Shirk & Nifak  (adoc line 5250)  no original English translation (a computer-generated one exists, it is not printed)
+  10.1   d139  Knowledge  (adoc line 5431)  no original English translation (a computer-generated one exists, it is not printed)
+  10.4   d142  Knowledge  (adoc line 5528)  no original English translation
+  19.1   d169  Wealth  (adoc line 6746)  no original English translation (a computer-generated one exists, it is not printed)
+  23.1   d181  Ruqya (For Self)  (adoc line 7252)  no original English translation (a computer-generated one exists, it is not printed)
+  26.1   d195  Masnoon Dua > Going to Masjid  (adoc line 7847)  no original English translation (a computer-generated one exists, it is not printed)
+  26.16  d210  Masnoon Dua > Eating  (adoc line 8342)  no original English translation (a computer-generated one exists, it is not printed)
+  26.17  d211  Masnoon Dua > Going to Toilet  (adoc line 8379)  no original English translation
+  26.22  d216  Masnoon Dua > Sleeping  (adoc line 8576)  no original English translation (a computer-generated one exists, it is not printed)
+  26.31  d225  Masnoon Dua > Sleeping  (adoc line 8911)  no original English translation (a computer-generated one exists, it is not printed)
+  26.41  d235  Masnoon Dua > Wake Up At Night  (adoc line 9248)  no original English translation
+  27.1   d255  Misc  (adoc line 10000)  no original English translation
 
 [QURAN_MISMATCH] Quran duas whose Arabic is not inside the cited verse
-  1.10   d010  Praise Allah Quran  (adoc line 114)  Arabic is not inside 35:1
-  4.43   d098  Salah > After Taslim  (adoc line 3972)  Arabic is not inside 37:180, 37:181, 37:182
-  8.8    d133  Istiqamat, Shirk & Nifak  (adoc line 5282)  Arabic is not inside 7:6
+  1.10   d010  Praise Allah Quran  (adoc line 115)  Arabic is not inside 35:1
+  4.43   d098  Salah > After Taslim  (adoc line 3951)  Arabic is not inside 37:180, 37:181, 37:182
+  8.8    d135  Istiqamat, Shirk & Nifak  (adoc line 5250)  Arabic is not inside 7:6

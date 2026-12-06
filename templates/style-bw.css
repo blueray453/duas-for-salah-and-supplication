@@ -99,3 +99,11 @@ html { color: #000; }
 .refs-entry { border-bottom-color: #000; }
 .refs-num, .refs-link { color: #000; }
 .refs-link::after { color: #000; }
+
+/* ---- AsciiDoc sidebars and compound blocks ---- */
+.adoc-sidebar, .adoc-admonition, .adoc-open, .adoc-quote, .adoc-example {
+  background: #fff; border: 0.6pt solid #000; border-inline-start: 2mm solid #000;
+}
+.adoc-sidebar h4, .adoc-admonition strong, .adoc-open h4, .adoc-quote h4, .adoc-example h4 {
+  color: #000;
+}

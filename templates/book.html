@@ -32,6 +32,35 @@
   {% endif %}
 {%- endmacro %}
 
+{# A deliberately small renderer for normal blocks inside parsed AsciiDoc sidebars. #}
+{% macro adoc_list_item(item) -%}
+  <li>{{ item.text }}
+    {% if item.children %}<ul>{% for child in item.children %}{{ adoc_list_item(child) }}{% endfor %}</ul>{% endif %}
+  </li>
+{%- endmacro %}
+
+{% macro adoc_block(block) -%}
+  {% if block.type == 'paragraph' %}
+    <p>{{ block.text }}</p>
+  {% elif block.type == 'list' %}
+    {% if block.ordered %}<ol>{% else %}<ul>{% endif %}
+      {% for item in block['items'] %}{{ adoc_list_item(item) }}{% endfor %}
+    {% if block.ordered %}</ol>{% else %}</ul>{% endif %}
+  {% elif block.type == 'sidebar' %}
+    <aside class="adoc-sidebar">
+      {% if block.title %}<h4>{{ block.title }}</h4>{% endif %}
+      {% for child in block.blocks %}{{ adoc_block(child) }}{% endfor %}
+    </aside>
+  {% elif block.type == 'admonition' %}
+    <div class="adoc-admonition"><strong>{{ block.style }}</strong><p>{{ block.text }}</p></div>
+  {% elif block.type in ('open', 'quote', 'example') %}
+    <div class="adoc-{{ block.type }}">
+      {% if block.title %}<h4>{{ block.title }}</h4>{% endif %}
+      {% for child in block.blocks %}{{ adoc_block(child) }}{% endfor %}
+    </div>
+  {% endif %}
+{%- endmacro %}
+
 <!-- ================= COVER ================= -->
 <section class="cover{% if cover_image %} cover-img{% endif %}"
          {% if cover_image %}style="background-image: url('{{ cover_image }}')"{% endif %}>
@@ -111,6 +140,9 @@
     <div class="note heading-note">
       {% for n in h.notes if n.lang in languages or n.lang == 'en' %}<p class="tr-{{ n.lang }}">{{ n.text }}</p>{% endfor %}
     </div>
+    {% endif %}
+    {% if h.content %}
+      {% for block in h.content %}{{ adoc_block(block) }}{% endfor %}
     {% endif %}
   </div>
   {% endfor %}

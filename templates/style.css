@@ -184,7 +184,7 @@ html { font: 400 10.5pt/1.6 "BookEnglish", "BookBangla", "BookArabic"; color: va
 .dua-num { position: relative; display: inline-block; background: var(--leaf); color: #fff;
            border-radius: 1.2mm; font: 600 9pt/1 "BookEnglish"; padding: 1.5mm 2.8mm; }
 
-/* fallback heading for data without sections (Markdown samples) */
+/* fallback heading for flat JSON data without sections */
 .dua-title, .about .dua-title { font: 700 17pt/1.3 "BookEnglish"; color: var(--accent); margin: 0 0 6mm; }
 .dua-title .num { margin-right: 2mm; }
 
@@ -198,6 +198,25 @@ html { font: 400 10.5pt/1.6 "BookEnglish", "BookBangla", "BookArabic"; color: va
 .note p { margin: 0 0 1.5mm; }
 .note p:last-child { margin: 0; }
 .heading-note { margin-top: 0; font-size: 9.5pt; }
+
+/* AsciiDoc compound blocks retained by the syntax parser. */
+.adoc-sidebar, .adoc-admonition, .adoc-open, .adoc-quote, .adoc-example {
+  margin: 3mm 0 6mm; padding: 3mm 4mm; border: 0.5pt solid var(--line);
+  border-inline-start: 1.2mm solid var(--leaf); break-inside: avoid; text-align: left;
+  font-size: 9.2pt; line-height: 1.5;
+}
+.adoc-sidebar h4, .adoc-admonition strong, .adoc-open h4, .adoc-quote h4, .adoc-example h4 {
+  display: block; margin: 0 0 1.8mm; color: var(--leaf);
+  font: 600 8pt "BookEnglish"; letter-spacing: 0.08em;
+}
+.adoc-sidebar p, .adoc-admonition p, .adoc-open p, .adoc-quote p, .adoc-example p {
+  margin: 0 0 1.7mm;
+}
+.adoc-sidebar p:last-child, .adoc-admonition p:last-child { margin-bottom: 0; }
+.adoc-sidebar ul, .adoc-sidebar ol, .adoc-admonition ul, .adoc-admonition ol {
+  margin: 1mm 0 2mm; padding-left: 6mm;
+}
+.adoc-sidebar li, .adoc-admonition li { margin: 0 0 0.6mm; }
 .credit { font: italic 400 8pt "BookEnglish"; color: var(--leaf); margin-top: 1.5mm !important; text-align: right; }
 
 /* the one fixed place for notes: after translation, before the reference */

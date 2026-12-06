@@ -1,314 +1,177 @@
-# Dua Book Builder (WeasyPrint)
+# Dua Book Builder
 
-Builds a PDF with a cover, table of contents (real page numbers), running header/footer,
-page-number badges and a right-to-left **word-by-word grid** (Arabic on top, meaning below).
+Builds a PDF with WeasyPrint from JSON layers generated from an AsciiDoc source file.
+The source remains AsciiDoc; it is parsed directly and is never converted through Markdown.
 
-Content comes from **JSON or Markdown** (your choice, same result). Layout lives in `templates/`.
-
-```
-data/book.json ─┐
-                ├─►  build.py  ─►  output/book.pdf
-data/book.md  ──┘      (md_parser.py reads Markdown)
-```
-
-## Run it
+## Build
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate            # Windows: .venv\Scripts\activate
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
-python build.py                          # JSON (default)  -> output/book.pdf
-python build.py --data data/book.md      # Markdown        -> output/book.pdf
-python build.py --style bw               # black & white   -> output/book-bw.pdf
-python build.py --style both             # colour + B&W in one go
+python adoc_to_json.py data/duas.adoc
+python build.py --data data/layers
+python build.py --data data/layers --references compact
+python build.py --data data/layers --style bw
 ```
+
+`adoc_to_json.py` writes `data/layers/`, `validation-report.txt`, and `missing.csv`.
+`build.py` accepts a layers directory or a JSON file. It does not accept Markdown.
 
 WeasyPrint needs the Pango library:
-* Linux: usually present. Otherwise `sudo apt install libpango-1.0-0 libpangoft2-1.0-0`
-* macOS: `brew install pango`
-* Windows: see https://doc.courtbouillon.org/weasyprint/stable/first_steps.html (WSL is the easiest route)
 
-All fonts are bundled in `fonts/`; nothing needs installing system-wide.
+- Linux: usually present; otherwise install `libpango-1.0-0` and `libpangoft2-1.0-0`.
+- macOS: `brew install pango`.
+- Windows: see the [WeasyPrint installation guide](https://doc.courtbouillon.org/weasyprint/stable/first_steps.html); WSL is the simplest route.
 
-## From `duas.adoc` to PDF
+## Parser layout
+
+The syntax parser and the book's custom classes are separate:
+
+| File | Responsibility |
+|---|---|
+| `adoc_parser.py` | AsciiDoc document structure, block metadata, sections, paragraphs, lists, delimited blocks, and source-line diagnostics |
+| `adoc_custom.py` | Project-specific classes such as `[.reference]`, `[.arabic-text]`, `[.word-by-word]`, and translation roles |
+| `adoc_to_json.py` | CLI that connects the parser, custom classes, validation, Quran linking, and layer output |
+| `layers.py` | Reads and writes the normalized JSON layers |
+| `build.py` | Loads layers/JSON and renders the PDF |
+
+The parser is intentionally small and source-preserving. It recognizes the AsciiDoc structures used by the book and common standard blocks: document and section titles, attribute entries, block titles, block attribute lists, paragraphs, lists, open blocks (`--`), sidebars (`****`), example/admonition blocks (`====`), listing blocks (`----`), literal blocks (`....`), quote blocks (`____`), passthrough blocks (`++++`), comment blocks (`////`), and table delimiters (`|===`). Nested compound blocks are parsed as child nodes.
+
+Inline text is retained as written; the parser does not run Asciidoctor substitutions, evaluate conditional directives, or expand `include::` directives. Those unsupported preprocessor directives are reported instead of being silently ignored. This is a structural parser for the source-to-JSON pipeline, not a full HTML/DocBook AsciiDoc renderer.
+
+## Custom roles
+
+A dua is expressed using the project's semantic roles:
+
+```asciidoc
+[.reference]
+Quran 1:1
+
+[.arabic-text]
+--
+الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ
+--
+
+[.word-by-word]
+--
+الْحَمْدُ – সমস্ত প্রশংসা – Praise
+لِلَّهِ – আল্লাহর জন্য – to Allah
+--
+
+[.translation-english]
+--
+All praise is due to Allah.
+--
+```
+
+Supported roles:
+
+| Role | Meaning |
+|---|---|
+| `reference` | Sources, labels, grading, commentary, and links |
+| `arabic-text` | Arabic text; non-Arabic lines and `NOTE:` lines become inline notes |
+| `word-by-word` | Arabic rows with optional transliteration, Bangla, and English glosses |
+| `transliteration` | Full transliteration |
+| `translation-bangla` | Human Bangla translation |
+| `translation-english` | Human English translation |
+| `translation-computer-generated-bangla` | Machine Bangla translation, retained but not printed by default |
+| `translation-computer-generated-english` | Machine English translation, retained but not printed by default |
+
+The `&&&&` marker remains a project-specific template-region fence. Content between a matching pair is skipped intentionally; an unmatched marker is a parse error.
+
+## Sidebars
+
+Sidebars use standard AsciiDoc syntax. The title is a block title, not a project-specific class:
+
+```asciidoc
+.Optional Sidebar Title
+****
+A paragraph inside the sidebar.
+
+* First item
+* Second item
+****
+```
+
+The parser retains the title, paragraphs, and list items as structured content. The converter attaches a sidebar before the first dua in a section to that section heading, and the PDF template renders it as a bordered sidebar. The same parser also recognizes `[sidebar]` on a contiguous paragraph.
+
+## Strict parsing: nothing is auto-corrected
+
+The pipeline never repairs, guesses, pads, merges, or silently drops malformed input. Any syntax or semantic parse error is written to `data/layers/parse-errors.txt` and `parse-errors.csv`; the layer files are not written and the command exits with status 1. Fix the source and run the converter again.
+
+Common semantic errors include:
+
+| Code | Meaning |
+|---|---|
+| `MISSING_ARABIC_TEXT` | Word-by-word content exists but there is no `[.arabic-text]` content; Arabic is not reconstructed from the word rows |
+| `ENTRY_WITHOUT_ARABIC` | A `[.reference]` entry has neither Arabic text nor word-by-word content |
+| `DUPLICATE_BLOCK` | The same custom role appears twice in one dua; blocks are not merged |
+| `TWO_NOTES_AT_SAME_PLACE` | Two notes occur without an Arabic line between them |
+| `CONSECUTIVE_REFERENCE_BLOCKS` | A reference block follows another reference block without dua content between them |
+| `UNKNOWN_ROLE` | A role name is not in the custom role map |
+| `BLOCK_OUTSIDE_ENTRY` | A custom content role appears before a reference entry under the current heading |
+| `STRAY_TEXT` | Text belongs to no recognized block |
+| `UNCLOSED_BLOCK` | A delimited AsciiDoc block has no matching closing delimiter |
+| `UNCLOSED_TEMPLATE_REGION` | A project `&&&&` template region has no closing marker |
+
+Syntax diagnostics also report unsupported preprocessor directives and orphaned block metadata with source line numbers. Errors do not trigger recovery or automatic correction.
+
+Missing *content* that does not require a guess (for example, no Bangla translation or missing English glosses) is recorded in `validation-report.txt` / `missing.csv` and does not stop the build.
+
+## What appears in the book
+
+A dua can contain a reference, Arabic text, word-by-word translation, Bangla translation, English translation, transliteration, and notes. Empty sections are omitted. Human translations are printed by default; computer-generated translations remain in JSON and can be selected with `--translation-source auto|machine`.
+
+References can be placed:
+
+| `--references` | Under each dua | Back of book |
+|---|---|---|
+| `inline` (default) | Full references | — |
+| `compact` | Sources and short labels | Longer grading/comments/links |
+| `end` | No reference block | Full references appendix |
+
+The word-by-word section is a table by default. `--wbw-style chips` uses boxed word cells.
+
+## Layered dataset
+
+Arabic text is stored once; annotations refer to it using stable keys.
+
+| File | Content |
+|---|---|
+| `arabic.json` | Full Arabic text per dua |
+| `arabic-lines.json` | Arabic text, line by line |
+| `arabic-words.json` | Arabic word/phrase cells |
+| `structure.json` | Metadata, headings, order, source type, sidebar/heading content, and AsciiDoc line numbers |
+| `annotations/wbw-en.json`, `wbw-bn.json`, `wbw-translit.json` | Word glosses and transliteration |
+| `annotations/phrase-en.json`, `phrase-bn.json` | Phrase meanings |
+| `annotations/inline-notes.json`, `wbw-notes.json` | Notes anchored to Arabic lines or word groups |
+| `annotations/translation-*.json` | Human and machine translations |
+| `annotations/transliteration.json`, `notes.json`, `references.json` | Dua-level annotations |
+
+The converter links Quran references to files in `data/quran/` and checks the Arabic against the Imlaei source. Quran fill is opt-in with `--quran-fill`; without it, missing values are only reported.
+
+## Build options
+
+| Option | Effect |
+|---|---|
+| `--data PATH` | Layers directory or JSON file |
+| `--out FILE` | PDF output path |
+| `--style color\|bw\|both` | Colour, black-and-white, or both |
+| `--grid flex\|inline` | Word-grid layout |
+| `--layout flow\|page` | Flow duas or start every dua on a new page |
+| `--chapter-start page\|recto` | Start chapters on a new page or next right-hand page |
+| `--lang en,bn` | Select translation languages |
+| `--references inline\|compact\|end` | Reference placement |
+| `--translation-source human\|auto\|machine` | Select translation source |
+| `--wbw-style table\|chips` | Word-by-word layout |
+| `--keep-html` | Save intermediate HTML beside the PDF |
+
+## Tests
 
 ```bash
-pip install -r requirements.txt
-python adoc_to_json.py data/duas.adoc                       # 1. adoc -> data/layers/ + report (strict, see below)
-python build.py --data data/layers                          # 2. layers -> output/book.pdf
-python build.py --data data/layers --references compact     #    references moved to the back of the book
-python build.py --data data/layers --style bw               #    black & white for printing
+python tests/test_adoc_parser.py
+python tests/test_strict_parser.py
+python tests/test_layers.py
 ```
-
-The ready-made PDFs from the last build are in the zip next to this folder, so you only need to run the
-code after you change `duas.adoc` or the layers.
-
-### Strict parsing: nothing is auto-corrected
-
-`adoc_to_json.py` never repairs, guesses or silently drops anything. Whatever it cannot take as written is a
-**parse error**, listed with its `duas.adoc` line number. If there is at least one, the errors are printed and
-written to `data/layers/parse-errors.txt` and `parse-errors.csv`, the layers are **not** written, the exit
-code is 1, and `build.py` refuses to build from that layers folder until a clean run removes the file.
-
-| code | meaning |
-|---|---|
-| `MISSING_ARABIC_TEXT` | the dua has word-by-word rows but no `[.arabic-text]` text (the text is **not** rebuilt from the word rows) |
-| `ENTRY_WITHOUT_ARABIC` | a `[.reference]` entry with no Arabic at all (it is **not** silently left out of the book) |
-| `DUPLICATE_BLOCK` | the same `[.role]` appears twice in one dua (the blocks are **not** merged) |
-| `TWO_NOTES_AT_SAME_PLACE` | two notes with no Arabic line between them in `[.arabic-text]` (they are **not** joined) |
-| `CONSECUTIVE_REFERENCE_BLOCKS` | a `[.reference]` right after another one with no dua content between (they are **not** merged into one dua) |
-| `UNKNOWN_ROLE` | e.g. a typo such as `[.translation-englsh]`; its content would otherwise vanish |
-| `BLOCK_OUTSIDE_ENTRY` | a block with content that comes before any `[.reference]` under its heading |
-| `STRAY_TEXT` | text that belongs to no block (consecutive lines are reported as one run) |
-| `STRAY_DELIMITER`, `UNCLOSED_BLOCK`, `UNCLOSED_TEMPLATE_REGION` | broken `--` / `&&&&` structure |
-
-`&&&& ... &&&&` fences a template region that is skipped on purpose. Fill-ins from the Quran files
-(English translation, word-by-word) are **off** unless you pass `--quran-fill`; without it those gaps only show up
-in `validation-report.txt`. The Markdown reader is strict in the same way: a gloss row whose cell count differs from
-the Arabic row is an error, not padded or trimmed.
-
-Missing *content* that does not need a guess (no Bangla translation, word rows without English, ...) is still
-listed in `validation-report.txt` / `missing.csv`, and does not stop the build.
-
-### What one dua looks like in the book
-
-1. **Reference** (above the dua; see `--references` below)
-2. **The dua**: Arabic only. An English note that sits between Arabic lines in the adoc (`NOTE:` or a plain
-   English line inside `[.arabic-text]`) stays exactly there.
-3. **Word-by-Word Translation**: its own section, a table (English | Bangla | Arabic, transliteration under
-   the Arabic, phrase meanings and notes as full-width rows). `--wbw-style chips` brings back boxed word cells.
-4. **Bangla Translation**
-5. **English Translation**
-6. **Note** (always last)
-
-Computer-generated translations stay in the json (`translation-*-machine.json`) but are not printed
-(`--translation-source auto|machine` prints them). A section that has no data is simply left out and listed in
-the report.
-
-### References: three ways
-
-| `--references` | under every dua | back of the book |
-|---|---|---|
-| `inline` (default) | full block: grading / context, sources, commentary, links | - |
-| `compact` | one short line (sources + short labels) | **References** appendix: grading, commentary and links, with dua number and page |
-| `end` | nothing | **References** appendix with everything |
-
-### The report: what is missing
-
-`python adoc_to_json.py` writes `data/layers/validation-report.txt` (summary + details) and
-`data/layers/missing.csv` (open in Excel): one row per problem with book number, dua id, chapter,
-sub-chapter and **the line in duas.adoc**. It lists duas without
-reference / word-by-word / Bangla / English, word cells without a gloss, word rows that do not rebuild the
-Arabic text, Quran duas whose Arabic is not inside the cited verse, and (with `--quran-fill`) everything that was
-filled in from the Quran files (so you can review it).
-
-### The layered dataset (`data/layers/`)
-
-Arabic lives in **one place only**; everything else is an annotation that points at it by key
-(same idea as the Quran files: `surah:ayah:word` -> `dua:group:word`).
-
-| file | key | content |
-|---|---|---|
-| `arabic.json` | `d001` | full Arabic text of the dua (**Arabic only**) |
-| `arabic-lines.json` | `d001:2` | the dua text, line by line (**Arabic only**) |
-| `arabic-words.json` | `d001:1:5` | word / phrase cells of the word-by-word table (**Arabic only**) |
-| `structure.json` | | book meta, outline, order, source type, Quran verse keys, adoc line numbers |
-| `annotations/wbw-en.json`, `wbw-bn.json`, `wbw-translit.json` | word key | gloss / transliteration |
-| `annotations/phrase-en.json`, `phrase-bn.json` | `d001:1` | meaning of a phrase row |
-| `annotations/inline-notes.json` | `d001:2` | note shown after Arabic line 2 (0 = before the first line) |
-| `annotations/wbw-notes.json` | `d001:3` | note shown after word-by-word group 3 |
-| `annotations/translation-en.json`, `translation-bn.json` | dua id | translations (`{"t": "..."}`) |
-| `annotations/translation-*-machine.json` | dua id | computer-generated, not printed |
-| `annotations/transliteration.json`, `notes.json`, `references.json` | dua id | |
-
-`python adoc_to_json.py` also reads the Quran files in `data/quran/`:
-`imlaei-script-ayah-by-ayah.json`, `imlaei-wbw.json`, `en-sahih-international-simple.json`,
-`english-wbw-translation.json`. Duas that cite `Quran s:a` are linked to verse keys and checked against the
-Imlaei text; only with `--quran-fill`: full-verse duas without English get Sahih International, and Quran duas without
-word-by-word get it from `imlaei-wbw.json` + `english-wbw-translation.json` (word level, English only, flagged in the report).
-
-### Pages
-
-* Facing pages, page number at the outer top corner, running head, nothing in the footer.
-* Order: cover - blank - title page - about - contents (roman numerals) - chapters (1, 2, 3 ...) -
-  references appendix (if used) - sources and abbreviations.
-* A chapter starts on a new page (`--chapter-start recto` = right-hand page only).
-* `--layout page` puts every dua on its own page.
-
-## Options
-
-| Command | What it does |
-|---|---|
-| `--data FILE` | Input file. `.json` or `.md`, detected by extension |
-| `--out FILE` | Output PDF path (default `output/book.pdf`, or `output/book-bw.pdf` for `--style bw`) |
-| `--style color\|bw\|both` | `color` (default), `bw` = black & white print version, `both` = build both. With `both --out x.pdf` you get `x.pdf` and `x-bw.pdf` |
-| `--to-json FILE` | Also save the loaded data as JSON (convert Markdown to JSON) |
-| `--grid inline` | Use the inline-block word grid instead of flexbox (same look, most predictable) |
-| `--lang en` | Show only these translation languages, e.g. `en` or `en,bn` |
-| `--layout flow\|page` | `flow` (default): duas follow each other inside a chapter. `page`: one dua per page |
-| `--keep-html` | Also save the intermediate HTML next to the PDF (debugging only) |
-
-## Markdown format
-
-```markdown
----
-title: Dua in the Morning & Evening
-subtitle: Word by Word
-tagline: Supplication from Quran and Authentic Hadith
-org: Your Organisation
-languages: [en, bn]
----
-
-## Bismillah
-
-> Intro text shown in a note box.
-> bn: Bangla version of the intro.
-
-| بِسْمِ | ٱللَّهِ | ٱلرَّحْمَـٰنِ | ٱلرَّحِيمِ |
-|---|---|---|---|
-| In the name | of Allah | the Most Gracious | the Most Merciful |
-| নামে | আল্লাহর | পরম করুণাময় | অসীম দয়ালু |
-
-en: Translation of the line above.
-bn: Bangla translation.
-
-ref: Quran 1:1
-
-# About Your Organisation
-Paragraph text.
-- Website: https://example.org
-note: FOR FREE DISTRIBUTION ONLY | NOT FOR SALE
-```
-
-| In Markdown | Becomes |
-|---|---|
-| Front matter between `---` lines | Book metadata: `title`, `subtitle`, `tagline`, `running_title`, `org`, `lang`, `languages` |
-| `## Heading` | One dua: its own page, auto-numbered 1.1, 1.2, ... |
-| `>` lines | Intro note box. `bn:` (any declared language) lines inside add other languages |
-| A table | One word grid. **Row 1 = Arabic words** (reading order), **next rows = glosses**, in the order of `languages` |
-| `en:` / `bn:` lines after a table | Translation of the table above them |
-| `ref:` | Reference line |
-| `# Heading` (single `#`) | The About page. `- Label: url` lines become links, `note:` is the footer note |
-| `<!-- comment -->` | Ignored |
-
-Rules and tips:
-* **Column order is reading order.** First column = first word. Some editors display Arabic cells
-  right to left, which can look reversed; the PDF preview is the real check.
-* A dua can have several table + translation blocks one after another.
-* Every gloss row needs the **same number of cells** as the Arabic row. If not, you get an error with the
-  file and line number; nothing is padded or trimmed.
-* Warnings are printed for anything the parser ignores (stray text, translation before a table,
-  empty sections, ...). Fatal problems (unclosed front matter, no `##` sections, a row with the wrong number of cells) stop the build.
-* Don't put a `|` character inside a table cell.
-
-## JSON format (`data/book.json`)
-
-```json
-{
-  "meta":      { "title": "...", "subtitle": "...", "tagline": "...",
-                 "running_title": "header text", "org": "footer text", "lang": "en" },
-  "languages": ["en", "bn"],
-  "duas": [
-    {
-      "title": "Morning Dua",
-      "intro": { "en": "optional note box", "bn": "..." },
-      "lines": [
-        {
-          "words": [ { "ar": "ٱللَّهُمَّ", "en": "O Allah", "bn": "হে আল্লাহ" } ],
-          "translation": { "en": "full translation of this line", "bn": "..." }
-        }
-      ],
-      "reference": "Sunan at-Tirmidhi 3391"
-    }
-  ],
-  "about": { "heading": "...", "text": "...", "links": [ { "label": "Website", "url": "https://..." } ],
-             "footer_note": "..." }
-}
-```
-
-Add another language (for example `"ur"`) by adding its key to the words/translations and to
-`"languages"`, then add a font and `.tr-ur` / `.g-ur` rules in `templates/style.css`.
-In Markdown, add it to `languages: [...]` and add one gloss row per language.
-
-## Black & white print style
-
-`python build.py --style bw` makes a version designed for mono printers, not just a greyscale
-conversion of the colour one:
-
-* pure black text on white paper (no brown, no tints)
-* no tinted fills: note boxes are outlined with a thick left bar, because light fills print as dirty halftone dots
-* solid black hairlines instead of light-grey ones, which break up when printed
-* outlined page-number badges instead of solid blocks, and a line-art cover instead of a full-page
-  gradient. In the sample this cut total ink use by about 60%, almost all of it from the cover.
-* uses `assets/logo-bw.svg` (a black version of the logo) in the footer and on the cover
-
-Tips: it's still a vector PDF, so print at **100% / Actual size**; choose the printer's greyscale or
-black-only mode if you want to be sure no colour toner is used. Replace **both** `assets/logo.svg`
-and `assets/logo-bw.svg` with your own logo. The B&W rules live in `templates/style-bw.css`
-(it is loaded after `style.css`, so anything in it overrides the colour style).
-
-## Customising the look
-
-* `templates/style.css`: the palette is sampled from `assets/cover.jpg` and lives in the variables at the
-  top (`--ink`, `--accent`, `--leaf`, `--sage`, `--line`, `--tint`, `--paper`).
-* `assets/logo.svg` and `assets/logo-bw.svg`: replace with your own logo (colour and black versions).
-* The cover artwork is a placeholder SVG inside `templates/book.html`. Replace it with your own.
-
-## Project layout
-
-```
-build.py            entry point (loads JSON or Markdown, renders, writes the PDF, checks the fonts)
-fonts_check.py      font file check before rendering + embedded-font audit of the PDF
-md_parser.py        Markdown -> data converter
-data/book.json      sample data (JSON)
-data/book.md        the same sample data (Markdown)
-templates/          book.html (Jinja2 structure), style.css (colour look), style-bw.css (B&W overrides)
-fonts/ assets/      bundled fonts and the logo
-tests/              python tests/test_parser.py   (checks book.md == book.json)
-                    python tests/test_strict_parser.py  (every parse error code fires, nothing is corrected)
-                    python tests/test_layers.py   (adoc -> layers round trip on tests/fixtures/clean.adoc)
-                    python tests/test_fonts.py
-output/             generated PDFs go here
-```
-
-### Extra JSON fields used by the adoc data
-
-`section`, `subsection`, `subsubsection` on a dua (chapter structure), `source_type` (`quran` / `hadith`),
-`heading_notes`, `transliteration`; on a line: `text` (plain Arabic instead of a word grid) and `phrase`
-(`{"en": ..., "bn": ...}` meaning of the words above it); on a word: `tr` (transliteration);
-and `reference` as an object:
-
-```json
-"reference": {
-  "labels":   [{"text": "Weak", "lang": "en"}],
-  "sources":  [{"name": "Sahih al-Bukhari", "abbr": "SAB", "numbers": ["7499", "1120"]}],
-  "other":    ["Muwatta Malik Book 51, Hadith 1743 (No Grade)"],
-  "comments": [{"text": "...", "lang": "en"}],
-  "links":    ["https://..."]
-}
-```
-
-A plain string `"reference": "Quran 1:1"` still works (used by the Markdown samples).
-
-## Important: the sample data
-
-The sample duas are **layout samples only**. Verify every Arabic text, word gloss, translation and
-reference against a trusted source (and have a knowledgeable person proofread) before publishing.
-
-## Fonts (all open licence, bundled in `fonts/`)
-
-The book uses exactly three typefaces:
-
-| Script | Font | Files | CSS family |
-|---|---|---|---|
-| Arabic | **Scheherazade New** | `ScheherazadeNew-Regular / Medium / SemiBold / Bold.ttf` | `BookArabic` |
-| Bangla | **Noto Sans Bengali** | `NotoSansBengali-VariableFont_wdth,wght.ttf` | `BookBangla` |
-| English / Latin | **Noto Sans** | `NotoSans-VariableFont_wdth,wght.ttf` | `BookEnglish` |
-
-There is no generic fallback (`serif`, `sans-serif`) in the CSS on purpose. `build.py` checks the font files before
-rendering and audits the finished PDF; if anything other than these three fonts is embedded (for example a
-character none of them has, which the renderer would otherwise draw from a system font) the build fails and names
-the font. `python tests/test_fonts.py` checks the files and the CSS mapping. There is no italic file for Noto Sans,
-so italic text is a slanted version of the regular face; add `NotoSans-Italic[...].ttf` and a second `@font-face`
-if you want a true italic.

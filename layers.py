@@ -118,7 +118,7 @@ def write_layers(data, out_dir):
             ann["references"][did] = d["reference"]
 
         item = {k: d.get(k) for k in ("id", "section", "subsection", "subsubsection", "source_type")}
-        for k in ("heading_notes", "quran", "adoc_line", "wbw_source"):
+        for k in ("heading_notes", "heading_content", "quran", "adoc_line", "wbw_source"):
             if d.get(k):
                 item[k] = d[k]
         item["arabic_lines"] = len(d["arabic_lines"])

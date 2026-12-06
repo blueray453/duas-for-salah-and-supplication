@@ -1,308 +1,315 @@
 ﻿dua_id,book_number,chapter,sub_chapter,adoc_line,issue,detail
-d001,1.1,Praise Allah Quran,,28,AUTO_FILLED_WBW,English word-by-word from english-wbw-translation.json; no Bangla (please review)
-d001,1.1,Praise Allah Quran,,28,NO_BANGLA_TRANSLATION,no original Bangla translation
-d001,1.1,Praise Allah Quran,,28,NO_ENGLISH_TRANSLATION,no original English translation
-d002,1.2,Praise Allah Quran,,38,AUTO_FILLED_WBW,English word-by-word from english-wbw-translation.json; no Bangla (please review)
-d002,1.2,Praise Allah Quran,,38,NO_BANGLA_TRANSLATION,no original Bangla translation
-d002,1.2,Praise Allah Quran,,38,AUTO_FILLED_ENGLISH,English = Sahih International (please review)
-d003,1.3,Praise Allah Quran,,58,AUTO_FILLED_WBW,English word-by-word from english-wbw-translation.json; no Bangla (please review)
-d003,1.3,Praise Allah Quran,,58,NO_BANGLA_TRANSLATION,no original Bangla translation
-d003,1.3,Praise Allah Quran,,58,AUTO_FILLED_ENGLISH,English = Sahih International (please review)
-d004,1.4,Praise Allah Quran,,66,AUTO_FILLED_WBW,English word-by-word from english-wbw-translation.json; no Bangla (please review)
-d004,1.4,Praise Allah Quran,,66,NO_BANGLA_TRANSLATION,no original Bangla translation
-d004,1.4,Praise Allah Quran,,66,NO_ENGLISH_TRANSLATION,no original English translation
-d005,1.5,Praise Allah Quran,,74,AUTO_FILLED_WBW,English word-by-word from english-wbw-translation.json; no Bangla (please review)
-d005,1.5,Praise Allah Quran,,74,NO_BANGLA_TRANSLATION,no original Bangla translation
-d005,1.5,Praise Allah Quran,,74,NO_ENGLISH_TRANSLATION,no original English translation
-d006,1.6,Praise Allah Quran,,82,AUTO_FILLED_WBW,English word-by-word from english-wbw-translation.json; no Bangla (please review)
-d006,1.6,Praise Allah Quran,,82,NO_BANGLA_TRANSLATION,no original Bangla translation
-d006,1.6,Praise Allah Quran,,82,AUTO_FILLED_ENGLISH,English = Sahih International (please review)
-d007,1.7,Praise Allah Quran,,90,AUTO_FILLED_WBW,English word-by-word from english-wbw-translation.json; no Bangla (please review)
-d007,1.7,Praise Allah Quran,,90,NO_BANGLA_TRANSLATION,no original Bangla translation
-d007,1.7,Praise Allah Quran,,90,NO_ENGLISH_TRANSLATION,no original English translation
-d008,1.8,Praise Allah Quran,,98,AUTO_FILLED_WBW,English word-by-word from english-wbw-translation.json; no Bangla (please review)
-d008,1.8,Praise Allah Quran,,98,NO_BANGLA_TRANSLATION,no original Bangla translation
-d008,1.8,Praise Allah Quran,,98,NO_ENGLISH_TRANSLATION,no original English translation
-d009,1.9,Praise Allah Quran,,106,AUTO_FILLED_WBW,English word-by-word from english-wbw-translation.json; no Bangla (please review)
-d009,1.9,Praise Allah Quran,,106,NO_BANGLA_TRANSLATION,no original Bangla translation
-d009,1.9,Praise Allah Quran,,106,AUTO_FILLED_ENGLISH,English = Sahih International (please review)
-d010,1.10,Praise Allah Quran,,114,NO_WBW,no word-by-word
-d010,1.10,Praise Allah Quran,,114,NO_BANGLA_TRANSLATION,no original Bangla translation
-d010,1.10,Praise Allah Quran,,114,NO_ENGLISH_TRANSLATION,no original English translation
-d010,1.10,Praise Allah Quran,,114,QURAN_MISMATCH,Arabic is not inside 35:1
-d011,1.11,Praise Allah Quran,,122,AUTO_FILLED_WBW,English word-by-word from english-wbw-translation.json; no Bangla (please review)
-d011,1.11,Praise Allah Quran,,122,NO_BANGLA_TRANSLATION,no original Bangla translation
-d011,1.11,Praise Allah Quran,,122,AUTO_FILLED_ENGLISH,English = Sahih International (please review)
-d013,2.2,Praise Allah Hadith,,187,WBW_NO_ENGLISH,73 of 73 cells: يَا | مَنْ | لَا | تَرَاهُ
-d013,2.2,Praise Allah Hadith,,187,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d013,2.2,Praise Allah Hadith,,187,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d014,2.3,Praise Allah Hadith,,294,NO_WBW,no word-by-word
-d014,2.3,Praise Allah Hadith,,294,NO_BANGLA_TRANSLATION,no original Bangla translation
-d015,2.4,Praise Allah Hadith,,323,NO_WBW,no word-by-word
-d015,2.4,Praise Allah Hadith,,323,NO_BANGLA_TRANSLATION,no original Bangla translation
-d015,2.4,Praise Allah Hadith,,323,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
-d016,2.5,Praise Allah Hadith,,353,NO_WBW,no word-by-word
-d017,2.6,Praise Allah Hadith,,383,NO_WBW,no word-by-word
-d017,2.6,Praise Allah Hadith,,383,NO_BANGLA_TRANSLATION,no original Bangla translation
-d018,2.7,Praise Allah Hadith,,410,NO_WBW,no word-by-word
-d018,2.7,Praise Allah Hadith,,410,NO_BANGLA_TRANSLATION,no original Bangla translation
-d018,2.7,Praise Allah Hadith,,410,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
-d019,2.8,Praise Allah Hadith,,441,NO_WBW,no word-by-word
-d019,2.8,Praise Allah Hadith,,441,NO_BANGLA_TRANSLATION,no original Bangla translation
-d019,2.8,Praise Allah Hadith,,441,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
-d020,2.9,Praise Allah Hadith,,470,NO_WBW,no word-by-word
-d020,2.9,Praise Allah Hadith,,470,NO_BANGLA_TRANSLATION,no original Bangla translation
-d020,2.9,Praise Allah Hadith,,470,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
-d056,4.1,Salah,What to say after the Takbir,1681,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d056,4.1,Salah,What to say after the Takbir,1681,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d057,4.2,Salah,What to say after the Takbir,1743,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d057,4.2,Salah,What to say after the Takbir,1743,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d058,4.3,Salah,What to say after the Takbir,1873,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d058,4.3,Salah,What to say after the Takbir,1873,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d059,4.4,Salah,What to say after the Takbir,2018,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d059,4.4,Salah,What to say after the Takbir,2018,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d060,4.5,Salah,What to say after the Takbir,2080,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d060,4.5,Salah,What to say after the Takbir,2080,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d061,4.6,Salah,What to say after the Takbir,2139,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d061,4.6,Salah,What to say after the Takbir,2139,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d062,4.7,Salah,Invocation in Bowing and Prostrations,2190,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d063,4.8,Salah,Invocation in Bowing and Prostrations,2232,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d064,4.9,Salah,Invocation in Bowing and Prostrations,2266,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d065,4.10,Salah,Invocation in Bowing and Prostrations,2301,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d066,4.11,Salah,Invocation in Bowing,2350,WBW_NO_ENGLISH,1 of 14 cells: وَعَصَبِي
-d066,4.11,Salah,Invocation in Bowing,2350,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d067,4.12,Salah,Raise Head from Bowing,2396,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d067,4.12,Salah,Raise Head from Bowing,2396,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d068,4.13,Salah,Raise Head from Bowing,2439,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d069,4.14,Salah,Raise Head from Bowing,2511,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d070,4.15,Salah,Invocation in Prostrations,2587,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d071,4.16,Salah,Invocation in Prostrations,2642,WBW_NO_ENGLISH,16 of 16 cells: اللَّهُمَّ | اغْفِرْ | لِي | ذَنْبِي
-d072,4.17,Salah,Invocation in Prostrations,2679,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d073,4.18,Salah,Invocation in Prostrations,2735,WBW_NO_ENGLISH,7 of 7 cells: اللَّهُمَّ | اغْفِرْ | لِي | مَا
-d074,4.19,Salah,Invocation in Prostrations,2763,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d074,4.19,Salah,Invocation in Prostrations,2763,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d075,4.20,Salah,Invocation in Prostrations,2836,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d076,4.21,Salah,Duas When sitting between two Sujood,2872,WBW_NO_ENGLISH,6 of 6 cells: رَبِّ | اغْفِرْ | لِي | رَبِّ
-d076,4.21,Salah,Duas When sitting between two Sujood,2872,NO_BANGLA_TRANSLATION,no original Bangla translation
-d076,4.21,Salah,Duas When sitting between two Sujood,2872,NO_ENGLISH_TRANSLATION,no original English translation
-d077,4.22,Salah,Duas When sitting between two Sujood,2888,WBW_NO_ENGLISH,7 of 7 cells: اللَّهُمَّ | اغْفِرْ | لِي | وَارْحَمْنِي
-d077,4.22,Salah,Duas When sitting between two Sujood,2888,NO_BANGLA_TRANSLATION,no original Bangla translation
-d077,4.22,Salah,Duas When sitting between two Sujood,2888,NO_ENGLISH_TRANSLATION,no original English translation
-d078,4.23,Salah,Last Sitting,2907,NO_WBW,no word-by-word
-d078,4.23,Salah,Last Sitting,2907,NO_BANGLA_TRANSLATION,no original Bangla translation
-d080,4.25,Salah,Last Sitting,3008,WBW_NO_ENGLISH,19 of 19 cells: اللَّهُمَّ | إِنِّي | أَعُوذُ | بِكَ
-d081,4.26,Salah,Last Sitting,3054,WBW_NO_ENGLISH,3 of 4 cells: وَاجْعَلْنَا | هُدَاةً | مُهْتَدِينَ
-d081,4.26,Salah,Last Sitting,3054,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d081,4.26,Salah,Last Sitting,3054,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d082,4.27,Salah,Last Sitting,3177,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d083,4.28,Salah,Last Sitting,3236,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d084,4.29,Salah,Last Sitting,3285,WBW_NO_ENGLISH,1 of 3 cells: أَنْ تَغْفِرَ لِي ذُنُوبِي– আপনি আমার পাপসমূহ ক্ষমা করুন
-d084,4.29,Salah,Last Sitting,3285,WBW_NO_BANGLA,1 of 3 cells: أَنْ تَغْفِرَ لِي ذُنُوبِي– আপনি আমার পাপসমূহ ক্ষমা করুন
-d084,4.29,Salah,Last Sitting,3285,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d084,4.29,Salah,Last Sitting,3285,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d085,4.30,Salah,Last Sitting,3336,WBW_NO_ENGLISH,5 of 5 cells: وَارْحَمْنِي | إِنَّكَ | أَنْتَ | الْغَفُورُ
-d085,4.30,Salah,Last Sitting,3336,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d086,4.31,Salah,Last Sitting,3386,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d086,4.31,Salah,Last Sitting,3386,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d088,4.33,Salah,Dua e Qunoot,3489,WBW_NO_ENGLISH,11 of 15 cells: إِنَّكَ | تَقْضِي | وَلاَ | يُقْضَى
-d088,4.33,Salah,Dua e Qunoot,3489,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d088,4.33,Salah,Dua e Qunoot,3489,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d090,4.35,Salah,Qunoot - e - Naazilah,3654,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d090,4.35,Salah,Qunoot - e - Naazilah,3654,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d091,4.36,Salah,Qunoot - e - Naazilah,3717,REFERENCE_TEXT_ONLY,"only a free-text citation, no book + number: as-Sunan al-Kubra lil-Bayhaqī 3143; Grade: Sahih (authentic) accordin"
-d091,4.36,Salah,Qunoot - e - Naazilah,3717,NO_WBW,no word-by-word
-d091,4.36,Salah,Qunoot - e - Naazilah,3717,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d092,4.37,Salah,Qunoot - e - Naazilah,3749,REFERENCE_TEXT_ONLY,"only a free-text citation, no book + number: narrated by Ibn Khuzaymah in his Saheeh (1100) via ‘Urwah ibn az-Zubay"
-d092,4.37,Salah,Qunoot - e - Naazilah,3749,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d093,4.38,Salah,After Taslim,3841,NO_WBW,no word-by-word
-d094,4.39,Salah,After Taslim,3868,NO_WBW,no word-by-word
-d095,4.40,Salah,After Taslim,3896,NO_WBW,no word-by-word
-d096,4.41,Salah,After Taslim,3926,WBW_NO_ENGLISH,10 of 10 cells: اللَّهُمَّ | أَنْتَ | السَّلاَمُ | وَمِنْكَ
-d096,4.41,Salah,After Taslim,3926,NO_BANGLA_TRANSLATION,no original Bangla translation
-d096,4.41,Salah,After Taslim,3926,NO_ENGLISH_TRANSLATION,no original English translation
-d097,4.42,Salah,After Taslim,3955,WBW_NO_ENGLISH,7 of 7 cells: اللَّهُمَّ | أَعِنِّي | عَلَى | ذِكْرِكَ
-d097,4.42,Salah,After Taslim,3955,NO_BANGLA_TRANSLATION,no original Bangla translation
-d097,4.42,Salah,After Taslim,3955,NO_ENGLISH_TRANSLATION,no original English translation
-d098,4.43,Salah,After Taslim,3972,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d098,4.43,Salah,After Taslim,3972,NO_BANGLA_TRANSLATION,no original Bangla translation
-d098,4.43,Salah,After Taslim,3972,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
-d098,4.43,Salah,After Taslim,3972,QURAN_MISMATCH,"Arabic is not inside 37:180, 37:181, 37:182"
-d099,4.44,Salah,After Taslim,4037,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d100,4.45,Salah,After Taslim,4104,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d101,4.46,Salah,After Taslim,4155,NO_WBW,no word-by-word
-d102,5.1,Regular Amal,,4185,NO_WBW,no word-by-word
-d102,5.1,Regular Amal,,4185,NO_BANGLA_TRANSLATION,no original Bangla translation
-d102,5.1,Regular Amal,,4185,NO_ENGLISH_TRANSLATION,no original English translation
-d103,5.2,Regular Amal,,4192,NO_WBW,no word-by-word
-d105,5.4,Regular Amal,,4316,NO_WBW,no word-by-word
-d105,5.4,Regular Amal,,4316,NO_BANGLA_TRANSLATION,no original Bangla translation
-d106,5.5,Regular Amal,,4343,NO_WBW,no word-by-word
-d106,5.5,Regular Amal,,4343,NO_BANGLA_TRANSLATION,no original Bangla translation
-d107,5.6,Regular Amal,,4370,NO_WBW,no word-by-word
-d108,5.7,Regular Amal,Protection (Pre),4404,NO_WBW,no word-by-word
-d108,5.7,Regular Amal,Protection (Pre),4404,NO_BANGLA_TRANSLATION,no original Bangla translation
-d108,5.7,Regular Amal,Protection (Pre),4404,NO_ENGLISH_TRANSLATION,no original English translation
-d112,5.11,Regular Amal,Protection (Pre),4565,NO_WBW,no word-by-word
-d113,6.1,Regular Zikir,,4597,NO_WBW,no word-by-word
-d113,6.1,Regular Zikir,,4597,NO_BANGLA_TRANSLATION,no original Bangla translation
-d113,6.1,Regular Zikir,,4597,NO_ENGLISH_TRANSLATION,no original English translation
-d114,6.2,Regular Zikir,,4605,NO_WBW,no word-by-word
-d114,6.2,Regular Zikir,,4605,NO_BANGLA_TRANSLATION,no original Bangla translation
-d114,6.2,Regular Zikir,,4605,NO_ENGLISH_TRANSLATION,no original English translation
-d115,6.3,Regular Zikir,,4656,NO_WBW,no word-by-word
-d115,6.3,Regular Zikir,,4656,NO_BANGLA_TRANSLATION,no original Bangla translation
-d115,6.3,Regular Zikir,,4656,NO_ENGLISH_TRANSLATION,no original English translation
-d116,6.4,Regular Zikir,,4662,NO_WBW,no word-by-word
-d116,6.4,Regular Zikir,,4662,NO_BANGLA_TRANSLATION,no original Bangla translation
-d116,6.4,Regular Zikir,,4662,NO_ENGLISH_TRANSLATION,no original English translation
-d117,6.5,Regular Zikir,,4669,NO_WBW,no word-by-word
-d118,6.6,Regular Zikir,,4705,NO_WBW,no word-by-word
-d118,6.6,Regular Zikir,,4705,NO_BANGLA_TRANSLATION,no original Bangla translation
-d120,6.8,Regular Zikir,,4763,NO_WBW,no word-by-word
-d120,6.8,Regular Zikir,,4763,NO_BANGLA_TRANSLATION,no original Bangla translation
-d121,7.1,Istighfar,,4776,NO_WBW,no word-by-word
-d122,7.2,Istighfar,,4805,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
-d123,7.3,Istighfar,,4854,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
-d125,7.5,Istighfar,,4964,WBW_NO_ENGLISH,4 of 6 cells: تُحِبُّ | الْعَفْوَ | فَاعْفُ | عَنِّي
-d128,8.3,"Istiqamat, Shirk & Nifak",,5097,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d131,8.6,"Istiqamat, Shirk & Nifak",,5201,NO_WBW,no word-by-word
-d133,8.8,"Istiqamat, Shirk & Nifak",,5282,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
-d133,8.8,"Istiqamat, Shirk & Nifak",,5282,QURAN_MISMATCH,Arabic is not inside 7:6
-d134,8.9,"Istiqamat, Shirk & Nifak",,5323,REFERENCE_TEXT_ONLY,"only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in "
-d134,8.9,"Istiqamat, Shirk & Nifak",,5323,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d137,10.1,Knowledge,,5464,NO_WBW,no word-by-word
-d137,10.1,Knowledge,,5464,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d137,10.1,Knowledge,,5464,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
-d139,10.3,Knowledge,,5526,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d140,10.4,Knowledge,,5561,REFERENCE_TEXT_ONLY,"only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in "
-d140,10.4,Knowledge,,5561,NO_WBW,no word-by-word
-d140,10.4,Knowledge,,5561,NO_BANGLA_TRANSLATION,no original Bangla translation
-d140,10.4,Knowledge,,5561,NO_ENGLISH_TRANSLATION,no original English translation
-d143,11.1,Ism-Azam,,5695,NO_WBW,no word-by-word
-d147,11.5,Ism-Azam,,5870,NO_WBW,no word-by-word
-d148,11.6,Ism-Azam,,5897,NO_WBW,no word-by-word
-d149,11.7,Ism-Azam,,5925,NO_WBW,no word-by-word
-d149,11.7,Ism-Azam,,5925,NO_BANGLA_TRANSLATION,no original Bangla translation
-d150,12.1,Umrah,,5953,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d151,12.2,Umrah,,6021,NO_WBW,no word-by-word
-d154,14.1,When Under Surprise Attack,,6136,NO_WBW,no word-by-word
-d154,14.1,When Under Surprise Attack,,6136,NO_BANGLA_TRANSLATION,no original Bangla translation
-d155,15.1,When Enemy Retreat in Jihad,,6149,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d158,17.2,After Tragedy,,6381,NO_WBW,no word-by-word
-d159,17.3,After Tragedy,,6409,WBW_NO_ENGLISH,1 of 68 cells: عَلَيْهِ
-d159,17.3,After Tragedy,,6409,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d161,18.2,Poverty,,6549,NO_WBW,no word-by-word
-d162,18.3,Poverty,,6578,NO_WBW,no word-by-word
-d164,18.5,Poverty,,6662,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d165,18.6,Poverty,,6702,NO_BANGLA_TRANSLATION,no original Bangla translation
-d166,18.7,Poverty,,6748,NO_WBW,no word-by-word
-d166,18.7,Poverty,,6748,NO_BANGLA_TRANSLATION,no original Bangla translation
-d167,19.1,Wealth,,6778,NO_WBW,no word-by-word
-d167,19.1,Wealth,,6778,NO_BANGLA_TRANSLATION,no original Bangla translation
-d167,19.1,Wealth,,6778,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
-d169,20.2,Health,,6846,NO_WBW,no word-by-word
-d169,20.2,Health,,6846,NO_BANGLA_TRANSLATION,no original Bangla translation
-d170,20.3,Health,,6873,NO_WBW,no word-by-word
-d171,20.4,Health,,6902,NO_WBW,no word-by-word
-d171,20.4,Health,,6902,NO_BANGLA_TRANSLATION,no original Bangla translation
-d172,21.1,Distress,,6934,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d173,21.2,Distress,,6972,NO_WBW,no word-by-word
-d174,21.3,Distress,,7001,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d176,22.1,Fear,,7088,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d178,22.3,Fear,,7155,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d179,23.1,Ruqya (For Self),,7281,NO_WBW,no word-by-word
-d179,23.1,Ruqya (For Self),,7281,NO_BANGLA_TRANSLATION,no original Bangla translation
-d179,23.1,Ruqya (For Self),,7281,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
-d180,23.2,Ruqya (For Self),,7312,NO_WBW,no word-by-word
-d180,23.2,Ruqya (For Self),,7312,NO_BANGLA_TRANSLATION,no original Bangla translation
-d181,23.3,Ruqya (For Self),,7338,NO_WBW,no word-by-word
-d181,23.3,Ruqya (For Self),,7338,NO_BANGLA_TRANSLATION,no original Bangla translation
-d182,23.4,Ruqya (For Self),,7364,NO_WBW,no word-by-word
-d182,23.4,Ruqya (For Self),,7364,NO_BANGLA_TRANSLATION,no original Bangla translation
-d183,23.5,Ruqya (For Self),,7390,NO_WBW,no word-by-word
-d184,24.1,Ruqya (For Others),,7419,NO_WBW,no word-by-word
-d184,24.1,Ruqya (For Others),,7419,NO_BANGLA_TRANSLATION,no original Bangla translation
-d185,24.2,Ruqya (For Others),,7446,NO_WBW,no word-by-word
-d185,24.2,Ruqya (For Others),,7446,NO_BANGLA_TRANSLATION,no original Bangla translation
-d186,25.1,Dua Memorize (Important),,7476,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d188,25.3,Dua Memorize (Important),,7584,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d190,25.5,Dua Memorize (Important),,7713,NO_WBW,no word-by-word
-d192,25.7,Dua Memorize (Important),Istikhara,7794,WBW_NO_ENGLISH,1 of 39 cells: أَنَّ
-d193,26.1,Masnoon Dua,Going to Masjid,7877,WBW_NO_ENGLISH,33 of 33 cells: اللَّهُمَّ | اجْعَلْ | فِي | قَلْبِي
-d193,26.1,Masnoon Dua,Going to Masjid,7877,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d193,26.1,Masnoon Dua,Going to Masjid,7877,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
-d194,26.2,Masnoon Dua,Entering Masjid,7932,NO_WBW,no word-by-word
-d195,26.3,Masnoon Dua,Exiting Masjid,7962,NO_WBW,no word-by-word
-d196,26.4,Masnoon Dua,Exiting Masjid,7990,NO_WBW,no word-by-word
-d198,26.6,Masnoon Dua,Azan,8070,NO_WBW,no word-by-word
-d199,26.7,Masnoon Dua,Eating,8101,NO_WBW,no word-by-word
-d199,26.7,Masnoon Dua,Eating,8101,NO_BANGLA_TRANSLATION,no original Bangla translation
-d200,26.8,Masnoon Dua,Eating,8112,NO_WBW,no word-by-word
-d200,26.8,Masnoon Dua,Eating,8112,NO_BANGLA_TRANSLATION,no original Bangla translation
-d201,26.9,Masnoon Dua,Eating,8124,NO_WBW,no word-by-word
-d201,26.9,Masnoon Dua,Eating,8124,NO_BANGLA_TRANSLATION,no original Bangla translation
-d205,26.13,Masnoon Dua,Eating,8284,NO_WBW,no word-by-word
-d206,26.14,Masnoon Dua,Eating,8313,NO_WBW,no word-by-word
-d207,26.15,Masnoon Dua,Eating,8340,NO_WBW,no word-by-word
-d207,26.15,Masnoon Dua,Eating,8340,NO_BANGLA_TRANSLATION,no original Bangla translation
-d208,26.16,Masnoon Dua,Eating,8368,NO_WBW,no word-by-word
-d208,26.16,Masnoon Dua,Eating,8368,NO_BANGLA_TRANSLATION,no original Bangla translation
-d208,26.16,Masnoon Dua,Eating,8368,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
-d209,26.17,Masnoon Dua,Going to Toilet,8406,NO_WBW,no word-by-word
-d209,26.17,Masnoon Dua,Going to Toilet,8406,NO_BANGLA_TRANSLATION,no original Bangla translation
-d209,26.17,Masnoon Dua,Going to Toilet,8406,NO_ENGLISH_TRANSLATION,no original English translation
-d210,26.18,Masnoon Dua,Sleeping,8415,NO_WBW,no word-by-word
-d213,26.21,Masnoon Dua,Sleeping,8574,NO_WBW,no word-by-word
-d214,26.22,Masnoon Dua,Sleeping,8602,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
-d215,26.23,Masnoon Dua,Sleeping,8655,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d217,26.25,Masnoon Dua,Sleeping,8770,NO_WBW,no word-by-word
-d218,26.26,Masnoon Dua,Sleeping,8799,NO_WBW,no word-by-word
-d219,26.27,Masnoon Dua,Sleeping,8829,NO_WBW,no word-by-word
-d220,26.28,Masnoon Dua,Sleeping,8857,NO_WBW,no word-by-word
-d221,26.29,Masnoon Dua,Sleeping,8883,NO_WBW,no word-by-word
-d222,26.30,Masnoon Dua,Sleeping,8909,NO_WBW,no word-by-word
-d223,26.31,Masnoon Dua,Sleeping,8937,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
-d225,26.33,Masnoon Dua,Sleeping,9032,NO_WBW,no word-by-word
-d226,26.34,Masnoon Dua,Sleeping,9060,NO_WBW,no word-by-word
-d227,26.35,Masnoon Dua,Sleeping,9088,NO_WBW,no word-by-word
-d228,26.36,Masnoon Dua,Sleeping,9116,NO_WBW,no word-by-word
-d228,26.36,Masnoon Dua,Sleeping,9116,NO_BANGLA_TRANSLATION,no original Bangla translation
-d229,26.37,Masnoon Dua,Sleeping,9146,NO_WBW,no word-by-word
-d229,26.37,Masnoon Dua,Sleeping,9146,NO_BANGLA_TRANSLATION,no original Bangla translation
-d230,26.38,Masnoon Dua,Wake Up,9176,NO_WBW,no word-by-word
-d231,26.39,Masnoon Dua,Wake Up,9205,NO_WBW,no word-by-word
-d232,26.40,Masnoon Dua,Wake Up At Night,9244,NO_WBW,no word-by-word
-d234,26.42,Masnoon Dua,Going Out of Home,9352,NO_WBW,no word-by-word
-d235,26.43,Masnoon Dua,Going Out of Home,9381,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d236,26.44,Masnoon Dua,Going Out of Home,9422,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d238,26.46,Masnoon Dua,Going Out of Home,9510,NO_WBW,no word-by-word
-d239,26.47,Masnoon Dua,Going Out of Home,9538,NO_WBW,no word-by-word
-d240,26.48,Masnoon Dua,Get in Vehicle,9569,AUTO_FILLED_WBW,English word-by-word from english-wbw-translation.json; no Bangla (please review)
-d241,26.49,Masnoon Dua,Return from Journey,9596,NO_WBW,no word-by-word
-d242,26.50,Masnoon Dua,Return from Journey,9625,NO_WBW,no word-by-word
-d243,26.51,Masnoon Dua,Saying Farewell (Valediction),9656,NO_WBW,no word-by-word
-d244,26.52,Masnoon Dua,Saying Farewell (Valediction),9685,NO_WBW,no word-by-word
-d245,26.53,Masnoon Dua,Saying Farewell (Valediction),9714,NO_WBW,no word-by-word
-d245,26.53,Masnoon Dua,Saying Farewell (Valediction),9714,NO_BANGLA_TRANSLATION,no original Bangla translation
-d246,26.54,Masnoon Dua,Saying Farewell (Valediction),9742,NO_WBW,no word-by-word
-d251,26.59,Masnoon Dua,For Host,9979,NO_WBW,no word-by-word
-d252,27.1,Misc,,10011,AUTO_FILLED_WBW,English word-by-word from english-wbw-translation.json; no Bangla (please review)
-d252,27.1,Misc,,10011,NO_BANGLA_TRANSLATION,no original Bangla translation
-d252,27.1,Misc,,10011,NO_ENGLISH_TRANSLATION,no original English translation
-d253,27.2,Misc,,10017,NO_WBW,no word-by-word
-d256,27.5,Misc,,10121,WBW_NO_ENGLISH,5 of 8 cells: فِي الدُّنْيَا | وَفِي الآخِرَةِ | حَسَنَة | وَقِنَا
-d256,27.5,Misc,,10121,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d258,27.7,Misc,,10202,NO_WBW,no word-by-word
-d259,27.8,Misc,,10229,NO_WBW,no word-by-word
-d260,27.9,Misc,,10257,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
-d263,27.12,Misc,Dua For Muslim Ummah,10409,REFERENCE_TEXT_ONLY,"only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in "
-d263,27.12,Misc,Dua For Muslim Ummah,10409,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d264,27.13,Misc,Dua For Muslim Ummah,10457,REFERENCE_TEXT_ONLY,"only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in "
-d264,27.13,Misc,Dua For Muslim Ummah,10457,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d265,27.14,Misc,Dua For Muslim Ummah,10494,REFERENCE_TEXT_ONLY,"only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in "
-d265,27.14,Misc,Dua For Muslim Ummah,10494,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d267,27.16,Misc,Dua For Muslim Ummah,10584,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
-d268,27.17,Misc,Rain,10622,NO_WBW,no word-by-word
-,,Salah,What to say after the Takbir,2180,SKIPPED_NO_ARABIC,"left out of the book, no Arabic text: SAN 1617 (T); SAN 5535 (T); SAN 898 (N); SD 766 (T); SIM 1356 (N); SM 770 (T)"
-,,Salah,Invocation in Bowing and Prostrations,2339,SKIPPED_NO_ARABIC,"left out of the book, no Arabic text: SD 871; MAM 872; MAM 1200; SAN 1046; SM 485 (T)"
-,,Salah,Raise Head from Bowing,2579,SKIPPED_NO_ARABIC,"left out of the book, no Arabic text: SAN 1060; SAN 1069"
+d001,1.1,Praise Allah Quran,,29,NO_WBW,no word-by-word
+d001,1.1,Praise Allah Quran,,29,NO_BANGLA_TRANSLATION,no original Bangla translation
+d001,1.1,Praise Allah Quran,,29,NO_ENGLISH_TRANSLATION,no original English translation
+d002,1.2,Praise Allah Quran,,39,NO_WBW,no word-by-word
+d002,1.2,Praise Allah Quran,,39,NO_BANGLA_TRANSLATION,no original Bangla translation
+d002,1.2,Praise Allah Quran,,39,NO_ENGLISH_TRANSLATION,no original English translation
+d003,1.3,Praise Allah Quran,,59,NO_WBW,no word-by-word
+d003,1.3,Praise Allah Quran,,59,NO_BANGLA_TRANSLATION,no original Bangla translation
+d003,1.3,Praise Allah Quran,,59,NO_ENGLISH_TRANSLATION,no original English translation
+d004,1.4,Praise Allah Quran,,67,NO_WBW,no word-by-word
+d004,1.4,Praise Allah Quran,,67,NO_BANGLA_TRANSLATION,no original Bangla translation
+d004,1.4,Praise Allah Quran,,67,NO_ENGLISH_TRANSLATION,no original English translation
+d005,1.5,Praise Allah Quran,,75,NO_WBW,no word-by-word
+d005,1.5,Praise Allah Quran,,75,NO_BANGLA_TRANSLATION,no original Bangla translation
+d005,1.5,Praise Allah Quran,,75,NO_ENGLISH_TRANSLATION,no original English translation
+d006,1.6,Praise Allah Quran,,83,NO_WBW,no word-by-word
+d006,1.6,Praise Allah Quran,,83,NO_BANGLA_TRANSLATION,no original Bangla translation
+d006,1.6,Praise Allah Quran,,83,NO_ENGLISH_TRANSLATION,no original English translation
+d007,1.7,Praise Allah Quran,,91,NO_WBW,no word-by-word
+d007,1.7,Praise Allah Quran,,91,NO_BANGLA_TRANSLATION,no original Bangla translation
+d007,1.7,Praise Allah Quran,,91,NO_ENGLISH_TRANSLATION,no original English translation
+d008,1.8,Praise Allah Quran,,99,NO_WBW,no word-by-word
+d008,1.8,Praise Allah Quran,,99,NO_BANGLA_TRANSLATION,no original Bangla translation
+d008,1.8,Praise Allah Quran,,99,NO_ENGLISH_TRANSLATION,no original English translation
+d009,1.9,Praise Allah Quran,,107,NO_WBW,no word-by-word
+d009,1.9,Praise Allah Quran,,107,NO_BANGLA_TRANSLATION,no original Bangla translation
+d009,1.9,Praise Allah Quran,,107,NO_ENGLISH_TRANSLATION,no original English translation
+d010,1.10,Praise Allah Quran,,115,NO_WBW,no word-by-word
+d010,1.10,Praise Allah Quran,,115,NO_BANGLA_TRANSLATION,no original Bangla translation
+d010,1.10,Praise Allah Quran,,115,NO_ENGLISH_TRANSLATION,no original English translation
+d010,1.10,Praise Allah Quran,,115,QURAN_MISMATCH,Arabic is not inside 35:1
+d011,1.11,Praise Allah Quran,,123,NO_WBW,no word-by-word
+d011,1.11,Praise Allah Quran,,123,NO_BANGLA_TRANSLATION,no original Bangla translation
+d011,1.11,Praise Allah Quran,,123,NO_ENGLISH_TRANSLATION,no original English translation
+d013,2.2,Praise Allah Hadith,,188,WBW_NO_ENGLISH,73 of 73 cells: يَا | مَنْ | لَا | تَرَاهُ
+d013,2.2,Praise Allah Hadith,,188,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d013,2.2,Praise Allah Hadith,,188,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d014,2.3,Praise Allah Hadith,,295,NO_WBW,no word-by-word
+d014,2.3,Praise Allah Hadith,,295,NO_BANGLA_TRANSLATION,no original Bangla translation
+d015,2.4,Praise Allah Hadith,,325,NO_WBW,no word-by-word
+d015,2.4,Praise Allah Hadith,,325,NO_BANGLA_TRANSLATION,no original Bangla translation
+d015,2.4,Praise Allah Hadith,,325,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
+d016,2.5,Praise Allah Hadith,,355,NO_WBW,no word-by-word
+d017,2.6,Praise Allah Hadith,,384,NO_WBW,no word-by-word
+d017,2.6,Praise Allah Hadith,,384,NO_BANGLA_TRANSLATION,no original Bangla translation
+d018,2.7,Praise Allah Hadith,,412,NO_WBW,no word-by-word
+d018,2.7,Praise Allah Hadith,,412,NO_BANGLA_TRANSLATION,no original Bangla translation
+d018,2.7,Praise Allah Hadith,,412,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
+d019,2.8,Praise Allah Hadith,,443,NO_WBW,no word-by-word
+d019,2.8,Praise Allah Hadith,,443,NO_BANGLA_TRANSLATION,no original Bangla translation
+d019,2.8,Praise Allah Hadith,,443,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
+d020,2.9,Praise Allah Hadith,,472,NO_WBW,no word-by-word
+d020,2.9,Praise Allah Hadith,,472,NO_BANGLA_TRANSLATION,no original Bangla translation
+d020,2.9,Praise Allah Hadith,,472,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
+d056,4.1,Salah,What to say after the Takbir,1680,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d056,4.1,Salah,What to say after the Takbir,1680,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d057,4.2,Salah,What to say after the Takbir,1742,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d057,4.2,Salah,What to say after the Takbir,1742,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d058,4.3,Salah,What to say after the Takbir,1872,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d058,4.3,Salah,What to say after the Takbir,1872,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d059,4.4,Salah,What to say after the Takbir,2017,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d059,4.4,Salah,What to say after the Takbir,2017,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d060,4.5,Salah,What to say after the Takbir,2079,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d060,4.5,Salah,What to say after the Takbir,2079,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d061,4.6,Salah,What to say after the Takbir,2138,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d061,4.6,Salah,What to say after the Takbir,2138,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d062,4.7,Salah,Invocation in Bowing and Prostrations,2181,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d063,4.8,Salah,Invocation in Bowing and Prostrations,2223,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d064,4.9,Salah,Invocation in Bowing and Prostrations,2257,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d065,4.10,Salah,Invocation in Bowing and Prostrations,2292,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d066,4.11,Salah,Invocation in Bowing,2334,WBW_NO_ENGLISH,1 of 14 cells: وَعَصَبِي
+d066,4.11,Salah,Invocation in Bowing,2334,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d067,4.12,Salah,Raise Head from Bowing,2380,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d067,4.12,Salah,Raise Head from Bowing,2380,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d068,4.13,Salah,Raise Head from Bowing,2423,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d069,4.14,Salah,Raise Head from Bowing,2495,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d070,4.15,Salah,Invocation in Prostrations,2567,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d071,4.16,Salah,Invocation in Prostrations,2622,WBW_NO_ENGLISH,16 of 16 cells: اللَّهُمَّ | اغْفِرْ | لِي | ذَنْبِي
+d072,4.17,Salah,Invocation in Prostrations,2659,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d073,4.18,Salah,Invocation in Prostrations,2715,WBW_NO_ENGLISH,7 of 7 cells: اللَّهُمَّ | اغْفِرْ | لِي | مَا
+d074,4.19,Salah,Invocation in Prostrations,2743,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d074,4.19,Salah,Invocation in Prostrations,2743,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d075,4.20,Salah,Invocation in Prostrations,2816,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d076,4.21,Salah,Duas When sitting between two Sujood,2852,WBW_NO_ENGLISH,6 of 6 cells: رَبِّ | اغْفِرْ | لِي | رَبِّ
+d076,4.21,Salah,Duas When sitting between two Sujood,2852,NO_BANGLA_TRANSLATION,no original Bangla translation
+d076,4.21,Salah,Duas When sitting between two Sujood,2852,NO_ENGLISH_TRANSLATION,no original English translation
+d077,4.22,Salah,Duas When sitting between two Sujood,2868,WBW_NO_ENGLISH,7 of 7 cells: اللَّهُمَّ | اغْفِرْ | لِي | وَارْحَمْنِي
+d077,4.22,Salah,Duas When sitting between two Sujood,2868,NO_BANGLA_TRANSLATION,no original Bangla translation
+d077,4.22,Salah,Duas When sitting between two Sujood,2868,NO_ENGLISH_TRANSLATION,no original English translation
+d078,4.23,Salah,Last Sitting,2887,NO_WBW,no word-by-word
+d078,4.23,Salah,Last Sitting,2887,NO_BANGLA_TRANSLATION,no original Bangla translation
+d080,4.25,Salah,Last Sitting,2988,WBW_NO_ENGLISH,19 of 19 cells: اللَّهُمَّ | إِنِّي | أَعُوذُ | بِكَ
+d081,4.26,Salah,Last Sitting,3034,WBW_NO_ENGLISH,3 of 4 cells: وَاجْعَلْنَا | هُدَاةً | مُهْتَدِينَ
+d081,4.26,Salah,Last Sitting,3034,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d081,4.26,Salah,Last Sitting,3034,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d082,4.27,Salah,Last Sitting,3158,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d083,4.28,Salah,Last Sitting,3216,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d084,4.29,Salah,Last Sitting,3265,WBW_NO_ENGLISH,1 of 3 cells: أَنْ تَغْفِرَ لِي ذُنُوبِي– আপনি আমার পাপসমূহ ক্ষমা করুন
+d084,4.29,Salah,Last Sitting,3265,WBW_NO_BANGLA,1 of 3 cells: أَنْ تَغْفِرَ لِي ذُنُوبِي– আপনি আমার পাপসমূহ ক্ষমা করুন
+d084,4.29,Salah,Last Sitting,3265,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d084,4.29,Salah,Last Sitting,3265,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d085,4.30,Salah,Last Sitting,3316,WBW_NO_ENGLISH,5 of 5 cells: وَارْحَمْنِي | إِنَّكَ | أَنْتَ | الْغَفُورُ
+d085,4.30,Salah,Last Sitting,3316,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d086,4.31,Salah,Last Sitting,3366,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d086,4.31,Salah,Last Sitting,3366,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d088,4.33,Salah,Dua e Qunoot,3469,WBW_NO_ENGLISH,11 of 15 cells: إِنَّكَ | تَقْضِي | وَلاَ | يُقْضَى
+d088,4.33,Salah,Dua e Qunoot,3469,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d088,4.33,Salah,Dua e Qunoot,3469,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d090,4.35,Salah,Qunoot - e - Naazilah,3634,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d090,4.35,Salah,Qunoot - e - Naazilah,3634,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d091,4.36,Salah,Qunoot - e - Naazilah,3697,REFERENCE_TEXT_ONLY,"only a free-text citation, no book + number: as-Sunan al-Kubra lil-Bayhaqī 3143; Grade: Sahih (authentic) accordin"
+d091,4.36,Salah,Qunoot - e - Naazilah,3697,NO_WBW,no word-by-word
+d091,4.36,Salah,Qunoot - e - Naazilah,3697,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d092,4.37,Salah,Qunoot - e - Naazilah,3729,REFERENCE_TEXT_ONLY,"only a free-text citation, no book + number: narrated by Ibn Khuzaymah in his Saheeh (1100) via ‘Urwah ibn az-Zubay"
+d092,4.37,Salah,Qunoot - e - Naazilah,3729,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d093,4.38,Salah,After Taslim,3822,NO_WBW,no word-by-word
+d093,4.38,Salah,After Taslim,3822,NO_BANGLA_TRANSLATION,no original Bangla translation
+d094,4.39,Salah,After Taslim,3848,NO_WBW,no word-by-word
+d095,4.40,Salah,After Taslim,3877,NO_WBW,no word-by-word
+d096,4.41,Salah,After Taslim,3906,WBW_NO_ENGLISH,10 of 10 cells: اللَّهُمَّ | أَنْتَ | السَّلاَمُ | وَمِنْكَ
+d096,4.41,Salah,After Taslim,3906,NO_BANGLA_TRANSLATION,no original Bangla translation
+d096,4.41,Salah,After Taslim,3906,NO_ENGLISH_TRANSLATION,no original English translation
+d097,4.42,Salah,After Taslim,3934,WBW_NO_ENGLISH,7 of 7 cells: اللَّهُمَّ | أَعِنِّي | عَلَى | ذِكْرِكَ
+d097,4.42,Salah,After Taslim,3934,NO_BANGLA_TRANSLATION,no original Bangla translation
+d097,4.42,Salah,After Taslim,3934,NO_ENGLISH_TRANSLATION,no original English translation
+d098,4.43,Salah,After Taslim,3951,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d098,4.43,Salah,After Taslim,3951,NO_BANGLA_TRANSLATION,no original Bangla translation
+d098,4.43,Salah,After Taslim,3951,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
+d098,4.43,Salah,After Taslim,3951,QURAN_MISMATCH,"Arabic is not inside 37:180, 37:181, 37:182"
+d099,4.44,Salah,After Taslim,4016,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d100,4.45,Salah,After Taslim,4083,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d101,4.46,Salah,After Taslim,4134,NO_WBW,no word-by-word
+d102,5.1,Regular Amal,,4165,NO_WBW,no word-by-word
+d102,5.1,Regular Amal,,4165,NO_BANGLA_TRANSLATION,no original Bangla translation
+d102,5.1,Regular Amal,,4165,NO_ENGLISH_TRANSLATION,no original English translation
+d103,5.2,Regular Amal,,4172,NO_WBW,no word-by-word
+d105,5.4,Regular Amal,,4296,NO_WBW,no word-by-word
+d105,5.4,Regular Amal,,4296,NO_BANGLA_TRANSLATION,no original Bangla translation
+d106,5.5,Regular Amal,,4323,NO_WBW,no word-by-word
+d106,5.5,Regular Amal,,4323,NO_BANGLA_TRANSLATION,no original Bangla translation
+d107,5.6,Regular Amal,,4350,NO_WBW,no word-by-word
+d108,5.7,Regular Amal,Protection (Pre),4384,NO_WBW,no word-by-word
+d108,5.7,Regular Amal,Protection (Pre),4384,NO_BANGLA_TRANSLATION,no original Bangla translation
+d108,5.7,Regular Amal,Protection (Pre),4384,NO_ENGLISH_TRANSLATION,no original English translation
+d112,5.11,Regular Amal,Protection (Pre),4545,NO_WBW,no word-by-word
+d113,6.1,Regular Zikir,,4577,NO_WBW,no word-by-word
+d113,6.1,Regular Zikir,,4577,NO_BANGLA_TRANSLATION,no original Bangla translation
+d113,6.1,Regular Zikir,,4577,NO_ENGLISH_TRANSLATION,no original English translation
+d114,6.2,Regular Zikir,,4584,NO_WBW,no word-by-word
+d114,6.2,Regular Zikir,,4584,NO_BANGLA_TRANSLATION,no original Bangla translation
+d114,6.2,Regular Zikir,,4584,NO_ENGLISH_TRANSLATION,no original English translation
+d115,6.3,Regular Zikir,,4591,NO_WBW,no word-by-word
+d115,6.3,Regular Zikir,,4591,NO_BANGLA_TRANSLATION,no original Bangla translation
+d115,6.3,Regular Zikir,,4591,NO_ENGLISH_TRANSLATION,no original English translation
+d116,6.4,Regular Zikir,,4601,NO_WBW,no word-by-word
+d116,6.4,Regular Zikir,,4601,NO_BANGLA_TRANSLATION,no original Bangla translation
+d116,6.4,Regular Zikir,,4601,NO_ENGLISH_TRANSLATION,no original English translation
+d117,6.5,Regular Zikir,,4630,NO_WBW,no word-by-word
+d117,6.5,Regular Zikir,,4630,NO_BANGLA_TRANSLATION,no original Bangla translation
+d117,6.5,Regular Zikir,,4630,NO_ENGLISH_TRANSLATION,no original English translation
+d118,6.6,Regular Zikir,,4637,NO_WBW,no word-by-word
+d118,6.6,Regular Zikir,,4637,NO_BANGLA_TRANSLATION,no original Bangla translation
+d118,6.6,Regular Zikir,,4637,NO_ENGLISH_TRANSLATION,no original English translation
+d119,6.7,Regular Zikir,,4644,NO_WBW,no word-by-word
+d120,6.8,Regular Zikir,,4672,NO_WBW,no word-by-word
+d120,6.8,Regular Zikir,,4672,NO_BANGLA_TRANSLATION,no original Bangla translation
+d122,6.10,Regular Zikir,,4730,NO_WBW,no word-by-word
+d122,6.10,Regular Zikir,,4730,NO_BANGLA_TRANSLATION,no original Bangla translation
+d123,7.1,Istighfar,,4744,NO_WBW,no word-by-word
+d124,7.2,Istighfar,,4773,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
+d125,7.3,Istighfar,,4821,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
+d127,7.5,Istighfar,,4931,WBW_NO_ENGLISH,4 of 6 cells: تُحِبُّ | الْعَفْوَ | فَاعْفُ | عَنِّي
+d130,8.3,"Istiqamat, Shirk & Nifak",,5064,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d133,8.6,"Istiqamat, Shirk & Nifak",,5168,NO_WBW,no word-by-word
+d135,8.8,"Istiqamat, Shirk & Nifak",,5250,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
+d135,8.8,"Istiqamat, Shirk & Nifak",,5250,QURAN_MISMATCH,Arabic is not inside 7:6
+d136,8.9,"Istiqamat, Shirk & Nifak",,5290,REFERENCE_TEXT_ONLY,"only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in "
+d136,8.9,"Istiqamat, Shirk & Nifak",,5290,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d139,10.1,Knowledge,,5431,NO_WBW,no word-by-word
+d139,10.1,Knowledge,,5431,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d139,10.1,Knowledge,,5431,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
+d141,10.3,Knowledge,,5493,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d142,10.4,Knowledge,,5528,REFERENCE_TEXT_ONLY,"only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in "
+d142,10.4,Knowledge,,5528,NO_WBW,no word-by-word
+d142,10.4,Knowledge,,5528,NO_BANGLA_TRANSLATION,no original Bangla translation
+d142,10.4,Knowledge,,5528,NO_ENGLISH_TRANSLATION,no original English translation
+d145,11.1,Ism-Azam,,5662,NO_WBW,no word-by-word
+d149,11.5,Ism-Azam,,5837,NO_WBW,no word-by-word
+d150,11.6,Ism-Azam,,5864,NO_WBW,no word-by-word
+d151,11.7,Ism-Azam,,5892,NO_WBW,no word-by-word
+d151,11.7,Ism-Azam,,5892,NO_BANGLA_TRANSLATION,no original Bangla translation
+d152,12.1,Umrah,,5920,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d153,12.2,Umrah,,5988,NO_WBW,no word-by-word
+d156,14.1,When Under Surprise Attack,,6103,NO_WBW,no word-by-word
+d156,14.1,When Under Surprise Attack,,6103,NO_BANGLA_TRANSLATION,no original Bangla translation
+d157,15.1,When Enemy Retreat in Jihad,,6116,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d160,17.2,After Tragedy,,6349,NO_WBW,no word-by-word
+d161,17.3,After Tragedy,,6376,WBW_NO_ENGLISH,1 of 68 cells: عَلَيْهِ
+d161,17.3,After Tragedy,,6376,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d163,18.2,Poverty,,6517,NO_WBW,no word-by-word
+d164,18.3,Poverty,,6545,NO_WBW,no word-by-word
+d166,18.5,Poverty,,6629,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d167,18.6,Poverty,,6669,NO_BANGLA_TRANSLATION,no original Bangla translation
+d168,18.7,Poverty,,6716,NO_WBW,no word-by-word
+d168,18.7,Poverty,,6716,NO_BANGLA_TRANSLATION,no original Bangla translation
+d169,19.1,Wealth,,6746,NO_WBW,no word-by-word
+d169,19.1,Wealth,,6746,NO_BANGLA_TRANSLATION,no original Bangla translation
+d169,19.1,Wealth,,6746,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
+d171,20.2,Health,,6814,NO_WBW,no word-by-word
+d171,20.2,Health,,6814,NO_BANGLA_TRANSLATION,no original Bangla translation
+d172,20.3,Health,,6841,NO_WBW,no word-by-word
+d173,20.4,Health,,6870,NO_WBW,no word-by-word
+d173,20.4,Health,,6870,NO_BANGLA_TRANSLATION,no original Bangla translation
+d174,21.1,Distress,,6902,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d175,21.2,Distress,,6940,NO_WBW,no word-by-word
+d176,21.3,Distress,,6969,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d178,22.1,Fear,,7055,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d180,22.3,Fear,,7123,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d181,23.1,Ruqya (For Self),,7252,NO_WBW,no word-by-word
+d181,23.1,Ruqya (For Self),,7252,NO_BANGLA_TRANSLATION,no original Bangla translation
+d181,23.1,Ruqya (For Self),,7252,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
+d182,23.2,Ruqya (For Self),,7283,NO_WBW,no word-by-word
+d182,23.2,Ruqya (For Self),,7283,NO_BANGLA_TRANSLATION,no original Bangla translation
+d183,23.3,Ruqya (For Self),,7309,NO_WBW,no word-by-word
+d183,23.3,Ruqya (For Self),,7309,NO_BANGLA_TRANSLATION,no original Bangla translation
+d184,23.4,Ruqya (For Self),,7335,NO_WBW,no word-by-word
+d184,23.4,Ruqya (For Self),,7335,NO_BANGLA_TRANSLATION,no original Bangla translation
+d185,23.5,Ruqya (For Self),,7361,NO_WBW,no word-by-word
+d186,24.1,Ruqya (For Others),,7390,NO_WBW,no word-by-word
+d186,24.1,Ruqya (For Others),,7390,NO_BANGLA_TRANSLATION,no original Bangla translation
+d187,24.2,Ruqya (For Others),,7416,NO_WBW,no word-by-word
+d187,24.2,Ruqya (For Others),,7416,NO_BANGLA_TRANSLATION,no original Bangla translation
+d188,25.1,Dua Memorize (Important),,7447,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d190,25.3,Dua Memorize (Important),,7554,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d192,25.5,Dua Memorize (Important),,7684,NO_WBW,no word-by-word
+d194,25.7,Dua Memorize (Important),Istikhara,7764,WBW_NO_ENGLISH,1 of 39 cells: أَنَّ
+d195,26.1,Masnoon Dua,Going to Masjid,7847,WBW_NO_ENGLISH,33 of 33 cells: اللَّهُمَّ | اجْعَلْ | فِي | قَلْبِي
+d195,26.1,Masnoon Dua,Going to Masjid,7847,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d195,26.1,Masnoon Dua,Going to Masjid,7847,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
+d196,26.2,Masnoon Dua,Entering Masjid,7902,NO_WBW,no word-by-word
+d197,26.3,Masnoon Dua,Exiting Masjid,7932,NO_WBW,no word-by-word
+d198,26.4,Masnoon Dua,Exiting Masjid,7960,NO_WBW,no word-by-word
+d200,26.6,Masnoon Dua,Azan,8041,NO_WBW,no word-by-word
+d201,26.7,Masnoon Dua,Eating,8071,NO_WBW,no word-by-word
+d201,26.7,Masnoon Dua,Eating,8071,NO_BANGLA_TRANSLATION,no original Bangla translation
+d202,26.8,Masnoon Dua,Eating,8083,NO_WBW,no word-by-word
+d202,26.8,Masnoon Dua,Eating,8083,NO_BANGLA_TRANSLATION,no original Bangla translation
+d203,26.9,Masnoon Dua,Eating,8094,NO_WBW,no word-by-word
+d203,26.9,Masnoon Dua,Eating,8094,NO_BANGLA_TRANSLATION,no original Bangla translation
+d207,26.13,Masnoon Dua,Eating,8258,NO_WBW,no word-by-word
+d208,26.14,Masnoon Dua,Eating,8287,NO_WBW,no word-by-word
+d209,26.15,Masnoon Dua,Eating,8314,NO_WBW,no word-by-word
+d209,26.15,Masnoon Dua,Eating,8314,NO_BANGLA_TRANSLATION,no original Bangla translation
+d210,26.16,Masnoon Dua,Eating,8342,NO_WBW,no word-by-word
+d210,26.16,Masnoon Dua,Eating,8342,NO_BANGLA_TRANSLATION,no original Bangla translation
+d210,26.16,Masnoon Dua,Eating,8342,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
+d211,26.17,Masnoon Dua,Going to Toilet,8379,NO_WBW,no word-by-word
+d211,26.17,Masnoon Dua,Going to Toilet,8379,NO_BANGLA_TRANSLATION,no original Bangla translation
+d211,26.17,Masnoon Dua,Going to Toilet,8379,NO_ENGLISH_TRANSLATION,no original English translation
+d212,26.18,Masnoon Dua,Sleeping,8389,NO_WBW,no word-by-word
+d215,26.21,Masnoon Dua,Sleeping,8548,NO_WBW,no word-by-word
+d216,26.22,Masnoon Dua,Sleeping,8576,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
+d217,26.23,Masnoon Dua,Sleeping,8629,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d219,26.25,Masnoon Dua,Sleeping,8744,NO_WBW,no word-by-word
+d220,26.26,Masnoon Dua,Sleeping,8773,NO_WBW,no word-by-word
+d221,26.27,Masnoon Dua,Sleeping,8802,NO_WBW,no word-by-word
+d222,26.28,Masnoon Dua,Sleeping,8830,NO_WBW,no word-by-word
+d223,26.29,Masnoon Dua,Sleeping,8856,NO_WBW,no word-by-word
+d224,26.30,Masnoon Dua,Sleeping,8882,NO_WBW,no word-by-word
+d225,26.31,Masnoon Dua,Sleeping,8911,NO_ENGLISH_TRANSLATION,"no original English translation (a computer-generated one exists, it is not printed)"
+d227,26.33,Masnoon Dua,Sleeping,9005,NO_WBW,no word-by-word
+d228,26.34,Masnoon Dua,Sleeping,9033,NO_WBW,no word-by-word
+d229,26.35,Masnoon Dua,Sleeping,9061,NO_WBW,no word-by-word
+d230,26.36,Masnoon Dua,Sleeping,9090,NO_WBW,no word-by-word
+d230,26.36,Masnoon Dua,Sleeping,9090,NO_BANGLA_TRANSLATION,no original Bangla translation
+d231,26.37,Masnoon Dua,Sleeping,9120,NO_WBW,no word-by-word
+d231,26.37,Masnoon Dua,Sleeping,9120,NO_BANGLA_TRANSLATION,no original Bangla translation
+d232,26.38,Masnoon Dua,Wake Up,9150,NO_WBW,no word-by-word
+d233,26.39,Masnoon Dua,Wake Up,9179,NO_WBW,no word-by-word
+d234,26.40,Masnoon Dua,Wake Up At Night,9217,NO_WBW,no word-by-word
+d235,26.41,Masnoon Dua,Wake Up At Night,9248,NO_WBW,no word-by-word
+d235,26.41,Masnoon Dua,Wake Up At Night,9248,NO_BANGLA_TRANSLATION,no original Bangla translation
+d235,26.41,Masnoon Dua,Wake Up At Night,9248,NO_ENGLISH_TRANSLATION,no original English translation
+d237,26.43,Masnoon Dua,Going Out of Home,9342,NO_WBW,no word-by-word
+d238,26.44,Masnoon Dua,Going Out of Home,9371,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d239,26.45,Masnoon Dua,Going Out of Home,9411,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d241,26.47,Masnoon Dua,Going Out of Home,9499,NO_WBW,no word-by-word
+d242,26.48,Masnoon Dua,Going Out of Home,9528,NO_WBW,no word-by-word
+d243,26.49,Masnoon Dua,Get in Vehicle,9559,NO_WBW,no word-by-word
+d244,26.50,Masnoon Dua,Return from Journey,9586,NO_WBW,no word-by-word
+d245,26.51,Masnoon Dua,Return from Journey,9615,NO_WBW,no word-by-word
+d246,26.52,Masnoon Dua,Saying Farewell (Valediction),9646,NO_WBW,no word-by-word
+d247,26.53,Masnoon Dua,Saying Farewell (Valediction),9675,NO_WBW,no word-by-word
+d248,26.54,Masnoon Dua,Saying Farewell (Valediction),9704,NO_WBW,no word-by-word
+d248,26.54,Masnoon Dua,Saying Farewell (Valediction),9704,NO_BANGLA_TRANSLATION,no original Bangla translation
+d249,26.55,Masnoon Dua,Saying Farewell (Valediction),9732,NO_WBW,no word-by-word
+d254,26.60,Masnoon Dua,For Host,9968,NO_WBW,no word-by-word
+d255,27.1,Misc,,10000,NO_WBW,no word-by-word
+d255,27.1,Misc,,10000,NO_BANGLA_TRANSLATION,no original Bangla translation
+d255,27.1,Misc,,10000,NO_ENGLISH_TRANSLATION,no original English translation
+d256,27.2,Misc,,10006,NO_WBW,no word-by-word
+d259,27.5,Misc,,10110,WBW_NO_ENGLISH,5 of 8 cells: فِي الدُّنْيَا | وَفِي الآخِرَةِ | حَسَنَة | وَقِنَا
+d259,27.5,Misc,,10110,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d261,27.7,Misc,,10191,NO_WBW,no word-by-word
+d262,27.8,Misc,,10218,NO_WBW,no word-by-word
+d263,27.9,Misc,,10246,WBW_ARABIC_MISMATCH,word rows do not rebuild the Arabic text
+d266,27.12,Misc,Dua For Muslim Ummah,10398,REFERENCE_TEXT_ONLY,"only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in "
+d266,27.12,Misc,Dua For Muslim Ummah,10398,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d267,27.13,Misc,Dua For Muslim Ummah,10447,REFERENCE_TEXT_ONLY,"only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in "
+d267,27.13,Misc,Dua For Muslim Ummah,10447,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d268,27.14,Misc,Dua For Muslim Ummah,10483,REFERENCE_TEXT_ONLY,"only a free-text citation, no book + number: it’s okay for a person to make supplications that aren’t mentioned in "
+d268,27.14,Misc,Dua For Muslim Ummah,10483,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d270,27.16,Misc,Dua For Muslim Ummah,10573,NO_BANGLA_TRANSLATION,"no original Bangla translation (a computer-generated one exists, it is not printed)"
+d271,27.17,Misc,Rain,10612,NO_WBW,no word-by-word
