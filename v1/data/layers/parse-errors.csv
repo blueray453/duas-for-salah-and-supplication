@@ -1,0 +1,8 @@
+﻿adoc_line,code,chapter,sub_chapter,message
+2178,ENTRY_WITHOUT_ARABIC,Salah,What to say after the Takbir,no Arabic text and no word-by-word at all: SAN 1617 (T); SAN 5535 (T); SAN 898 (N); SD 766 (T); SIM 1356 (N); SM 770 (T)
+2337,ENTRY_WITHOUT_ARABIC,Salah,Invocation in Bowing and Prostrations,no Arabic text and no word-by-word at all: SD 871; MAM 1200; SAN 1046; SM 485 (T)
+2576,ENTRY_WITHOUT_ARABIC,Salah,Raise Head from Bowing,no Arabic text and no word-by-word at all: SAN 1060; SAN 1069
+4667,CONSECUTIVE_REFERENCE_BLOCKS,Regular Zikir,,[.reference] follows another [.reference] with no dua content in between (previous one at line 4660)
+5950,STRAY_TEXT,Umrah,,7 line(s) of text (lines 5950-5959) belong to no block and are not used; starts with '[NOTE]'
+7228,STRAY_TEXT,Ruqya (For Self),,38 line(s) of text (lines 7228-7266) belong to no block and are not used; starts with '.Optional Sidebar Title'
+7273,STRAY_TEXT,Ruqya (For Self),,1 line(s) of text (line 7273) belong to no block and are not used; starts with '****'
