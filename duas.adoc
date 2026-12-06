@@ -131,8 +131,8 @@ Quran 59:22-24
 
 == Praise Allah Hadith
 
-.Khutbah
 [.reference]
+.Khutbah
 SIM 1893
 SAN 3278
 SM 868
@@ -3930,8 +3930,8 @@ SIM 928
 SM 592a
 SM 591
 
-.Rasulullah (sm) begged forgiveness three times Then Said
 [.arabic-text]
+.Rasulullah (sm) begged forgiveness three times Then Said
 اللَّهُمَّ أَنْتَ السَّلاَمُ وَمِنْكَ السَّلاَمُ تَبَارَكْتَ يَا ذَا الْجَلاَلِ وَالإِكْرَامِ
 
 [.word-by-word]
@@ -4597,15 +4597,15 @@ AAM 619
 [.arabic-text]
 اللَّهُمَّ اغْفِرْ لِي، وَتُبْ عَلَيَّ، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ
 
-.The dearest phrases to Allah are four
 [.reference]
+.The dearest phrases to Allah are four
 SM 2137a
 
 [.arabic-text]
 سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلاَ إِلَهَ إِلاَّ اللَّهُ وَاللَّهُ أَكْبَرُ
 
-.expression that is most loved by Allah, easy for the tongue to say, and very heavy in the balance, will be forgiven all his sins even if they were as much as the foam of the sea.
 [.reference]
+.expression that is most loved by Allah, easy for the tongue to say, and very heavy in the balance, will be forgiven all his sins even if they were as much as the foam of the sea.
 SAB 6682
 SM 2694
 SAB 6405
@@ -8172,8 +8172,8 @@ Praise is to Allah, abundant good and blessed praise, a never-ending praise, a p
 Praise is to Allah, abundant, good, and blessed praise, a never-ending praise, a praise we will never bid farewell to, and an indispensable praise. He is our Lord.
 --
 
-.নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এর দস্তরখান যখন তুলে নেয়া হতো তখন তিনি বলতেন
 [.reference]
+.নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এর দস্তরখান যখন তুলে নেয়া হতো তখন তিনি বলতেন
 SAB 5459
 
 [.arabic-text]
