@@ -375,3 +375,119 @@ table.wbw tr { break-inside: avoid; }
 .refs-body p { margin: 0 0 1mm; }
 
 .credits { margin: 2mm 0 0; padding-left: 5mm; font-size: 9pt; line-height: 1.6; color: var(--ink); }
+
+/* ==========================================================
+   SCHOLARLY DESIGN REFINEMENT
+   Plain section labels, quiet references, and a lighter table.
+   ========================================================== */
+:root {
+  --row-line: #e2e7dd;
+}
+
+/* Running heads remain useful navigation, but no longer need rules. */
+@page main:left {
+  @top-left { border-bottom: none; padding-bottom: 3mm; }
+  @top-right { border-bottom: none; padding-bottom: 3mm; }
+}
+@page main:right {
+  @top-left { border-bottom: none; padding-bottom: 3mm; }
+  @top-right { border-bottom: none; padding-bottom: 3mm; }
+}
+@page toc:left {
+  @top-left { border-bottom: none; padding-bottom: 3mm; }
+  @top-right { border-bottom: none; padding-bottom: 3mm; }
+}
+@page toc:right {
+  @top-left { border-bottom: none; padding-bottom: 3mm; }
+  @top-right { border-bottom: none; padding-bottom: 3mm; }
+}
+
+/* Dua numbers stand on their own instead of interrupting a long rule. */
+.dua-head { height: auto; min-height: 6.5mm; }
+.dua-head::before { content: none; display: none; }
+
+/* Section labels are simple typographic signposts. */
+.sect { margin: 0 0 6mm; }
+.sect-label,
+.ref-head,
+.dua-note-head {
+  font-size: 7.8pt;
+  letter-spacing: 0.12em;
+  color: var(--leaf);
+  margin-bottom: 1.8mm;
+}
+
+/* References: no enclosing rules or box. */
+.reference,
+.sect.reference {
+  margin: 2mm 0 5mm;
+  padding: 0;
+  border: 0;
+  font-size: 9pt;
+}
+.reference .ref-sources { margin-bottom: 0; }
+.reference .ref-sources li { margin-bottom: 0.8mm; }
+
+/* Word-by-word translation: keep structure, reduce visual weight. */
+.wbw-sect { margin: 0 0 7mm; }
+table.wbw th,
+table.wbw td {
+  border-left: 0;
+  border-right: 0;
+}
+.wbw-title th {
+  padding: 0 0 2mm;
+  font-size: 7.8pt;
+  letter-spacing: 0.12em;
+  border: 0;
+}
+.wbw-cols th {
+  padding: 1.5mm 2.2mm;
+  color: var(--accent);
+  background: #edf1e8;
+  border: 0;
+  border-bottom: 0.55pt solid #d5ddce;
+  font-size: 7pt;
+  letter-spacing: 0.08em;
+}
+.wbw td {
+  padding: 1mm 2.2mm;
+  border-bottom: 0.35pt solid var(--row-line);
+  font-size: 9.1pt;
+  line-height: 1.45;
+}
+.wbw td .ar { font-size: 16.5pt; line-height: 1.5; }
+.wbw tr.gstart + tr.gstart td,
+.wbw tr.phrase-row + tr.gstart td {
+  border-top: 0;
+}
+.wbw tr.phrase-row td {
+  background: #f6f8f2;
+  border-bottom: 0.35pt solid var(--row-line);
+  padding-top: 1.2mm;
+  padding-bottom: 1.2mm;
+}
+
+/* Translation paragraphs use spacing and typography, not vertical bars. */
+.trans-sect {
+  margin: 0 0 6mm;
+  padding: 0;
+  border: 0;
+  break-inside: avoid;
+}
+.trans-sect p { line-height: 1.8; }
+.trans-sect .tr-bn { font-size: 10.7pt; line-height: 1.9; }
+.trans-sect .tr-en { font-size: 10.3pt; }
+
+/* Secondary headings are plain and typographic rather than boxed or ruled. */
+.sub-title {
+  padding-left: 0;
+  border-left: 0;
+  font-size: 13.5pt;
+  margin: 8mm 0 3.5mm;
+}
+.subsub-title { margin: 6mm 0 2.5mm; }
+.refs-chapter { padding-bottom: 0; border-bottom: 0; }
+
+/* Notes keep their semantic distinction, but the label carries the hierarchy. */
+.dua-note { padding-left: 0; border-left: 0; margin: 4mm 0 5mm; }

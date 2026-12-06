@@ -2,6 +2,7 @@
 
 Builds a PDF with WeasyPrint from JSON layers generated from an AsciiDoc source file.
 The source remains AsciiDoc; it is parsed directly and is never converted through Markdown.
+The default build input is `data/layers/`, not the legacy `data/book.json` file.
 
 ## Build
 
@@ -11,13 +12,14 @@ source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
 python adoc_to_json.py data/duas.adoc
-python build.py --data data/layers
-python build.py --data data/layers --references compact
-python build.py --data data/layers --style bw
+python build.py
+python build.py --references compact
+python build.py --style bw
 ```
 
-`adoc_to_json.py` writes `data/layers/`, `validation-report.txt`, and `missing.csv`.
-`build.py` accepts a layers directory or a JSON file. It does not accept Markdown.
+`adoc_to_json.py` writes the parsed book to `data/layers/`, along with `validation-report.txt` and `missing.csv`.
+`build.py` uses `data/layers/` by default, so running `python adoc_to_json.py data/duas.adoc` followed by `python build.py` builds the PDF from the latest AsciiDoc source. It also accepts an explicit layers directory or a merged JSON file through `--data`. It does not accept Markdown.
+The old `data/book.json` remains available only when explicitly selected with `python build.py --data data/book.json`.
 
 WeasyPrint needs the Pango library:
 

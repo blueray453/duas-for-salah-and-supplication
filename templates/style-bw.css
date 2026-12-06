@@ -107,3 +107,33 @@ html { color: #000; }
 .adoc-sidebar h4, .adoc-admonition strong, .adoc-open h4, .adoc-quote h4, .adoc-example h4 {
   color: #000;
 }
+
+/* Scholarly layout parity: restrained rules in monochrome output too. */
+@page main:left {
+  @top-left { border-bottom: none; padding-bottom: 3mm; }
+  @top-right { border-bottom: none; padding-bottom: 3mm; }
+}
+@page main:right {
+  @top-left { border-bottom: none; padding-bottom: 3mm; }
+  @top-right { border-bottom: none; padding-bottom: 3mm; }
+}
+@page toc:left {
+  @top-left { border-bottom: none; padding-bottom: 3mm; }
+  @top-right { border-bottom: none; padding-bottom: 3mm; }
+}
+@page toc:right {
+  @top-left { border-bottom: none; padding-bottom: 3mm; }
+  @top-right { border-bottom: none; padding-bottom: 3mm; }
+}
+.dua-head { height: auto; min-height: 6.5mm; }
+.dua-head::before { content: none; display: none; }
+.reference, .sect.reference { margin: 2mm 0 5mm; padding: 0; border: 0; }
+.wbw-cols th { background: #fff; color: #000; border: 0; border-bottom: 0.8pt solid #000; }
+.wbw td { border-bottom: 0.35pt solid #aaa; }
+.wbw tr.gstart + tr.gstart td,
+.wbw tr.phrase-row + tr.gstart td { border-top: 0; }
+.wbw tr.phrase-row td { background: #fff; border-bottom-color: #aaa; }
+.trans-sect { margin: 0 0 6mm; padding: 0; border: 0; }
+.sub-title { padding-left: 0; border-left: 0; }
+.refs-chapter { padding-bottom: 0; border-bottom: 0; }
+.dua-note { padding-left: 0; border-left: 0; }
