@@ -182,7 +182,7 @@
   {% endif %}
 
   {# ---- 3. Word-by-Word Translation (its own section) ---- #}
-  {% if d.wbw %}
+  {% if show_wbw and d.wbw %}
   <div class="sect wbw-sect{% if d.source_type == 'quran' %} quran{% endif %}">
   {% if wbw_style == 'chips' %}
     <div class="sect-label">Word-by-Word Translation</div>
@@ -237,13 +237,13 @@
 
   {# ---- 4. Bangla Translation, 5. English Translation (computer-generated ones stay in the json) ---- #}
   {% if d._tr %}
-    {% if d._tr.bn and 'bn' in languages %}
+    {% if show_bangla_translation and d._tr.bn and 'bn' in languages %}
     <div class="sect trans-sect">
       <div class="sect-label">Bangla Translation</div>
       <p class="tr-bn">{{ d._tr.bn }}</p>
     </div>
     {% endif %}
-    {% if d._tr.en and 'en' in languages %}
+    {% if show_english_translation and d._tr.en and 'en' in languages %}
     <div class="sect trans-sect">
       <div class="sect-label">English Translation</div>
       <p class="tr-en">{{ d._tr.en }}</p>

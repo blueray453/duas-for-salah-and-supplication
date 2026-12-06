@@ -15,6 +15,9 @@ python adoc_to_json.py data/duas.adoc
 python build.py
 python build.py --references compact
 python build.py --style bw
+python build.py --no-wbw
+python build.py --no-en-translation
+python build.py --no-bn-translation
 ```
 
 `adoc_to_json.py` writes the parsed book to `data/layers/`, along with `validation-report.txt` and `missing.csv`.
@@ -136,6 +139,39 @@ References can be placed:
 
 The word-by-word section is a table by default. `--wbw-style chips` uses boxed word cells.
 
+## Hiding optional sections
+
+All content sections are shown by default. Use these switches to make a simpler reading or print edition; they affect presentation only and never delete or modify the source or JSON-layer data:
+
+| Option | What it hides | What remains visible |
+|---|---|---|
+| `--no-wbw` (alias `--hide-wbw`) | The complete Word-by-Word Translation section, including its table/chips, phrase rows, and notes | Main Arabic text, full Bangla and English translations, references, transliteration, and other notes |
+| `--no-en-translation` (aliases `--no-english-translation`, `--hide-english-translation`, `--no-en`) | The full English Translation paragraph under each dua | English word-by-word glosses, English phrase glosses, and other English annotations |
+| `--no-bn-translation` (aliases `--no-bangla-translation`, `--hide-bangla-translation`, `--no-bn`) | The full Bangla Translation paragraph under each dua | Bangla word-by-word glosses, Bangla phrase glosses, and other Bangla annotations |
+
+The English and Bangla switches are independent of `--no-wbw`: for example, `--no-wbw --no-en-translation` hides both the word-by-word section and the full English translation, while leaving the full Bangla translation visible. The shorter `--no-en` and `--no-bn` spellings are aliases for the full-translation switches; they do not remove those languages from the word-by-word table. Use `--lang` to choose which languages appear in full translations, word-by-word glosses, phrase glosses, and other language-filtered content.
+
+Examples:
+
+```bash
+# Hide only the word-by-word section
+python build.py --no-wbw
+
+# Keep word-by-word English and Bangla glosses, but omit the full English translation
+python build.py --no-en-translation
+
+# Keep the full English translation and omit the full Bangla translation
+python build.py --no-bn-translation
+
+# A compact black-and-white edition with no word-by-word section or full English translation
+python build.py --style bw --no-wbw --no-en-translation
+
+# Generate colour and black-and-white editions with the same section choices
+python build.py --style both --no-wbw --no-en-translation
+```
+
+These options work with both `--style color` and `--style bw`, and also with `--style both`. The black-and-white stylesheet remains responsible for monochrome page styling; section switches only decide whether a section is included in the HTML.
+
 ## Layered dataset
 
 Arabic text is stored once; annotations refer to it using stable keys.
@@ -164,7 +200,10 @@ The converter links Quran references to files in `data/quran/` and checks the Ar
 | `--grid flex\|inline` | Word-grid layout |
 | `--layout flow\|page` | Flow duas or start every dua on a new page |
 | `--chapter-start page\|recto` | Start chapters on a new page or next right-hand page |
-| `--lang en,bn` | Select translation languages |
+| `--lang en,bn` | Select displayed languages for full translations, word-by-word glosses, phrase glosses, and language-filtered annotations |
+| `--no-wbw` | Hide the complete word-by-word section |
+| `--no-en-translation` | Hide only the full English translation paragraph |
+| `--no-bn-translation` | Hide only the full Bangla translation paragraph |
 | `--references inline\|compact\|end` | Reference placement |
 | `--translation-source human\|auto\|machine` | Select translation source |
 | `--wbw-style table\|chips` | Word-by-word layout |

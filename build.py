@@ -154,7 +154,8 @@ def output_path(out_arg, style, multiple):
 
 
 def build_one(data, languages, grid, style, out, keep_html, layout="flow",
-              chapter_start="page", translation_source="human", refs_mode="inline", wbw_style="table"):
+              chapter_start="page", translation_source="human", refs_mode="inline", wbw_style="table",
+              show_wbw=True, show_english_translation=True, show_bangla_translation=True):
     extra_css, logo_file, _ = STYLES[style]
 
     logo = ASSETS / logo_file
@@ -189,6 +190,9 @@ def build_one(data, languages, grid, style, out, keep_html, layout="flow",
         chapter_start=chapter_start,
         refs_mode=refs_mode,
         wbw_style=wbw_style,
+        show_wbw=show_wbw,
+        show_english_translation=show_english_translation,
+        show_bangla_translation=show_bangla_translation,
         ref_appendix=ref_appendix,
         sources=data.get("sources"),
         credits=data.get("credits"),
@@ -207,7 +211,15 @@ def build_one(data, languages, grid, style, out, keep_html, layout="flow",
 
     # base_url = templates/ so "style.css" and "../fonts/..." resolve correctly
     HTML(string=html, base_url=str(TEMPLATES) + "/").write_pdf(str(out))
-    print(f"wrote {out}  (style={style}, grid={grid}, languages={languages})")
+    visible = ["Arabic"]
+    if show_wbw:
+        visible.append("WBW")
+    if show_bangla_translation and "bn" in languages:
+        visible.append("Bangla translation")
+    if show_english_translation and "en" in languages:
+        visible.append("English translation")
+    print(f"wrote {out}  (style={style}, grid={grid}, languages={languages}, "
+          f"sections={', '.join(visible)})")
 
 
 def main():
@@ -235,7 +247,16 @@ def main():
                          "end = every reference in the appendix at the back of the book")
     ap.add_argument("--wbw-style", choices=["table", "chips"], default="table",
                     help="word-by-word as a table (default) or as boxed word cells")
-    ap.add_argument("--lang", help="comma-separated translation languages, e.g. en or en,bn "
+    ap.add_argument("--no-wbw", "--hide-wbw", dest="show_wbw", action="store_false",
+                    help="hide the complete word-by-word section")
+    ap.add_argument("--no-en-translation", "--no-english-translation", "--hide-english-translation", "--no-en",
+                    dest="show_english_translation", action="store_false",
+                    help="hide the full English translation paragraph (word-by-word English glosses are unchanged)")
+    ap.add_argument("--no-bn-translation", "--no-bangla-translation", "--hide-bangla-translation", "--no-bn",
+                    dest="show_bangla_translation", action="store_false",
+                    help="hide the full Bangla translation paragraph (word-by-word Bangla glosses are unchanged)")
+    ap.add_argument("--lang", help="comma-separated display languages, e.g. en or en,bn; applies to full "
+                                   "translations, word-by-word glosses, and language-filtered annotations "
                                    "(default: the 'languages' list in the data file)")
     ap.add_argument("--keep-html", action="store_true")
     args = ap.parse_args()
@@ -248,7 +269,8 @@ def main():
     for style in styles:
         out = output_path(args.out, style, multiple=len(styles) > 1)
         build_one(data, languages, args.grid, style, out, args.keep_html, args.layout,
-                  args.chapter_start, args.translation_source, args.references, args.wbw_style)
+                  args.chapter_start, args.translation_source, args.references, args.wbw_style,
+                  args.show_wbw, args.show_english_translation, args.show_bangla_translation)
 
 
 if __name__ == "__main__":
