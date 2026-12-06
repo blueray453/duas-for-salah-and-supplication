@@ -491,3 +491,13 @@ table.wbw td {
 
 /* Notes keep their semantic distinction, but the label carries the hierarchy. */
 .dua-note { padding-left: 0; border-left: 0; margin: 4mm 0 5mm; }
+
+
+/* HEADING RULES: headings are distinguished by typography and spacing, not underlines. */
+.toc-title { padding-bottom: 0; border-bottom: 0; }
+.chapter-title, .dua-title, .back-title, .refs-chapter { border-bottom: 0; }
+.chapter > .ornament, .backmatter > .ornament { display: none; }
+
+
+/* TOC grouping uses spacing, not a rule immediately below the Contents heading. */
+.toc li.toc-1 { border-top: 0; padding-top: 3mm; }

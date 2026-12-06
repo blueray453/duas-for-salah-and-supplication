@@ -137,3 +137,13 @@ html { color: #000; }
 .sub-title { padding-left: 0; border-left: 0; }
 .refs-chapter { padding-bottom: 0; border-bottom: 0; }
 .dua-note { padding-left: 0; border-left: 0; }
+
+
+/* HEADING RULES: monochrome headings follow the same unruled hierarchy as colour. */
+.toc-title { padding-bottom: 0; border-bottom: 0; }
+.chapter-title, .dua-title, .back-title, .refs-chapter { border-bottom: 0; }
+.chapter > .ornament, .backmatter > .ornament { display: none; }
+
+
+/* Keep the TOC hierarchy unruled in monochrome output as well. */
+.toc li.toc-1 { border-top: 0; padding-top: 3mm; }

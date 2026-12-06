@@ -139,6 +139,11 @@ References can be placed:
 
 The word-by-word section is a table by default. `--wbw-style chips` uses boxed word cells.
 
+
+## Heading appearance
+
+The colour and black-and-white styles use the same clean heading hierarchy. Chapter, dua, contents, and back-matter headings do not have decorative underlines or rules beneath them; spacing, type size, and muted colour (or black in monochrome output) provide the hierarchy. The small title-page ornament is retained. Functional separators within tables and source lists remain; contents grouping uses spacing rather than horizontal rules.
+
 ## Hiding optional sections
 
 All content sections are shown by default. Use these switches to make a simpler reading or print edition; they affect presentation only and never delete or modify the source or JSON-layer data:
