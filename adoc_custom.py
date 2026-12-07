@@ -99,7 +99,9 @@ def extract_urls(text):
     """Return (text_without_urls, [urls])."""
     urls = [u.rstrip(".,;:)”’'") for u in URL_RE.findall(text)]
     rest = URL_RE.sub("", text)
-    rest = re.sub(r"\s{2,}", " ", rest).strip(" \t-–|:;,")
+    rest = re.sub(r"\s{2,}", " ", rest).strip()
+    if urls:                       # only trim leftover separators where a URL was cut out
+        rest = rest.strip(" \t-–|:;,")
     return rest, urls
 
 
@@ -205,6 +207,26 @@ def _node_text(node):
     return "\n\n".join(text for child in node.children if (text := _node_text(child)))
 
 
+def _note_paragraphs(node):
+    """Body of a NOTE block as a list of paragraphs. Blank-line paragraph breaks are kept;
+    each list item becomes its own paragraph with a bullet / number."""
+    out = []
+    def walk(n):
+        if n.kind == "paragraph":
+            out.append(" ".join(t.strip() for t in n.text).strip())
+        elif n.kind == "list":
+            for i, item in enumerate(n.items, 1):
+                mark = f"{i}." if n.raw == "ordered" else "\u2022"
+                out.append(f"{mark} {item['text'].strip()}")
+        elif n.children:
+            for c in n.children:
+                walk(c)
+        elif n.text:
+            out.append(" ".join(t.strip() for t in n.text).strip())
+    walk(node)
+    return [t for t in out if t]
+
+
 def _renderable_block(node):
     """Convert a small set of ordinary AsciiDoc blocks into JSON-ready content."""
     if node.kind == "paragraph":
@@ -225,7 +247,8 @@ def _renderable_block(node):
                     "blocks": [_renderable_block(child) for child in node.children]}
         if node.block_type == "example" and node.attributes.style in {"NOTE", "TIP", "IMPORTANT", "WARNING", "CAUTION"}:
             return {"type": "admonition", "style": node.attributes.style,
-                    "title": node.title or "", "text": _node_text(node)}
+                    "title": node.title or "", "text": _node_text(node),
+                    "paragraphs": _note_paragraphs(node)}
         if node.block_type in {"open", "quote", "example"}:
             return {"type": node.block_type, "title": node.title or "",
                     "blocks": [_renderable_block(child) for child in node.children]}
@@ -409,7 +432,7 @@ def interpret_document(document, errors):
                 and node.attributes.style in {"NOTE", "TIP", "IMPORTANT", "WARNING", "CAUTION"}:
             body = _node_text(node)
             if entry is not None and body:
-                entry["notes"].append(body)
+                entry["notes"].extend(_note_paragraphs(node))
             elif body:
                 pending_heading_content.append({"level": heading_level,
                                                 "block": _renderable_block(node)})

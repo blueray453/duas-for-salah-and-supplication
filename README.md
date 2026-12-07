@@ -2,7 +2,7 @@
 
 Builds a PDF with WeasyPrint from JSON layers generated from an AsciiDoc source file.
 The source remains AsciiDoc; it is parsed directly and is never converted through Markdown.
-The default build input is `data/layers/`, not the legacy `data/book.json` file.
+The default build input is `output/layers/`.
 
 ## Build
 
@@ -11,18 +11,18 @@ python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
-python adoc_to_json.py data/duas.adoc
+python adoc_to_json.py duas.adoc
 python build.py
 python build.py --references compact
 python build.py --style bw
+python build.py --arabic-font lateef
 python build.py --no-wbw
 python build.py --no-en-translation
 python build.py --no-bn-translation
 ```
 
-`adoc_to_json.py` writes the parsed book to `data/layers/`, along with `validation-report.txt` and `missing.csv`.
-`build.py` uses `data/layers/` by default, so running `python adoc_to_json.py data/duas.adoc` followed by `python build.py` builds the PDF from the latest AsciiDoc source. It also accepts an explicit layers directory or a merged JSON file through `--data`. It does not accept Markdown.
-The old `data/book.json` remains available only when explicitly selected with `python build.py --data data/book.json`.
+`adoc_to_json.py` writes the parsed book to `output/layers/`, along with `validation-report.txt` and `missing.csv`.
+`build.py` uses `output/layers/` by default, so running `python adoc_to_json.py duas.adoc` followed by `python build.py` builds the PDF from the latest AsciiDoc source. It also accepts an explicit layers directory or a merged JSON file through `--data`. It does not accept Markdown.
 
 WeasyPrint needs the Pango library:
 
@@ -38,7 +38,7 @@ The syntax parser and the book's custom classes are separate:
 |---|---|
 | `adoc_parser.py` | AsciiDoc document structure, block metadata, sections, paragraphs, lists, delimited blocks, and source-line diagnostics |
 | `adoc_custom.py` | Project-specific classes such as `[.reference]`, `[.arabic-text]`, `[.word-by-word]`, and translation roles |
-| `adoc_to_json.py` | CLI that connects the parser, custom classes, validation, Quran linking, and layer output |
+| `adoc_to_json.py` | CLI that connects the parser, custom classes, validation, and layer output |
 | `layers.py` | Reads and writes the normalized JSON layers |
 | `build.py` | Loads layers/JSON and renders the PDF |
 
@@ -104,7 +104,7 @@ The parser retains the title, paragraphs, and list items as structured content. 
 
 ## Strict parsing: nothing is auto-corrected
 
-The pipeline never repairs, guesses, pads, merges, or silently drops malformed input. Any syntax or semantic parse error is written to `data/layers/parse-errors.txt` and `parse-errors.csv`; the layer files are not written and the command exits with status 1. Fix the source and run the converter again.
+The pipeline never repairs, guesses, pads, merges, or silently drops malformed input. Any syntax or semantic parse error is written to `output/layers/parse-errors.txt` and `parse-errors.csv`; the layer files are not written and the command exits with status 1. Fix the source and run the converter again.
 
 Common semantic errors include:
 
@@ -193,13 +193,12 @@ Arabic text is stored once; annotations refer to it using stable keys.
 | `annotations/translation-*.json` | Human and machine translations |
 | `annotations/transliteration.json`, `notes.json`, `references.json` | Dua-level annotations |
 
-The converter links Quran references to files in `data/quran/` and checks the Arabic against the Imlaei source. Quran fill is opt-in with `--quran-fill`; without it, missing values are only reported.
-
 ## Build options
 
 | Option | Effect |
 |---|---|
 | `--data PATH` | Layers directory or JSON file |
+| `--arabic-font noto-naskh\|lateef\|scheherazade` | Arabic font (default `noto-naskh`) |
 | `--out FILE` | PDF output path |
 | `--style color\|bw\|both` | Colour, black-and-white, or both |
 | `--grid flex\|inline` | Word-grid layout |
@@ -213,6 +212,16 @@ The converter links Quran references to files in `data/quran/` and checks the Ar
 | `--translation-source human\|auto\|machine` | Select translation source |
 | `--wbw-style table\|chips` | Word-by-word layout |
 | `--keep-html` | Save intermediate HTML beside the PDF |
+
+## Arabic fonts
+
+`--arabic-font` selects the font for all Arabic text. Font files live in `fonts/`; to add another, put the file there and add an entry to `ARABIC_FONTS` in `build.py`.
+
+| Value | Font |
+|---|---|
+| `noto-naskh` (default) | Noto Naskh Arabic (variable) |
+| `lateef` | Lateef Regular + Bold |
+| `scheherazade` | Scheherazade New |
 
 ## Tests
 

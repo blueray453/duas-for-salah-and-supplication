@@ -1,14 +1,11 @@
 /* ==========================================================
    FONTS - bundled in /fonts so nothing needs installing
    ========================================================== */
-@font-face { font-family: "BookArabic";  src: url("../fonts/ScheherazadeNew-Regular.ttf");  font-weight: 400; }
-@font-face { font-family: "BookArabic";  src: url("../fonts/ScheherazadeNew-Medium.ttf");   font-weight: 500; }
-@font-face { font-family: "BookArabic";  src: url("../fonts/ScheherazadeNew-SemiBold.ttf"); font-weight: 600; }
-@font-face { font-family: "BookArabic";  src: url("../fonts/ScheherazadeNew-Bold.ttf");     font-weight: 700; }
-/* variable fonts: one file covers every weight */
+/* BookArabic (the Arabic font) is injected by build.py from --arabic-font, see ARABIC_FONTS.
+   variable fonts: one file covers every weight */
 @font-face { font-family: "BookBangla";  src: url("../fonts/NotoSansBengali-VariableFont_wdth,wght.ttf"); font-weight: 100 900; }
 @font-face { font-family: "BookEnglish"; src: url("../fonts/NotoSans-VariableFont_wdth,wght.ttf");        font-weight: 100 900; }
-/* Exactly three fonts in this book:  Arabic = Scheherazade New,  Bangla = Noto Sans Bengali,
+/* Exactly three fonts in this book:  Arabic = chosen with --arabic-font,  Bangla = Noto Sans Bengali,
    English / Latin = Noto Sans.  There is no generic fallback (serif / sans-serif) on purpose: a missing
    font must show up as an error, not as a quietly different typeface. */
 

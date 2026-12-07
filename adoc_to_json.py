@@ -29,13 +29,9 @@ def parse_adoc(path, errors):
 def main() -> None:
     ap = argparse.ArgumentParser(description="Convert AsciiDoc to layered JSON for build.py")
     ap.add_argument("adoc", help="input .adoc or .asciidoc file")
-    ap.add_argument("--layers", default="data/layers",
-                    help="output directory for the Arabic + annotation layers (default data/layers)")
+    ap.add_argument("--layers", default="output/layers",
+                    help="output directory for the parsed JSON layers (default output/layers)")
     ap.add_argument("--merged", help="also write everything as one merged JSON file")
-    ap.add_argument("--quran-dir", default="data/quran",
-                    help="folder with the Quran source JSON files")
-    ap.add_argument("--quran-fill", action="store_true",
-                    help="opt in to filling missing Quran English / word-by-word data")
     ap.add_argument("--title")
     ap.add_argument("--subtitle", default="")
     ap.add_argument("--tagline", default="Work in progress")
@@ -75,18 +71,6 @@ def main() -> None:
         },
     }
 
-    qstats = layers.enrich_with_quran(data, args.quran_dir, fill=args.quran_fill)
-    credits = []
-    if qstats["linked"]:
-        credits.append("Arabic of the Quran duas is checked against the Imlaei script text of the Quran.")
-    if qstats["filled"]:
-        credits.append("English translation of Quran verses that had none: Sahih International.")
-    if qstats["wbw_filled"]:
-        credits.append("English word-by-word of Quran duas that had none: english-wbw-translation.json "
-                       "(word and gloss per Quran word).")
-    if credits:
-        data["credits"] = credits
-
     layers.write_layers(data, args.layers)
     report = layers.write_report(args.layers)
     if args.merged:
@@ -96,10 +80,6 @@ def main() -> None:
 
     words = sum(len(item.get("words", [])) for dua in duas for item in dua["wbw"])
     print(f"wrote layers to {args.layers}: {len(duas)} duas, {words} word cells")
-    print(f"Quran: {qstats['linked']} duas linked ({qstats['full']} full verses, {qstats['fragment']} "
-          f"fragments, {qstats['mismatch']} mismatches), {qstats['filled']} English translations and "
-          f"{qstats['wbw_filled']} word-by-word tables filled in from the Quran files"
-          + ("" if args.quran_fill else " (--quran-fill not given: nothing was filled in)"))
     print("\n".join(report[report.index("Summary (number of duas affected)"):][:18]))
 
 

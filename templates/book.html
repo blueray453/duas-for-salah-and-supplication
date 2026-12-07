@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <title>{{ meta.title }}{% if meta.subtitle %} - {{ meta.subtitle }}{% endif %}</title>
   <meta name="author" content="{{ meta.org }}">
+  <style>{{ arabic_font_css | safe }}</style>
   <link rel="stylesheet" href="style.css">
   {% if extra_css %}<link rel="stylesheet" href="{{ extra_css }}">{% endif %}
 </head>
@@ -52,7 +53,7 @@
       {% for child in block.blocks %}{{ adoc_block(child) }}{% endfor %}
     </aside>
   {% elif block.type == 'admonition' %}
-    <div class="adoc-admonition"><strong>{{ block.style }}</strong><p>{{ block.text }}</p></div>
+    <div class="adoc-admonition"><strong>{{ block.style }}</strong>{% for t in (block.paragraphs or [block.text]) %}<p>{{ t }}</p>{% endfor %}</div>
   {% elif block.type in ('open', 'quote', 'example') %}
     <div class="adoc-{{ block.type }}">
       {% if block.title %}<h4>{{ block.title }}</h4>{% endif %}
@@ -247,7 +248,7 @@
     <div class="sect trans-sect">
       <div class="sect-label">English Translation</div>
       <p class="tr-en">{{ d._tr.en }}</p>
-      {% if d._tr.credit %}<p class="credit">{{ d._tr.credit }}</p>{% endif %}
+      
     </div>
     {% endif %}
   {% endif %}
@@ -289,10 +290,6 @@
     <tr><td class="abbr">(T)</td><td>Tahajjud</td></tr>
     <tr><td class="abbr">(N)</td><td>Nafl Prayer</td></tr>
   </table>
-  {% if credits %}
-  <h2 class="refs-chapter">Data sources</h2>
-  <ul class="credits">{% for c in credits %}<li>{{ c }}</li>{% endfor %}</ul>
-  {% endif %}
 </section>
 {% endif %}
 </div>

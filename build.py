@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Render layered data or JSON into a PDF with WeasyPrint.
 
-    python build.py                            # data/layers -> output/book.pdf
-    python build.py --data data/layers         # layered data created from AsciiDoc
+    python build.py                            # output/layers -> output/book.pdf
+    python build.py --data output/layers       # layered data created from AsciiDoc
     python build.py --style bw                 # black & white print version
     python build.py --style both               # colour and black & white PDFs
+    python build.py --arabic-font lateef       # noto-naskh (default) | lateef | scheherazade
     python build.py --keep-html                # also save intermediate HTML for debugging
     python build.py --layout page              # one dua per page
 """
@@ -20,6 +21,27 @@ import layers
 ROOT = Path(__file__).resolve().parent
 TEMPLATES = ROOT / "templates"
 ASSETS = ROOT / "assets"
+
+# Arabic fonts selectable with --arabic-font: name -> [(file in fonts/, CSS font-weight)]
+ARABIC_FONTS = {
+    "noto-naskh":   [("NotoNaskhArabic-VariableFont_wght.ttf", "400 700")],      # default
+    "lateef":       [("Lateef-Regular.ttf", "400"), ("Lateef-Bold.ttf", "700")],
+    "scheherazade": [("ScheherazadeNew-Regular.ttf", "400"), ("ScheherazadeNew-Medium.ttf", "500"),
+                     ("ScheherazadeNew-SemiBold.ttf", "600"), ("ScheherazadeNew-Bold.ttf", "700")],
+}
+DEFAULT_ARABIC_FONT = "noto-naskh"
+
+
+def arabic_font_css(name):
+    """@font-face rules that bind the chosen font to the 'BookArabic' family used by style.css."""
+    rules = []
+    for filename, weight in ARABIC_FONTS[name]:
+        if not (ROOT / "fonts" / filename).exists():
+            raise SystemExit(f"error: font file fonts/{filename} (for --arabic-font {name}) not found")
+        rules.append(f'@font-face {{ font-family: "BookArabic"; src: url("../fonts/{filename}"); '
+                     f'font-weight: {weight}; }}')
+    return "\n".join(rules)
+
 
 STYLES = {
     # name: (extra stylesheet or None, logo file, default output filename)
@@ -45,23 +67,6 @@ def load_data(path):
     raise SystemExit(f"error: unsupported data format '{suffix}' (use .json or a layers directory)")
 
 
-def normalize_dua(d):
-    """Legacy JSON samples may keep words and translations on `lines`; map them to the
-    layered model (arabic_lines / wbw / translations)."""
-    if "arabic_lines" in d:
-        return
-    lines = d.get("lines", [])
-    d["arabic_lines"] = [" ".join(w["ar"] for w in l["words"]) if l.get("words") else l.get("text", "")
-                         for l in lines]
-    d["wbw"] = [{k: v for k, v in l.items() if k in ("words", "phrase")} for l in lines if l.get("words")]
-    tr = {}
-    for l in lines:
-        for lang, v in l.get("translation", {}).items():
-            tr[lang] = (tr.get(lang, "") + " " + v).strip()
-    if tr:
-        d["translations"] = tr
-
-
 def apply_translations(duas, source):
     """Pick what is printed as Bangla / English translation of each dua.
 
@@ -77,8 +82,6 @@ def apply_translations(duas, source):
             v = human if source == "human" else (machine or human) if source == "machine" else (human or machine)
             if v:
                 out[lang] = v
-        if out.get("en") and out["en"] == tr.get("en") and d.get("translation_credit", {}).get("en"):
-            out["credit"] = d["translation_credit"]["en"]
         d["_tr"] = out
 
 
@@ -100,16 +103,9 @@ def ref_split(r, mode, languages):
 def build_structure(duas):
     """Add numbering and headings to the duas and return the table of contents.
 
-    AsciiDoc-derived data gets chapters / sub-chapters and a TOC made of those headings.
-    Legacy JSON samples without section fields keep one TOC line per dua.
+    Chapters / sub-chapters come from the AsciiDoc headings, and the TOC is made of those headings.
     """
     toc = []
-    if not any(d.get("section") for d in duas):
-        for i, d in enumerate(duas, 1):
-            d["_id"], d["_num"], d["_heads"] = f"dua-{i}", f"1.{i}", []
-            toc.append({"level": 1, "num": f"1.{i}", "title": d.get("title", ""), "id": d["_id"]})
-        return toc
-
     sec_no = dua_no = 0
     last = (object(), object(), object())
     for i, d in enumerate(duas, 1):
@@ -155,7 +151,7 @@ def output_path(out_arg, style, multiple):
 
 def build_one(data, languages, grid, style, out, keep_html, layout="flow",
               chapter_start="page", translation_source="human", refs_mode="inline", wbw_style="table",
-              show_wbw=True, show_english_translation=True, show_bangla_translation=True):
+              show_wbw=True, show_english_translation=True, show_bangla_translation=True, arabic_font=DEFAULT_ARABIC_FONT):
     extra_css, logo_file, _ = STYLES[style]
 
     logo = ASSETS / logo_file
@@ -167,8 +163,6 @@ def build_one(data, languages, grid, style, out, keep_html, layout="flow",
         loader=FileSystemLoader(str(TEMPLATES)),
         autoescape=select_autoescape(["html"]),
     )
-    for d in data["duas"]:
-        normalize_dua(d)
     apply_translations(data["duas"], translation_source)
     toc = build_structure(data["duas"])
     ref_appendix, chapters = [], {}
@@ -195,12 +189,12 @@ def build_one(data, languages, grid, style, out, keep_html, layout="flow",
         show_bangla_translation=show_bangla_translation,
         ref_appendix=ref_appendix,
         sources=data.get("sources"),
-        credits=data.get("credits"),
         cover_image="../assets/cover.jpg" if (cover.exists() and style == "color") else None,
         about=data.get("about"),
         languages=languages,
         grid_class=f"grid-{grid}",
         style_name=style,
+        arabic_font_css=arabic_font_css(arabic_font),
         extra_css=extra_css,   # linked AFTER style.css so it wins the cascade
         logo=f"../assets/{logo.name}",
     )
@@ -224,8 +218,8 @@ def build_one(data, languages, grid, style, out, keep_html, layout="flow",
 
 def main():
     ap = argparse.ArgumentParser(description="Build the dua book PDF")
-    ap.add_argument("--data", default=str(ROOT / "data" / "layers"),
-                    help="book data: a layers folder or .json file (default: data/layers; run adoc_to_json.py first)")
+    ap.add_argument("--data", default=str(ROOT / "output" / "layers"),
+                    help="book data: a layers folder or .json file (default: output/layers; run adoc_to_json.py first)")
     ap.add_argument("--out", help="output PDF (default: output/book.pdf, or output/book-bw.pdf for --style bw)")
     ap.add_argument("--style", choices=["color", "bw", "both"], default="color",
                     help="color (default), bw = black & white print version, both = build both")
@@ -258,6 +252,8 @@ def main():
     ap.add_argument("--lang", help="comma-separated display languages, e.g. en or en,bn; applies to full "
                                    "translations, word-by-word glosses, and language-filtered annotations "
                                    "(default: the 'languages' list in the data file)")
+    ap.add_argument("--arabic-font", choices=sorted(ARABIC_FONTS), default=DEFAULT_ARABIC_FONT,
+                    help=f"font for all Arabic text (default: {DEFAULT_ARABIC_FONT})")
     ap.add_argument("--keep-html", action="store_true")
     args = ap.parse_args()
 
@@ -270,7 +266,8 @@ def main():
         out = output_path(args.out, style, multiple=len(styles) > 1)
         build_one(data, languages, args.grid, style, out, args.keep_html, args.layout,
                   args.chapter_start, args.translation_source, args.references, args.wbw_style,
-                  args.show_wbw, args.show_english_translation, args.show_bangla_translation)
+                  args.show_wbw, args.show_english_translation, args.show_bangla_translation,
+                  arabic_font=args.arabic_font)
 
 
 if __name__ == "__main__":

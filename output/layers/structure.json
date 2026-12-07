@@ -35,9 +35,6 @@
    }
   ]
  },
- "credits": [
-  "Arabic of the Quran duas is checked against the Imlaei script text of the Quran."
- ],
  "duas": [
   {
    "id": "d001",
@@ -45,15 +42,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "1:1",
-     "1:2",
-     "1:3",
-     "1:4"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 29,
    "arabic_lines": 3,
    "groups": 0
@@ -64,13 +52,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "3:26",
-     "3:27"
-    ],
-    "match": "full"
-   },
    "adoc_line": 39,
    "arabic_lines": 2,
    "groups": 0
@@ -81,12 +62,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "6:1"
-    ],
-    "match": "full"
-   },
    "adoc_line": 59,
    "arabic_lines": 1,
    "groups": 0
@@ -97,12 +72,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "7:43"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 67,
    "arabic_lines": 1,
    "groups": 0
@@ -113,12 +82,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "17:111"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 75,
    "arabic_lines": 1,
    "groups": 0
@@ -129,12 +92,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "18:1"
-    ],
-    "match": "full"
-   },
    "adoc_line": 83,
    "arabic_lines": 1,
    "groups": 0
@@ -145,12 +102,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "18:39"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 91,
    "arabic_lines": 1,
    "groups": 0
@@ -161,12 +112,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "27:59"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 99,
    "arabic_lines": 1,
    "groups": 0
@@ -177,12 +122,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "34:1"
-    ],
-    "match": "full"
-   },
    "adoc_line": 107,
    "arabic_lines": 1,
    "groups": 0
@@ -193,12 +132,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "35:1"
-    ],
-    "match": "mismatch"
-   },
    "adoc_line": 115,
    "arabic_lines": 1,
    "groups": 0
@@ -209,14 +142,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "59:22",
-     "59:23",
-     "59:24"
-    ],
-    "match": "full"
-   },
    "adoc_line": 123,
    "arabic_lines": 3,
    "groups": 0
@@ -317,12 +242,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "2:32"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 503,
    "arabic_lines": 1,
    "groups": 1
@@ -333,12 +252,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "2:127"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 534,
    "arabic_lines": 1,
    "groups": 1
@@ -349,12 +262,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "2:128"
-    ],
-    "match": "full"
-   },
    "adoc_line": 561,
    "arabic_lines": 1,
    "groups": 1
@@ -365,12 +272,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "2:201"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 598,
    "arabic_lines": 1,
    "groups": 1
@@ -381,12 +282,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "2:250"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 630,
    "arabic_lines": 1,
    "groups": 1
@@ -397,12 +292,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "2:286"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 660,
    "arabic_lines": 1,
    "groups": 1
@@ -413,12 +302,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "3:8"
-    ],
-    "match": "full"
-   },
    "adoc_line": 717,
    "arabic_lines": 1,
    "groups": 1
@@ -429,12 +312,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "3:16"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 752,
    "arabic_lines": 1,
    "groups": 1
@@ -445,12 +322,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "3:147"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 781,
    "arabic_lines": 1,
    "groups": 1
@@ -461,15 +332,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "3:191",
-     "3:192",
-     "3:193",
-     "3:194"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 814,
    "arabic_lines": 4,
    "groups": 4
@@ -480,12 +342,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "4:75"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 900,
    "arabic_lines": 1,
    "groups": 1
@@ -496,12 +352,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "5:83"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 937,
    "arabic_lines": 1,
    "groups": 1
@@ -512,12 +362,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "7:23"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 962,
    "arabic_lines": 1,
    "groups": 1
@@ -528,12 +372,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "7:47"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 993,
    "arabic_lines": 1,
    "groups": 1
@@ -544,12 +382,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "7:89"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1019,
    "arabic_lines": 1,
    "groups": 1
@@ -560,12 +392,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "7:126"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1048,
    "arabic_lines": 1,
    "groups": 1
@@ -576,13 +402,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "10:85",
-     "10:86"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1074,
    "arabic_lines": 2,
    "groups": 2
@@ -593,12 +412,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "14:38"
-    ],
-    "match": "full"
-   },
    "adoc_line": 1107,
    "arabic_lines": 1,
    "groups": 1
@@ -609,12 +422,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "14:40"
-    ],
-    "match": "full"
-   },
    "adoc_line": 1147,
    "arabic_lines": 1,
    "groups": 1
@@ -625,12 +432,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "14:41"
-    ],
-    "match": "full"
-   },
    "adoc_line": 1176,
    "arabic_lines": 1,
    "groups": 1
@@ -641,12 +442,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "17:24"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1204,
    "arabic_lines": 1,
    "groups": 1
@@ -657,12 +452,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "18:10"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1229,
    "arabic_lines": 1,
    "groups": 1
@@ -673,12 +462,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "20:114"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1259,
    "arabic_lines": 1,
    "groups": 1
@@ -689,12 +472,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "21:83"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1283,
    "arabic_lines": 1,
    "groups": 1
@@ -705,12 +482,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "21:87"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1310,
    "arabic_lines": 1,
    "groups": 1
@@ -721,12 +492,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "23:109"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1339,
    "arabic_lines": 1,
    "groups": 1
@@ -737,12 +502,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "23:118"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1367,
    "arabic_lines": 1,
    "groups": 1
@@ -753,13 +512,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "25:65",
-     "25:66"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1393,
    "arabic_lines": 2,
    "groups": 1
@@ -770,12 +522,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "25:74"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1427,
    "arabic_lines": 1,
    "groups": 1
@@ -786,12 +532,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "28:24"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1458,
    "arabic_lines": 1,
    "groups": 1
@@ -802,12 +542,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "35:34"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1487,
    "arabic_lines": 1,
    "groups": 1
@@ -818,12 +552,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "46:15"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1517,
    "arabic_lines": 1,
    "groups": 1
@@ -834,12 +562,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "59:10"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1561,
    "arabic_lines": 1,
    "groups": 1
@@ -850,13 +572,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "60:4",
-     "60:5"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1599,
    "arabic_lines": 2,
    "groups": 2
@@ -867,12 +582,6 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "66:8"
-    ],
-    "match": "fragment"
-   },
    "adoc_line": 1643,
    "arabic_lines": 1,
    "groups": 1
@@ -950,7 +659,7 @@
    "subsection": "Invocation in Bowing and Prostrations",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 2181,
+   "adoc_line": 2191,
    "arabic_lines": 1,
    "groups": 2
   },
@@ -960,7 +669,7 @@
    "subsection": "Invocation in Bowing and Prostrations",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 2223,
+   "adoc_line": 2233,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -970,7 +679,7 @@
    "subsection": "Invocation in Bowing and Prostrations",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 2257,
+   "adoc_line": 2267,
    "arabic_lines": 1,
    "groups": 3
   },
@@ -980,7 +689,7 @@
    "subsection": "Invocation in Bowing and Prostrations",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 2292,
+   "adoc_line": 2302,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -997,7 +706,7 @@
      "lang": "en"
     }
    ],
-   "adoc_line": 2334,
+   "adoc_line": 2352,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1007,7 +716,7 @@
    "subsection": "Raise Head from Bowing",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 2380,
+   "adoc_line": 2398,
    "arabic_lines": 2,
    "groups": 1
   },
@@ -1017,7 +726,7 @@
    "subsection": "Raise Head from Bowing",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 2423,
+   "adoc_line": 2441,
    "arabic_lines": 1,
    "groups": 10
   },
@@ -1027,7 +736,7 @@
    "subsection": "Raise Head from Bowing",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 2495,
+   "adoc_line": 2513,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1044,7 +753,7 @@
      "lang": "en"
     }
    ],
-   "adoc_line": 2567,
+   "adoc_line": 2591,
    "arabic_lines": 1,
    "groups": 3
   },
@@ -1054,7 +763,7 @@
    "subsection": "Invocation in Prostrations",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 2622,
+   "adoc_line": 2646,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1064,7 +773,7 @@
    "subsection": "Invocation in Prostrations",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 2659,
+   "adoc_line": 2683,
    "arabic_lines": 1,
    "groups": 10
   },
@@ -1074,7 +783,7 @@
    "subsection": "Invocation in Prostrations",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 2715,
+   "adoc_line": 2739,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1084,7 +793,7 @@
    "subsection": "Invocation in Prostrations",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 2743,
+   "adoc_line": 2767,
    "arabic_lines": 1,
    "groups": 12
   },
@@ -1094,7 +803,7 @@
    "subsection": "Invocation in Prostrations",
    "subsubsection": "Sujud al-Tilawah",
    "source_type": "hadith",
-   "adoc_line": 2816,
+   "adoc_line": 2840,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1104,7 +813,7 @@
    "subsection": "Duas When sitting between two Sujood",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 2852,
+   "adoc_line": 2876,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1114,7 +823,7 @@
    "subsection": "Duas When sitting between two Sujood",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 2868,
+   "adoc_line": 2892,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1124,7 +833,7 @@
    "subsection": "Last Sitting",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 2887,
+   "adoc_line": 2911,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1134,7 +843,7 @@
    "subsection": "Last Sitting",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 2919,
+   "adoc_line": 2943,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1144,7 +853,7 @@
    "subsection": "Last Sitting",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 2988,
+   "adoc_line": 3012,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1154,7 +863,7 @@
    "subsection": "Last Sitting",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 3034,
+   "adoc_line": 3058,
    "arabic_lines": 1,
    "groups": 23
   },
@@ -1164,7 +873,7 @@
    "subsection": "Last Sitting",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 3158,
+   "adoc_line": 3182,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1174,7 +883,7 @@
    "subsection": "Last Sitting",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 3216,
+   "adoc_line": 3240,
    "arabic_lines": 1,
    "groups": 8
   },
@@ -1184,7 +893,7 @@
    "subsection": "Last Sitting",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 3265,
+   "adoc_line": 3289,
    "arabic_lines": 1,
    "groups": 8
   },
@@ -1194,7 +903,7 @@
    "subsection": "Last Sitting",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 3316,
+   "adoc_line": 3340,
    "arabic_lines": 1,
    "groups": 2
   },
@@ -1204,7 +913,7 @@
    "subsection": "Last Sitting",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 3366,
+   "adoc_line": 3390,
    "arabic_lines": 1,
    "groups": 10
   },
@@ -1214,7 +923,7 @@
    "subsection": "Last Sitting",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 3427,
+   "adoc_line": 3451,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1231,7 +940,7 @@
      "lang": "en"
     }
    ],
-   "adoc_line": 3469,
+   "adoc_line": 3493,
    "arabic_lines": 1,
    "groups": 14
   },
@@ -1241,7 +950,7 @@
    "subsection": "Dua e Qunoot",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 3541,
+   "adoc_line": 3565,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1251,7 +960,7 @@
    "subsection": "Qunoot - e - Naazilah",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 3634,
+   "adoc_line": 3658,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1261,7 +970,7 @@
    "subsection": "Qunoot - e - Naazilah",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 3697,
+   "adoc_line": 3721,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1271,7 +980,7 @@
    "subsection": "Qunoot - e - Naazilah",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 3729,
+   "adoc_line": 3753,
    "arabic_lines": 2,
    "groups": 9
   },
@@ -1281,7 +990,7 @@
    "subsection": "After Taslim",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 3822,
+   "adoc_line": 3846,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1291,7 +1000,7 @@
    "subsection": "After Taslim",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 3848,
+   "adoc_line": 3872,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1301,7 +1010,7 @@
    "subsection": "After Taslim",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 3877,
+   "adoc_line": 3901,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1311,7 +1020,7 @@
    "subsection": "After Taslim",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 3906,
+   "adoc_line": 3930,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1321,7 +1030,7 @@
    "subsection": "After Taslim",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 3934,
+   "adoc_line": 3958,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1331,15 +1040,7 @@
    "subsection": "After Taslim",
    "subsubsection": null,
    "source_type": "hadith",
-   "quran": {
-    "keys": [
-     "37:180",
-     "37:181",
-     "37:182"
-    ],
-    "match": "mismatch"
-   },
-   "adoc_line": 3951,
+   "adoc_line": 3975,
    "arabic_lines": 3,
    "groups": 1
   },
@@ -1349,7 +1050,7 @@
    "subsection": "After Taslim",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4016,
+   "adoc_line": 4040,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1359,7 +1060,7 @@
    "subsection": "After Taslim",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4083,
+   "adoc_line": 4107,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1369,7 +1070,7 @@
    "subsection": "After Taslim",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4134,
+   "adoc_line": 4158,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1379,7 +1080,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4165,
+   "adoc_line": 4189,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1389,7 +1090,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4172,
+   "adoc_line": 4196,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1399,7 +1100,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4201,
+   "adoc_line": 4225,
    "arabic_lines": 3,
    "groups": 3
   },
@@ -1409,7 +1110,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4296,
+   "adoc_line": 4320,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1419,7 +1120,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4323,
+   "adoc_line": 4347,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1429,7 +1130,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4350,
+   "adoc_line": 4374,
    "arabic_lines": 2,
    "groups": 0
   },
@@ -1439,7 +1140,7 @@
    "subsection": "Protection (Pre)",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4384,
+   "adoc_line": 4408,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1449,7 +1150,7 @@
    "subsection": "Protection (Pre)",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4392,
+   "adoc_line": 4416,
    "arabic_lines": 1,
    "groups": 3
   },
@@ -1459,7 +1160,7 @@
    "subsection": "Protection (Pre)",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4436,
+   "adoc_line": 4460,
    "arabic_lines": 1,
    "groups": 6
   },
@@ -1469,7 +1170,7 @@
    "subsection": "Protection (Pre)",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4500,
+   "adoc_line": 4524,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1479,7 +1180,7 @@
    "subsection": "Protection (Pre)",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4545,
+   "adoc_line": 4569,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1489,7 +1190,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4577,
+   "adoc_line": 4601,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1499,7 +1200,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4584,
+   "adoc_line": 4608,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1509,7 +1210,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4591,
+   "adoc_line": 4615,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1519,7 +1220,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4601,
+   "adoc_line": 4625,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1529,7 +1230,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4630,
+   "adoc_line": 4654,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1539,7 +1240,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4637,
+   "adoc_line": 4661,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1549,7 +1250,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4644,
+   "adoc_line": 4668,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1559,7 +1260,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4672,
+   "adoc_line": 4696,
    "arabic_lines": 2,
    "groups": 0
   },
@@ -1569,7 +1270,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4693,
+   "adoc_line": 4717,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1579,7 +1280,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4730,
+   "adoc_line": 4754,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1589,7 +1290,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4744,
+   "adoc_line": 4768,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1599,7 +1300,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4773,
+   "adoc_line": 4797,
    "arabic_lines": 1,
    "groups": 5
   },
@@ -1609,7 +1310,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4821,
+   "adoc_line": 4845,
    "arabic_lines": 1,
    "groups": 3
   },
@@ -1619,7 +1320,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4866,
+   "adoc_line": 4890,
    "arabic_lines": 1,
    "groups": 5
   },
@@ -1629,7 +1330,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4931,
+   "adoc_line": 4955,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1639,7 +1340,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 4970,
+   "adoc_line": 4994,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1649,7 +1350,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5013,
+   "adoc_line": 5037,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1659,7 +1360,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5064,
+   "adoc_line": 5088,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1669,7 +1370,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5096,
+   "adoc_line": 5120,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1679,7 +1380,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5131,
+   "adoc_line": 5155,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1689,7 +1390,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5168,
+   "adoc_line": 5192,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1699,7 +1400,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5195,
+   "adoc_line": 5219,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1709,13 +1410,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "7:6"
-    ],
-    "match": "mismatch"
-   },
-   "adoc_line": 5250,
+   "adoc_line": 5274,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1725,7 +1420,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5290,
+   "adoc_line": 5314,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1735,7 +1430,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5332,
+   "adoc_line": 5356,
    "arabic_lines": 1,
    "groups": 5
   },
@@ -1745,7 +1440,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5383,
+   "adoc_line": 5407,
    "arabic_lines": 1,
    "groups": 3
   },
@@ -1755,7 +1450,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5431,
+   "adoc_line": 5455,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1765,7 +1460,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5459,
+   "adoc_line": 5483,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1775,7 +1470,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5493,
+   "adoc_line": 5517,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1785,7 +1480,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5528,
+   "adoc_line": 5552,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1795,7 +1490,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5534,
+   "adoc_line": 5558,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1805,7 +1500,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5608,
+   "adoc_line": 5632,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1815,7 +1510,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5662,
+   "adoc_line": 5686,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1825,7 +1520,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5691,
+   "adoc_line": 5715,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1835,7 +1530,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5741,
+   "adoc_line": 5765,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1845,7 +1540,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5790,
+   "adoc_line": 5814,
    "arabic_lines": 1,
    "groups": 6
   },
@@ -1855,7 +1550,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5837,
+   "adoc_line": 5861,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1865,7 +1560,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5864,
+   "adoc_line": 5888,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1875,7 +1570,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5892,
+   "adoc_line": 5916,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1885,7 +1580,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5920,
+   "adoc_line": 5944,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1895,7 +1590,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 5988,
+   "adoc_line": 6012,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1905,7 +1600,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6018,
+   "adoc_line": 6042,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1915,7 +1610,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6058,
+   "adoc_line": 6082,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1925,7 +1620,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6103,
+   "adoc_line": 6127,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1935,7 +1630,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6116,
+   "adoc_line": 6140,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1945,7 +1640,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6254,
+   "adoc_line": 6278,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1955,7 +1650,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6304,
+   "adoc_line": 6328,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1965,7 +1660,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6349,
+   "adoc_line": 6373,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -1975,7 +1670,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6376,
+   "adoc_line": 6400,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1985,7 +1680,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6473,
+   "adoc_line": 6497,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -1995,7 +1690,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6517,
+   "adoc_line": 6541,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2005,7 +1700,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6545,
+   "adoc_line": 6569,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2015,7 +1710,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6574,
+   "adoc_line": 6598,
    "arabic_lines": 1,
    "groups": 8
   },
@@ -2025,7 +1720,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6629,
+   "adoc_line": 6653,
    "arabic_lines": 1,
    "groups": 3
   },
@@ -2035,7 +1730,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6669,
+   "adoc_line": 6693,
    "arabic_lines": 1,
    "groups": 4
   },
@@ -2045,7 +1740,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6716,
+   "adoc_line": 6740,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2055,7 +1750,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6746,
+   "adoc_line": 6770,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2065,7 +1760,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6766,
+   "adoc_line": 6790,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2075,7 +1770,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6814,
+   "adoc_line": 6838,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2085,7 +1780,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6841,
+   "adoc_line": 6865,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2095,7 +1790,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6870,
+   "adoc_line": 6894,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2112,7 +1807,7 @@
      "lang": "en"
     }
    ],
-   "adoc_line": 6902,
+   "adoc_line": 6926,
    "arabic_lines": 2,
    "groups": 1
   },
@@ -2122,7 +1817,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6940,
+   "adoc_line": 6964,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2132,7 +1827,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 6969,
+   "adoc_line": 6993,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2142,7 +1837,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7001,
+   "adoc_line": 7025,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2152,7 +1847,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7055,
+   "adoc_line": 7079,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2162,7 +1857,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7084,
+   "adoc_line": 7108,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2172,7 +1867,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7123,
+   "adoc_line": 7147,
    "arabic_lines": 3,
    "groups": 3
   },
@@ -2186,176 +1881,55 @@
     {
      "level": 1,
      "block": {
-      "type": "sidebar",
-      "title": "Optional Sidebar Title",
-      "blocks": [
-       {
-        "type": "paragraph",
-        "text": "Here’s a list of the different verses from the Quran which can be recited."
-       },
-       {
-        "type": "list",
-        "ordered": false,
-        "items": [
-         {
-          "text": "Surah Fatiha",
-          "children": []
-         },
-         {
-          "text": "Surah Baqarah",
-          "children": []
-         },
-         {
-          "text": "Surah Al-Kafirun",
-          "children": []
-         },
-         {
-          "text": "Surah Ikhlas",
-          "children": []
-         },
-         {
-          "text": "Surah Falaq",
-          "children": []
-         },
-         {
-          "text": "Surah An-Nas",
-          "children": []
-         },
-         {
-          "text": "Ayatul Kursi (Surah Baqarah ayat 255)",
-          "children": []
-         },
-         {
-          "text": "Surah Taha Ayat 65-69 / 69",
-          "children": []
-         },
-         {
-          "text": "Surah Al Baqarah verse 1-5, 102-103, 163-164, 255-257, 285-286",
-          "children": []
-         },
-         {
-          "text": "Surah Al Araaf 23, 115-122, 179",
-          "children": []
-         },
-         {
-          "text": "Surah Al Yunus 76-82, 107",
-          "children": []
-         },
-         {
-          "text": "Surah Al Imran 18-19, 26-27, 160",
-          "children": []
-         },
-         {
-          "text": "Surah Al Nisaa 76",
-          "children": []
-         },
-         {
-          "text": "Surah Al Maaidah 118",
-          "children": []
-         },
-         {
-          "text": "Surah Al Anaam 17-18",
-          "children": []
-         },
-         {
-          "text": "Surah Al Tawbah 51",
-          "children": []
-         },
-         {
-          "text": "Surah Raad 28-29",
-          "children": []
-         },
-         {
-          "text": "Surah Al Isra 32, 81-82, 97",
-          "children": []
-         },
-         {
-          "text": "Surah Al Taha 25-28, 65-76",
-          "children": []
-         },
-         {
-          "text": "Surah Al Anbiya 87",
-          "children": []
-         },
-         {
-          "text": "Surah Al Muminun 115-118",
-          "children": []
-         },
-         {
-          "text": "Surah Al Qasas 24",
-          "children": []
-         },
-         {
-          "text": "Surah Al Luqman 27",
-          "children": []
-         },
-         {
-          "text": "Surah Al Sajdah 13-14",
-          "children": []
-         },
-         {
-          "text": "Surah Al Fatir 2, 36-37",
-          "children": []
-         },
-         {
-          "text": "Surah Al Yaseen 1-10",
-          "children": []
-         },
-         {
-          "text": "Surah Al Saffat 1-10",
-          "children": []
-         },
-         {
-          "text": "Surah Al Ghafir 59-60",
-          "children": []
-         },
-         {
-          "text": "Surah Al Qamar 10",
-          "children": []
-         },
-         {
-          "text": "Surah Al Rahman 33-36",
-          "children": []
-         },
-         {
-          "text": "Surah Al Mujadila 19-21",
-          "children": []
-         },
-         {
-          "text": "Surah Al Hashr 18-24",
-          "children": []
-         },
-         {
-          "text": "Surah Al Jinn",
-          "children": []
-         },
-         {
-          "text": "Surah Al Burooj",
-          "children": []
-         },
-         {
-          "text": "Surah Al Zalzalah",
-          "children": []
-         }
-        ]
-       },
-       {
-        "type": "paragraph",
-        "text": "NOTE: These verses may be read over water or oil. Part of it should be used for Ghusl (ritual bathing), and the other part should be drunk. You may rub your body with the oil. You should repeat this until you are cured."
-       },
-       {
-        "type": "paragraph",
-        "text": "NOTE: The Use of Zam-Zam Water"
-       },
-       {
-        "type": "paragraph",
-        "text": "NOTE: According to Sahih Muslim 389c, Say Azan"
-       }
+      "type": "admonition",
+      "style": "NOTE",
+      "title": "",
+      "text": "Here’s a list of the different verses from the Quran which can be recited.\n\nSurah Fatiha\nSurah Baqarah\nSurah Al-Kafirun\nSurah Ikhlas\nSurah Falaq\nSurah An-Nas\nAyatul Kursi (Surah Baqarah ayat 255)\nSurah Taha Ayat 65-69 / 69\nSurah Al Baqarah verse 1-5, 102-103, 163-164, 255-257, 285-286\nSurah Al Araaf 23, 115-122, 179\nSurah Al Yunus 76-82, 107\nSurah Al Imran 18-19, 26-27, 160\nSurah Al Nisaa 76\nSurah Al Maaidah 118\nSurah Al Anaam 17-18\nSurah Al Tawbah 51\nSurah Raad 28-29\nSurah Al Isra 32, 81-82, 97\nSurah Al Taha 25-28, 65-76\nSurah Al Anbiya 87\nSurah Al Muminun 115-118\nSurah Al Qasas 24\nSurah Al Luqman 27\nSurah Al Sajdah 13-14\nSurah Al Fatir 2, 36-37\nSurah Al Yaseen 1-10\nSurah Al Saffat 1-10\nSurah Al Ghafir 59-60\nSurah Al Qamar 10\nSurah Al Rahman 33-36\nSurah Al Mujadila 19-21\nSurah Al Hashr 18-24\nSurah Al Jinn\nSurah Al Burooj\nSurah Al Zalzalah\n\nNOTE: These verses may be read over water or oil. Part of it should be used for Ghusl (ritual bathing), and the other part should be drunk. You may rub your body with the oil. You should repeat this until you are cured.\n\nNOTE: The Use of Zam-Zam Water\n\nNOTE: According to Sahih Muslim 389c, Say Azan",
+      "paragraphs": [
+       "Here’s a list of the different verses from the Quran which can be recited.",
+       "• Surah Fatiha",
+       "• Surah Baqarah",
+       "• Surah Al-Kafirun",
+       "• Surah Ikhlas",
+       "• Surah Falaq",
+       "• Surah An-Nas",
+       "• Ayatul Kursi (Surah Baqarah ayat 255)",
+       "• Surah Taha Ayat 65-69 / 69",
+       "• Surah Al Baqarah verse 1-5, 102-103, 163-164, 255-257, 285-286",
+       "• Surah Al Araaf 23, 115-122, 179",
+       "• Surah Al Yunus 76-82, 107",
+       "• Surah Al Imran 18-19, 26-27, 160",
+       "• Surah Al Nisaa 76",
+       "• Surah Al Maaidah 118",
+       "• Surah Al Anaam 17-18",
+       "• Surah Al Tawbah 51",
+       "• Surah Raad 28-29",
+       "• Surah Al Isra 32, 81-82, 97",
+       "• Surah Al Taha 25-28, 65-76",
+       "• Surah Al Anbiya 87",
+       "• Surah Al Muminun 115-118",
+       "• Surah Al Qasas 24",
+       "• Surah Al Luqman 27",
+       "• Surah Al Sajdah 13-14",
+       "• Surah Al Fatir 2, 36-37",
+       "• Surah Al Yaseen 1-10",
+       "• Surah Al Saffat 1-10",
+       "• Surah Al Ghafir 59-60",
+       "• Surah Al Qamar 10",
+       "• Surah Al Rahman 33-36",
+       "• Surah Al Mujadila 19-21",
+       "• Surah Al Hashr 18-24",
+       "• Surah Al Jinn",
+       "• Surah Al Burooj",
+       "• Surah Al Zalzalah",
+       "NOTE: These verses may be read over water or oil. Part of it should be used for Ghusl (ritual bathing), and the other part should be drunk. You may rub your body with the oil. You should repeat this until you are cured.",
+       "NOTE: The Use of Zam-Zam Water",
+       "NOTE: According to Sahih Muslim 389c, Say Azan"
       ]
      }
     }
    ],
-   "adoc_line": 7252,
+   "adoc_line": 7276,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2365,7 +1939,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7283,
+   "adoc_line": 7307,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2375,7 +1949,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7309,
+   "adoc_line": 7333,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2385,7 +1959,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7335,
+   "adoc_line": 7359,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2395,7 +1969,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7361,
+   "adoc_line": 7385,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2405,7 +1979,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7390,
+   "adoc_line": 7414,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2415,7 +1989,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7416,
+   "adoc_line": 7440,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2425,7 +1999,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7447,
+   "adoc_line": 7471,
    "arabic_lines": 1,
    "groups": 5
   },
@@ -2435,7 +2009,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7511,
+   "adoc_line": 7535,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2445,7 +2019,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7554,
+   "adoc_line": 7578,
    "arabic_lines": 1,
    "groups": 6
   },
@@ -2455,7 +2029,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7604,
+   "adoc_line": 7628,
    "arabic_lines": 1,
    "groups": 7
   },
@@ -2465,7 +2039,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7684,
+   "adoc_line": 7708,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2475,7 +2049,7 @@
    "subsection": "Children (Protection)",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7715,
+   "adoc_line": 7739,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2492,7 +2066,7 @@
      "lang": "en"
     }
    ],
-   "adoc_line": 7764,
+   "adoc_line": 7788,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2502,7 +2076,7 @@
    "subsection": "Going to Masjid",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7847,
+   "adoc_line": 7871,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2512,7 +2086,7 @@
    "subsection": "Entering Masjid",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7902,
+   "adoc_line": 7926,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2522,7 +2096,7 @@
    "subsection": "Exiting Masjid",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7932,
+   "adoc_line": 7956,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2532,7 +2106,7 @@
    "subsection": "Exiting Masjid",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7960,
+   "adoc_line": 7984,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2542,7 +2116,7 @@
    "subsection": "Azan",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 7990,
+   "adoc_line": 8014,
    "arabic_lines": 1,
    "groups": 5
   },
@@ -2552,7 +2126,7 @@
    "subsection": "Azan",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8041,
+   "adoc_line": 8065,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2562,7 +2136,7 @@
    "subsection": "Eating",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8071,
+   "adoc_line": 8095,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2572,7 +2146,7 @@
    "subsection": "Eating",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8083,
+   "adoc_line": 8107,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2582,7 +2156,7 @@
    "subsection": "Eating",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8094,
+   "adoc_line": 8118,
    "arabic_lines": 2,
    "groups": 0
   },
@@ -2592,7 +2166,7 @@
    "subsection": "Eating",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8107,
+   "adoc_line": 8131,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2602,7 +2176,7 @@
    "subsection": "Eating",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8152,
+   "adoc_line": 8176,
    "arabic_lines": 2,
    "groups": 2
   },
@@ -2612,7 +2186,7 @@
    "subsection": "Eating",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8214,
+   "adoc_line": 8238,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2622,7 +2196,7 @@
    "subsection": "Eating",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8258,
+   "adoc_line": 8282,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2632,7 +2206,7 @@
    "subsection": "Eating",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8287,
+   "adoc_line": 8311,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2642,7 +2216,7 @@
    "subsection": "Eating",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8314,
+   "adoc_line": 8338,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2652,7 +2226,7 @@
    "subsection": "Eating",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8342,
+   "adoc_line": 8366,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2662,7 +2236,7 @@
    "subsection": "Going to Toilet",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8379,
+   "adoc_line": 8403,
    "arabic_lines": 2,
    "groups": 0
   },
@@ -2672,7 +2246,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8389,
+   "adoc_line": 8413,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2682,7 +2256,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8417,
+   "adoc_line": 8441,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2692,7 +2266,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8499,
+   "adoc_line": 8523,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2702,7 +2276,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8548,
+   "adoc_line": 8572,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2712,7 +2286,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8576,
+   "adoc_line": 8600,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2722,7 +2296,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8629,
+   "adoc_line": 8653,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2732,7 +2306,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8682,
+   "adoc_line": 8706,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2742,7 +2316,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8744,
+   "adoc_line": 8768,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2752,7 +2326,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8773,
+   "adoc_line": 8797,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2762,7 +2336,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8802,
+   "adoc_line": 8826,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2772,7 +2346,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8830,
+   "adoc_line": 8854,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2782,7 +2356,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8856,
+   "adoc_line": 8880,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2792,7 +2366,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8882,
+   "adoc_line": 8906,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2802,7 +2376,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8911,
+   "adoc_line": 8935,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2812,7 +2386,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 8954,
+   "adoc_line": 8978,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2822,7 +2396,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9005,
+   "adoc_line": 9029,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2832,7 +2406,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9033,
+   "adoc_line": 9057,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2842,7 +2416,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9061,
+   "adoc_line": 9085,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2852,7 +2426,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9090,
+   "adoc_line": 9114,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2862,7 +2436,7 @@
    "subsection": "Sleeping",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9120,
+   "adoc_line": 9144,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2872,7 +2446,7 @@
    "subsection": "Wake Up",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9150,
+   "adoc_line": 9174,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2882,7 +2456,7 @@
    "subsection": "Wake Up",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9179,
+   "adoc_line": 9203,
    "arabic_lines": 2,
    "groups": 0
   },
@@ -2892,7 +2466,7 @@
    "subsection": "Wake Up At Night",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9217,
+   "adoc_line": 9241,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2902,7 +2476,7 @@
    "subsection": "Wake Up At Night",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9248,
+   "adoc_line": 9272,
    "arabic_lines": 11,
    "groups": 0
   },
@@ -2912,7 +2486,7 @@
    "subsection": "Wake Up At Night",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9268,
+   "adoc_line": 9292,
    "arabic_lines": 1,
    "groups": 8
   },
@@ -2922,7 +2496,7 @@
    "subsection": "Going Out of Home",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9342,
+   "adoc_line": 9366,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2932,7 +2506,7 @@
    "subsection": "Going Out of Home",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9371,
+   "adoc_line": 9395,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2942,7 +2516,7 @@
    "subsection": "Going Out of Home",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9411,
+   "adoc_line": 9435,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2952,7 +2526,7 @@
    "subsection": "Going Out of Home",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9448,
+   "adoc_line": 9472,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -2962,7 +2536,7 @@
    "subsection": "Going Out of Home",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9499,
+   "adoc_line": 9523,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2972,7 +2546,7 @@
    "subsection": "Going Out of Home",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9528,
+   "adoc_line": 9552,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -2982,14 +2556,7 @@
    "subsection": "Get in Vehicle",
    "subsubsection": null,
    "source_type": "hadith",
-   "quran": {
-    "keys": [
-     "43:13",
-     "43:14"
-    ],
-    "match": "fragment"
-   },
-   "adoc_line": 9559,
+   "adoc_line": 9583,
    "arabic_lines": 2,
    "groups": 0
   },
@@ -2999,7 +2566,7 @@
    "subsection": "Return from Journey",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9586,
+   "adoc_line": 9610,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -3009,7 +2576,7 @@
    "subsection": "Return from Journey",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9615,
+   "adoc_line": 9639,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -3019,7 +2586,7 @@
    "subsection": "Saying Farewell (Valediction)",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9646,
+   "adoc_line": 9670,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -3029,7 +2596,7 @@
    "subsection": "Saying Farewell (Valediction)",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9675,
+   "adoc_line": 9699,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -3039,7 +2606,7 @@
    "subsection": "Saying Farewell (Valediction)",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9704,
+   "adoc_line": 9728,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -3049,7 +2616,7 @@
    "subsection": "Saying Farewell (Valediction)",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9732,
+   "adoc_line": 9756,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -3059,15 +2626,7 @@
    "subsection": "Majlish",
    "subsubsection": null,
    "source_type": "quran",
-   "quran": {
-    "keys": [
-     "37:180",
-     "37:181",
-     "37:182"
-    ],
-    "match": "full"
-   },
-   "adoc_line": 9762,
+   "adoc_line": 9786,
    "arabic_lines": 3,
    "groups": 3
   },
@@ -3077,7 +2636,7 @@
    "subsection": "Majlish",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9801,
+   "adoc_line": 9825,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -3087,7 +2646,7 @@
    "subsection": "Majlish",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9845,
+   "adoc_line": 9869,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -3097,7 +2656,7 @@
    "subsection": "Majlish",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9886,
+   "adoc_line": 9910,
    "arabic_lines": 1,
    "groups": 7
   },
@@ -3107,7 +2666,7 @@
    "subsection": "For Host",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 9968,
+   "adoc_line": 9992,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -3124,13 +2683,7 @@
      "lang": "en"
     }
    ],
-   "quran": {
-    "keys": [
-     "76:9"
-    ],
-    "match": "fragment"
-   },
-   "adoc_line": 10000,
+   "adoc_line": 10024,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -3140,7 +2693,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 10006,
+   "adoc_line": 10030,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -3150,7 +2703,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 10036,
+   "adoc_line": 10060,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -3160,7 +2713,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 10071,
+   "adoc_line": 10095,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -3170,7 +2723,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 10110,
+   "adoc_line": 10134,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -3180,7 +2733,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 10147,
+   "adoc_line": 10171,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -3190,7 +2743,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 10191,
+   "adoc_line": 10215,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -3200,7 +2753,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 10218,
+   "adoc_line": 10242,
    "arabic_lines": 1,
    "groups": 0
   },
@@ -3210,7 +2763,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 10246,
+   "adoc_line": 10270,
    "arabic_lines": 3,
    "groups": 1
   },
@@ -3220,7 +2773,7 @@
    "subsection": null,
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 10301,
+   "adoc_line": 10325,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -3230,7 +2783,7 @@
    "subsection": "Dua For Muslim Ummah",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 10338,
+   "adoc_line": 10362,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -3240,7 +2793,7 @@
    "subsection": "Dua For Muslim Ummah",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 10398,
+   "adoc_line": 10422,
    "arabic_lines": 1,
    "groups": 4
   },
@@ -3250,7 +2803,7 @@
    "subsection": "Dua For Muslim Ummah",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 10447,
+   "adoc_line": 10471,
    "arabic_lines": 1,
    "groups": 1
   },
@@ -3260,7 +2813,7 @@
    "subsection": "Dua For Muslim Ummah",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 10483,
+   "adoc_line": 10507,
    "arabic_lines": 1,
    "groups": 3
   },
@@ -3270,7 +2823,7 @@
    "subsection": "Dua For Muslim Ummah",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 10529,
+   "adoc_line": 10553,
    "arabic_lines": 1,
    "groups": 3
   },
@@ -3280,7 +2833,7 @@
    "subsection": "Dua For Muslim Ummah",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 10573,
+   "adoc_line": 10597,
    "arabic_lines": 1,
    "groups": 3
   },
@@ -3290,7 +2843,7 @@
    "subsection": "Rain",
    "subsubsection": null,
    "source_type": "hadith",
-   "adoc_line": 10612,
+   "adoc_line": 10636,
    "arabic_lines": 1,
    "groups": 0
   }

@@ -4,7 +4,7 @@ layers.py - the layered dataset: ONE Arabic layer + separate annotation layers.
     arabic.json              {"d001": {"id": "d001", "text": "<full Arabic>"}}              ARABIC ONLY
     arabic-lines.json        {"d001:2": {"id": "d001:2", "dua": "d001", "text": ...}}       ARABIC ONLY  (the dua text, line by line)
     arabic-words.json        {"d001:1:3": {"location": "d001:1:3", "text": ...}}            ARABIC ONLY  (word-by-word cells: dua:group:word)
-    structure.json           book meta + outline (sections, order, source type, quran keys, adoc line numbers)
+    structure.json           book meta + outline (sections, order, source type, adoc line numbers)
     annotations/
         wbw-en.json  wbw-bn.json  wbw-translit.json    key = word cell     d001:1:3
         phrase-en.json  phrase-bn.json                 key = word group    d001:1
@@ -14,7 +14,7 @@ layers.py - the layered dataset: ONE Arabic layer + separate annotation layers.
         translation-en-machine.json  translation-bn-machine.json   (kept in json, not printed by default)
         transliteration.json  notes.json  references.json          key = dua id
 
-Keys follow the Quran files: dua:group:word  <->  surah:ayah:word.
+Keys are dua:group:word.
 """
 import csv
 import io
@@ -25,7 +25,6 @@ from collections import defaultdict
 from pathlib import Path
 
 ANNOT = "annotations"
-WBW_SOURCE = "english-wbw-translation.json"
 ANN_FILES = ("wbw-en", "wbw-bn", "wbw-translit", "phrase-en", "phrase-bn", "wbw-notes", "inline-notes",
              "translation-en", "translation-bn", "translation-en-machine", "translation-bn-machine",
              "transliteration", "notes", "references")
@@ -107,9 +106,6 @@ def write_layers(data, out_dir):
             v = d.get("translations", {}).get(key)
             if v:
                 ann[layer][did] = {"t": v}
-        credit = d.get("translation_credit", {})
-        if "en" in credit and did in ann["translation-en"]:
-            ann["translation-en"][did]["source"] = credit["en"]
         if d.get("transliteration"):
             ann["transliteration"][did] = {"t": d["transliteration"]}
         if d.get("intro"):
@@ -118,7 +114,7 @@ def write_layers(data, out_dir):
             ann["references"][did] = d["reference"]
 
         item = {k: d.get(k) for k in ("id", "section", "subsection", "subsubsection", "source_type")}
-        for k in ("heading_notes", "heading_content", "quran", "adoc_line", "wbw_source"):
+        for k in ("heading_notes", "heading_content", "adoc_line"):
             if d.get(k):
                 item[k] = d[k]
         item["arabic_lines"] = len(d["arabic_lines"])
@@ -130,7 +126,7 @@ def write_layers(data, out_dir):
     _dump(out / "arabic-words.json", a_words)
     for name, obj in ann.items():
         _dump(out / ANNOT / f"{name}.json", obj)
-    structure = {k: data[k] for k in ("meta", "languages", "sources", "about", "credits") if k in data}
+    structure = {k: data[k] for k in ("meta", "languages", "sources", "about") if k in data}
     structure["duas"] = outline
     _dump(out / "structure.json", structure)
 
@@ -193,8 +189,6 @@ def read_layers(layer_dir):
         tr = {k: trans[k][did]["t"] for k in trans if did in trans[k]}
         if tr:
             dua["translations"] = tr
-        if did in trans["en"] and trans["en"][did].get("source"):
-            dua["translation_credit"] = {"en": trans["en"][did]["source"]}
         if did in translit:
             dua["transliteration"] = translit[did]["t"]
         if did in notes:
@@ -204,95 +198,6 @@ def read_layers(layer_dir):
         duas.append(dua)
     st["duas"] = duas
     return st
-
-
-# --------------------------------------------------------------------------- Quran
-def quran_keys(dua):
-    """Verse keys cited by a dua: 'Quran 2:127' / 'Quran 37:180-182' -> ['37:180', ...]."""
-    keys = []
-    for s in dua.get("reference", {}).get("sources", []):
-        if s.get("abbr") != "Quran":
-            continue
-        for num in s["numbers"]:
-            m = re.match(r"^(\d+):(\d+)(?:-(\d+))?$", num)
-            if m:
-                sura, a, b = m.group(1), int(m.group(2)), int(m.group(3) or m.group(2))
-                keys += [f"{sura}:{k}" for k in range(a, b + 1)]
-    return keys
-
-
-def _clean_gloss(g):
-    """Context quotes of the source verse make no sense once a fragment is lifted out of it."""
-    if g.count('"') % 2:
-        g = g.replace('"', "")
-    if g.count("“") != g.count("”"):
-        g = g.replace("“", "").replace("”", "")
-    return re.sub(r"\s{2,}", " ", g).strip()
-
-
-def _find_span(seq, target):
-    for i in range(len(seq)):
-        acc = ""
-        for j in range(i, len(seq)):
-            acc += seq[j][2]
-            if acc == target:
-                return i, j
-            if len(acc) >= len(target) or not target.startswith(acc):
-                break
-    return None
-
-
-def enrich_with_quran(data, quran_dir, fill=False):
-    """Link Quran duas to verse keys and verify their Arabic against the Quran text.
-
-    With fill=True (opt-in, --quran-fill) it also fills a missing English translation (full verses
-    only) and a missing word-by-word (word level, from imlaei-wbw.json + english-wbw-translation.json).
-    With fill=False (default) nothing is filled in: the gaps stay gaps and the report lists them."""
-    qd = Path(quran_dir)
-    ayah = _load(qd / "imlaei-script-ayah-by-ayah.json")
-    en = _load(qd / "en-sahih-international-simple.json")
-    imlaei = _load(qd / "imlaei-wbw.json")
-    en_wbw = _load(qd / WBW_SOURCE)
-    stats = {"linked": 0, "full": 0, "fragment": 0, "mismatch": 0, "filled": 0, "wbw_filled": 0}
-    if not ayah:
-        return stats
-    by_ayah = defaultdict(list)
-    for k, v in (imlaei or {}).items():
-        s, a, w = k.split(":")
-        by_ayah[f"{s}:{a}"].append((int(w), k, v["text"]))
-    for a in by_ayah:
-        by_ayah[a].sort()
-
-    for d in data["duas"]:
-        keys = [k for k in quran_keys(d) if k in ayah]
-        if not keys:
-            continue
-        full = "".join(norm_arabic(ayah[k]["text"]) for k in keys)
-        mine = norm_arabic(d["arabic"])
-        match = "full" if mine == full else "fragment" if mine and mine in full else "mismatch"
-        d["quran"] = {"keys": keys, "match": match}
-        stats["linked"] += 1
-        stats[match] += 1
-        tr = d.setdefault("translations", {})
-        if fill and match == "full" and not tr.get("en") and en:
-            tr["en"] = " ".join(en[k]["t"] for k in keys if k in en)
-            d["translation_credit"] = {"en": "Sahih International"}
-            stats["filled"] += 1
-
-        if fill and not wbw_groups(d) and imlaei and en_wbw and match != "mismatch":
-            seq = [(loc, t, norm_arabic(t)) for k in keys for _, loc, t in by_ayah[k] if norm_arabic(t)]
-            span = _find_span(seq, mine)
-            if span:
-                per_ayah = defaultdict(list)
-                for loc, t, _ in seq[span[0]:span[1] + 1]:
-                    per_ayah[loc.rsplit(":", 1)[0]].append({"ar": t, "en": _clean_gloss(en_wbw.get(loc, ""))})
-                groups = [{"words": [{kk: vv for kk, vv in w.items() if vv} for w in per_ayah[k]]}
-                          for k in keys if per_ayah.get(k)]
-                if groups:
-                    d["wbw"] = groups + [n for n in d["wbw"] if "note" in n]
-                    d["wbw_source"] = WBW_SOURCE
-                    stats["wbw_filled"] += 1
-    return stats
 
 
 # --------------------------------------------------------------------------- report
@@ -346,24 +251,18 @@ def make_report(layer_dir):
             cells = [w for g in gs if "phrase" not in g for w in g["words"]]
             no_en = [w["ar"] for w in cells if not w.get("en")]
             no_bn = [w["ar"] for w in cells if not w.get("bn")]
-            if no_en and not d_.get("wbw_source"):
+            if no_en:
                 add(d_, num, "WBW_NO_ENGLISH", f"{len(no_en)} of {len(cells)} cells: {' | '.join(no_en[:4])}")
-            if no_bn and not d_.get("wbw_source"):
+            if no_bn:
                 add(d_, num, "WBW_NO_BANGLA", f"{len(no_bn)} of {len(cells)} cells: {' | '.join(no_bn[:4])}")
             txt = norm_arabic(d_["arabic"])
             words = "".join(norm_arabic(w["ar"]) for g in gs for w in g["words"])
             if txt and words and txt not in words and words not in txt:
                 add(d_, num, "WBW_ARABIC_MISMATCH", "word rows do not rebuild the Arabic text")
-        if d_.get("wbw_source"):
-            add(d_, num, "AUTO_FILLED_WBW", f"English word-by-word from {d_['wbw_source']}; no Bangla (please review)")
         for lang, name in (("bn", "BANGLA"), ("en", "ENGLISH")):
             if not tr.get(lang):
                 machine = " (a computer-generated one exists, it is not printed)" if tr.get(lang + "_machine") else ""
                 add(d_, num, f"NO_{name}_TRANSLATION", f"no original {name.title()} translation{machine}")
-        if d_.get("translation_credit", {}).get("en"):
-            add(d_, num, "AUTO_FILLED_ENGLISH", f"English = {d_['translation_credit']['en']} (please review)")
-        if d_.get("quran", {}).get("match") == "mismatch":
-            add(d_, num, "QURAN_MISMATCH", f"Arabic is not inside {', '.join(d_['quran']['keys'][:3])}")
     by_issue = defaultdict(list)
     for r in rows:
         by_issue[r[5]].append(r)
@@ -371,14 +270,11 @@ def make_report(layer_dir):
         "NO_REFERENCE": "duas without any source",
         "REFERENCE_TEXT_ONLY": "duas whose reference is free text only (no book + number)",
         "NO_WBW": "duas without word-by-word",
-        "AUTO_FILLED_WBW": "word-by-word filled from the Quran word file (no Bangla)",
         "WBW_NO_ENGLISH": "duas with word-by-word cells lacking English",
         "WBW_NO_BANGLA": "duas with word-by-word cells lacking Bangla",
         "WBW_ARABIC_MISMATCH": "word rows that do not rebuild the Arabic text",
         "NO_BANGLA_TRANSLATION": "duas without a Bangla translation (nothing printed)",
         "NO_ENGLISH_TRANSLATION": "duas without an original English translation (nothing printed)",
-        "AUTO_FILLED_ENGLISH": "English filled from Sahih International",
-        "QURAN_MISMATCH": "Quran duas whose Arabic is not inside the cited verse",
     }
     lines = ["DUA BOOK - DATA REPORT", "=" * 60, "",
              f"{len(duas)} duas in the book, {sum(1 for x in duas if wbw_groups(x))} with word-by-word.", "",
