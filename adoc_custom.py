@@ -8,7 +8,7 @@ from pathlib import Path
 import layers
 
 QURAN_REF_RE = re.compile(r"^Quran\s+(\d+:\d+(?:-\d+)?)\s*$")
-SEP_RE = re.compile(r"\s+[–—-]\s+")                 # en dash, em dash or hyphen, spaced
+SEP_RE = re.compile(r"\s+[–—-]\s+")  # en dash, em dash or hyphen, spaced
 TRANSLIT_RE = re.compile(r"^(.*?)\s*\(([^()]*[A-Za-zāīūḥṣḍṭẓ][^()]*)\)\s*$")
 BENGALI_RE = re.compile(r"[\u0980-\u09FF]")
 ARABIC_RE = re.compile(r"[\u0600-\u06FF\u0750-\u077F]")
@@ -17,7 +17,6 @@ URL_RE = re.compile(r"https?://[^\s<>\"]+")
 # Same list as abbreviation-replacer.js
 SOURCES = OrderedDict([
     ("AAM", "Al-Adab Al-Mufrad"),
-    ("BM", "Bulugh al-Maram"),
     ("HM", "Hisn al-Muslim"),
     ("JT", "Jami` at-Tirmidhi"),
     ("MA", "Musnad Ahmad"),
@@ -46,29 +45,31 @@ FIELD_MAP = {
     "translation-computer-generated-english": "en_machine",
 }
 
-
 KNOWN_ROLES = set(FIELD_MAP) | {"reference"}
-
 
 # --------------------------------------------------------------------------- errors
 class ParseErrors(list):
     """Problems found while parsing.  Nothing is corrected; every problem is listed instead."""
 
     def add(self, code, line, message, section=None, subsection=None):
-        self.append({"code": code, "line": line, "message": message,
-                     "section": section or "", "subsection": subsection or ""})
+        self.append({
+            "code": code,
+            "line": line,
+            "message": message,
+            "section": section or "",
+            "subsection": subsection or ""
+        })
 
     def lines(self):
-        out = [f"PARSE ERRORS: {len(self)}  (nothing was auto-corrected; fix duas.adoc and run again)",
-               "=" * 78, ""]
+        out = [f"PARSE ERRORS: {len(self)}  (nothing was auto-corrected; fix duas.adoc and run again)", "=" * 78, ""]
         counts = {}
         for e in self:
             counts[e["code"]] = counts.get(e["code"], 0) + 1
         out += [f"  {n:4d}  {code}" for code, n in sorted(counts.items())] + [""]
         for e in sorted(self, key=lambda e: (e["line"] or 0, e["code"])):
             where = e["section"] + (f" > {e['subsection']}" if e["subsection"] else "")
-            out.append(f"duas.adoc line {e['line']}: [{e['code']}] {e['message']}"
-                       + (f"   ({where})" if where else ""))
+            out.append(f"duas.adoc line {e['line']}: [{e['code']}] {e['message']}" +
+                       (f"   ({where})" if where else ""))
         return out
 
     def write(self, layer_dir):
@@ -83,34 +84,44 @@ class ParseErrors(list):
             w.writerow([e["line"], e["code"], e["section"], e["subsection"], e["message"]])
         (d / "parse-errors.csv").write_text("\ufeff" + buf.getvalue(), encoding="utf-8")
 
-
 # --------------------------------------------------------------------------- helpers
 def expand_abbr(text):
     """'SIM 878' -> 'Sunan Ibn Majah 878' (only when a number follows) and '(T)' / '(N)'."""
     text = re.sub(rf"\b({ABBR_ALT})(?=\s+\d)", lambda m: SOURCES[m.group(1)], text)
     return re.sub(r"\((T|N)\)", lambda m: f"({SUFFIXES[m.group(1)]})", text)
 
-
 def lang_of(text):
     return "bn" if BENGALI_RE.search(text) else "en"
-
 
 def extract_urls(text):
     """Return (text_without_urls, [urls])."""
     urls = [u.rstrip(".,;:)”’'") for u in URL_RE.findall(text)]
     rest = URL_RE.sub("", text)
     rest = re.sub(r"\s{2,}", " ", rest).strip()
-    if urls:                       # only trim leftover separators where a URL was cut out
+    if urls:  # only trim leftover separators where a URL was cut out
         rest = rest.strip(" \t-–|:;,")
     return rest, urls
 
-
 def new_entry(section, subsection, subsubsection):
-    return {"section": section, "subsection": subsection, "subsubsection": subsubsection,
-            "references": [], "labels": [], "notes": [], "heading_notes": [], "heading_content": [],
-            "arabic_items": [], "word_groups": [], "transliteration": "", "line": 0, "seen": set(),
-            "bn": "", "en": "", "bn_machine": "", "en_machine": ""}
-
+    return {
+        "section": section,
+        "subsection": subsection,
+        "subsubsection": subsubsection,
+        "references": [],
+        "labels": [],
+        "notes": [],
+        "heading_notes": [],
+        "heading_content": [],
+        "arabic_items": [],
+        "word_groups": [],
+        "transliteration": "",
+        "line": 0,
+        "seen": set(),
+        "bn": "",
+        "en": "",
+        "bn_machine": "",
+        "en_machine": ""
+    }
 
 # --------------------------------------------------------------------------- word-by-word
 def parse_word_line(line):
@@ -129,7 +140,6 @@ def parse_word_line(line):
         word["en"] = parts[2].strip()
     return word
 
-
 def group_to_lines(rows):
     """One blank-line-separated group of rows -> list of grid lines.
 
@@ -147,22 +157,21 @@ def group_to_lines(rows):
             plain = []
 
     for w in rows:
-        if "en" not in w and "tr" in w:             # single word waiting for its phrase row
+        if "en" not in w and "tr" in w:  # single word waiting for its phrase row
             pending.append(w)
-        elif pending and "en" in w:                  # phrase row closes the pending words
+        elif pending and "en" in w:  # phrase row closes the pending words
             flush_plain()
             phrase = {k: w[k] for k in ("bn", "en") if k in w}
             lines.append({"words": pending, "phrase": phrase})
             pending = []
         else:
-            if pending:                              # pending words that never got a phrase row
+            if pending:  # pending words that never got a phrase row
                 plain.extend(pending)
                 pending = []
             plain.append(w)
     plain.extend(pending)
     flush_plain()
     return lines
-
 
 def _iter_content_groups(node):
     """Yield (block title, lines, first source line) from a role-bearing node."""
@@ -195,7 +204,6 @@ def _iter_content_groups(node):
         for child in node.children:
             yield from _iter_content_groups(child)
 
-
 def _node_text(node):
     """Flatten text from a compound AsciiDoc block without interpreting inline markup."""
     if node.kind == "paragraph":
@@ -206,11 +214,11 @@ def _node_text(node):
         return "\n".join(node.text).strip()
     return "\n\n".join(text for child in node.children if (text := _node_text(child)))
 
-
 def _note_paragraphs(node):
     """Body of a NOTE block as a list of paragraphs. Blank-line paragraph breaks are kept;
     each list item becomes its own paragraph with a bullet / number."""
     out = []
+
     def walk(n):
         if n.kind == "paragraph":
             out.append(" ".join(t.strip() for t in n.text).strip())
@@ -223,9 +231,9 @@ def _note_paragraphs(node):
                 walk(c)
         elif n.text:
             out.append(" ".join(t.strip() for t in n.text).strip())
+
     walk(node)
     return [t for t in out if t]
-
 
 def _renderable_block(node):
     """Convert a small set of ordinary AsciiDoc blocks into JSON-ready content."""
@@ -243,15 +251,27 @@ def _renderable_block(node):
     if node.kind == "delimited":
         if node.block_type == "sidebar" or node.attributes.style == "sidebar" \
                 or "sidebar" in node.attributes.roles:
-            return {"type": "sidebar", "title": node.title or "",
-                    "blocks": [_renderable_block(child) for child in node.children]}
-        if node.block_type == "example" and node.attributes.style in {"NOTE", "TIP", "IMPORTANT", "WARNING", "CAUTION"}:
-            return {"type": "admonition", "style": node.attributes.style,
-                    "title": node.title or "", "text": _node_text(node),
-                    "paragraphs": _note_paragraphs(node)}
+            return {
+                "type": "sidebar",
+                "title": node.title or "",
+                "blocks": [_renderable_block(child) for child in node.children]
+            }
+        if node.block_type == "example" and node.attributes.style in {
+                "NOTE", "TIP", "IMPORTANT", "WARNING", "CAUTION"
+        }:
+            return {
+                "type": "admonition",
+                "style": node.attributes.style,
+                "title": node.title or "",
+                "text": _node_text(node),
+                "paragraphs": _note_paragraphs(node)
+            }
         if node.block_type in {"open", "quote", "example"}:
-            return {"type": node.block_type, "title": node.title or "",
-                    "blocks": [_renderable_block(child) for child in node.children]}
+            return {
+                "type": node.block_type,
+                "title": node.title or "",
+                "blocks": [_renderable_block(child) for child in node.children]
+            }
         if node.text:
             return {"type": "paragraph", "text": "\n".join(node.text).strip()}
     if node.kind == "thematic_break":
@@ -260,11 +280,8 @@ def _renderable_block(node):
         return {"type": "paragraph", "text": "\n".join(node.text)}
     return {"type": "paragraph", "text": _node_text(node)}
 
-
 def _renderable_list_item(item):
-    return {"text": item["text"],
-            "children": [_renderable_list_item(child) for child in item.get("children", [])]}
-
+    return {"text": item["text"], "children": [_renderable_list_item(child) for child in item.get("children", [])]}
 
 def interpret_document(document, errors):
     """Interpret syntax-tree nodes using this project's custom AsciiDoc classes.
@@ -285,8 +302,8 @@ def interpret_document(document, errors):
         errors.add(code, line, message, section, subsection)
 
     def has_content(e):
-        return any(e[k] for k in ("arabic_items", "word_groups", "transliteration",
-                                  "bn", "en", "bn_machine", "en_machine"))
+        return any(e[k]
+                   for k in ("arabic_items", "word_groups", "transliteration", "bn", "en", "bn_machine", "en_machine"))
 
     def add_stray(node):
         text = _node_text(node)
@@ -294,8 +311,13 @@ def interpret_document(document, errors):
             text = f".{node.title}\n{text}".strip()
         if not text:
             return
-        stray_nodes.append({"line": node.line, "last_line": node.line + max(0, len(text.splitlines()) - 1),
-                            "text": text, "first": text.splitlines()[0][:70]})
+        stray_nodes.append({
+            "line": node.line,
+            "last_line": node.line + max(0,
+                                         len(text.splitlines()) - 1),
+            "text": text,
+            "first": text.splitlines()[0][:70]
+        })
 
     for node in document.blocks:
         if node.kind == "directive":
@@ -331,13 +353,13 @@ def interpret_document(document, errors):
             groups = list(_iter_content_groups(node))
             nonempty = any(any(line.strip() for line in lines) or title for title, lines, _ in groups)
             if role not in KNOWN_ROLES:
-                err("UNKNOWN_ROLE", tag_line,
-                    f"[.{role}] is not a known role; its content is not used")
+                err("UNKNOWN_ROLE", tag_line, f"[.{role}] is not a known role; its content is not used")
                 continue
 
             if role == "reference":
                 if entry is not None and not has_content(entry):
-                    err("CONSECUTIVE_REFERENCE_BLOCKS", tag_line,
+                    err(
+                        "CONSECUTIVE_REFERENCE_BLOCKS", tag_line,
                         "[.reference] follows another [.reference] with no dua content in between "
                         f"(previous one at line {entry['line']})")
                 if entry is None or has_content(entry):
@@ -365,14 +387,16 @@ def interpret_document(document, errors):
 
             if entry is None:
                 if nonempty:
-                    err("BLOCK_OUTSIDE_ENTRY", tag_line,
+                    err(
+                        "BLOCK_OUTSIDE_ENTRY", tag_line,
                         f"[.{role}] has content but no [.reference] before it under this heading; "
                         "the content belongs to no dua")
                 continue
 
             if nonempty:
                 if role in entry["seen"]:
-                    err("DUPLICATE_BLOCK", tag_line,
+                    err(
+                        "DUPLICATE_BLOCK", tag_line,
                         f"[.{role}] appears twice in the dua that starts at line {entry['line']}; "
                         "the blocks are not merged")
                 entry["seen"].add(role)
@@ -434,17 +458,15 @@ def interpret_document(document, errors):
             if entry is not None and body:
                 entry["notes"].extend(_note_paragraphs(node))
             elif body:
-                pending_heading_content.append({"level": heading_level,
-                                                "block": _renderable_block(node)})
+                pending_heading_content.append({"level": heading_level, "block": _renderable_block(node)})
             continue
 
-        is_sidebar = ((node.kind == "delimited" and node.block_type == "sidebar") or
-                      (node.kind == "paragraph" and
-                       (node.attributes.style == "sidebar" or "sidebar" in node.attributes.roles)))
+        is_sidebar = ((node.kind == "delimited" and node.block_type == "sidebar")
+                      or (node.kind == "paragraph" and
+                          (node.attributes.style == "sidebar" or "sidebar" in node.attributes.roles)))
         if is_sidebar:
             if section is not None:
-                pending_heading_content.append({"level": heading_level,
-                                                "block": _renderable_block(node)})
+                pending_heading_content.append({"level": heading_level, "block": _renderable_block(node)})
             else:
                 add_stray(node)
             continue
@@ -478,14 +500,13 @@ def interpret_document(document, errors):
         else:
             merged.append(dict(item))
     for item in merged:
-        where = (f"lines {item['line']}-{item['last_line']}" if item["last_line"] != item["line"]
-                 else f"line {item['line']}")
+        where = (f"lines {item['line']}-{item['last_line']}"
+                 if item["last_line"] != item["line"] else f"line {item['line']}")
         errors.add("STRAY_TEXT", item["line"],
-                   f"text ({where}) belongs to no block and is not used; starts with {item['first']!r}",
-                   section, subsection)
+                   f"text ({where}) belongs to no block and is not used; starts with {item['first']!r}", section,
+                   subsection)
 
     return document.title, entries
-
 
 def parse_adoc(path, errors):
     """Compatibility wrapper: parse source syntax, then interpret the project's roles."""
@@ -495,11 +516,10 @@ def parse_adoc(path, errors):
         errors.add(diagnostic.code, diagnostic.line, diagnostic.message)
     return interpret_document(document, errors)
 
-
 # --------------------------------------------------------------------------- references
 def build_reference(e):
     """Turn raw reference/label/note lines into a structured reference block."""
-    sources = OrderedDict()       # abbr or 'Quran' -> {"name", "abbr", "numbers"}
+    sources = OrderedDict()  # abbr or 'Quran' -> {"name", "abbr", "numbers"}
     other, comments, links = [], [], []
 
     def add_source(key, name, number):
@@ -520,11 +540,11 @@ def build_reference(e):
             number = ma.group(2) + (f" ({SUFFIXES[ma.group(3)]})" if ma.group(3) else "")
             add_source(ma.group(1), SOURCES[ma.group(1)], number)
         elif NAME_NUM_RE.match(text) and NAME_NUM_RE.match(text).group(1) in NAME_TO_ABBR:
-            nm = NAME_NUM_RE.match(text)               # full book name + number, e.g. "Musnad Ahmad 23355"
+            nm = NAME_NUM_RE.match(text)  # full book name + number, e.g. "Musnad Ahmad 23355"
             add_source(NAME_TO_ABBR[nm.group(1)], nm.group(1), nm.group(2))
         else:
             ml = ABBR_LEAD_RE.match(text)
-            if ml:                                     # abbreviation followed by free text
+            if ml:  # abbreviation followed by free text
                 text = f"{SOURCES[ml.group(1)]} {ml.group(2)}"
             text = re.sub(r"\((T|N)\)", lambda m: f"({SUFFIXES[m.group(1)]})", text)
             if len(text) > 90 or (len(text) > 50 and text.endswith(".")):
@@ -553,20 +573,24 @@ def build_reference(e):
             seen.add(u)
             uniq_links.append(u)
 
-    ref = {"labels": labels, "sources": list(sources.values()), "other": other,
-           "comments": comments, "links": uniq_links}
+    ref = {
+        "labels": labels,
+        "sources": list(sources.values()),
+        "other": other,
+        "comments": comments,
+        "links": uniq_links
+    }
     ref = {k: v for k, v in ref.items() if v}
     return ref, notes
-
 
 # --------------------------------------------------------------------------- conversion
 def note_obj(text):
     text, _ = extract_urls(expand_abbr(text))
     return {"text": text, "lang": lang_of(text)}
 
-
 def build_dua_content(e, errors):
     """Arabic lines (+ inline notes) and word-by-word items of one entry."""
+
     def err(code, line, message):
         errors.add(code, line, message, e["section"], e["subsection"])
 
@@ -574,9 +598,9 @@ def build_dua_content(e, errors):
     for it in e["arabic_items"]:
         if "ar" in it:
             lines.append(it["ar"])
-        else:                                   # note after the Arabic line written so far
+        else:  # note after the Arabic line written so far
             key = str(len(lines))
-            if key in notes:                    # two notes at the same place: NOT merged
+            if key in notes:  # two notes at the same place: NOT merged
                 err("TWO_NOTES_AT_SAME_PLACE", it["line"],
                     "a second note in [.arabic-text] with no Arabic line between it and the previous note")
             else:
@@ -587,9 +611,10 @@ def build_dua_content(e, errors):
             wbw.append({"note": note_obj(g["note"])})
         else:
             wbw.extend(group_to_lines(g))
-    if not lines:                               # NOT rebuilt from the word rows: report it
+    if not lines:  # NOT rebuilt from the word rows: report it
         if wbw:
-            err("MISSING_ARABIC_TEXT", e["line"],
+            err(
+                "MISSING_ARABIC_TEXT", e["line"],
                 "the dua has word-by-word rows but no [.arabic-text] content; the Arabic text is not "
                 "rebuilt from the word rows")
         else:
@@ -597,27 +622,32 @@ def build_dua_content(e, errors):
                 "no Arabic text and no word-by-word at all: " + "; ".join(e["references"] + e["labels"][:1])[:90])
     return lines, notes, wbw
 
-
 def convert(entries, errors):
     duas = []
     for e in entries:
         lines, anotes, wbw = build_dua_content(e, errors)
         ref, notes = build_reference(e)
-        if not lines:                           # already reported; nothing is guessed to replace it
+        if not lines:  # already reported; nothing is guessed to replace it
             continue
         quran_only = bool(ref.get("sources")) and all(s["abbr"] == "Quran" for s in ref["sources"]) \
             and not ref.get("other")
-        dua = {"id": f"d{len(duas) + 1:03d}",
-               "section": e["section"], "subsection": e["subsection"],
-               "subsubsection": e["subsubsection"],
-               "source_type": "quran" if quran_only else "hadith",
-               "adoc_line": e["line"]}
+        dua = {
+            "id": f"d{len(duas) + 1:03d}",
+            "section": e["section"],
+            "subsection": e["subsection"],
+            "subsubsection": e["subsubsection"],
+            "source_type": "quran" if quran_only else "hadith",
+            "adoc_line": e["line"]
+        }
         if e["heading_notes"]:
-            dua["heading_notes"] = [{"level": h["level"], "text": extract_urls(expand_abbr(h["text"]))[0],
-                                     "lang": lang_of(h["text"])} for h in e["heading_notes"]]
-            for h in e["heading_notes"]:                      # keep their links with the dua
-                ref.setdefault("links", []).extend(u for u in extract_urls(h["text"])[1]
-                                                   if u not in ref.get("links", []))
+            dua["heading_notes"] = [{
+                "level": h["level"],
+                "text": extract_urls(expand_abbr(h["text"]))[0],
+                "lang": lang_of(h["text"])
+            } for h in e["heading_notes"]]
+            for h in e["heading_notes"]:  # keep their links with the dua
+                ref.setdefault("links",
+                               []).extend(u for u in extract_urls(h["text"])[1] if u not in ref.get("links", []))
         if e.get("heading_content"):
             dua["heading_content"] = e["heading_content"]
         if notes:
@@ -636,5 +666,3 @@ def convert(entries, errors):
             dua["reference"] = ref
         duas.append(dua)
     return duas
-
-
