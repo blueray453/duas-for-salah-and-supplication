@@ -4727,10 +4727,11 @@ Glory be to Allah the number of His creation, glory be to Allah the number of Hi
 
 [.reference]
 .Allah will forgive him, even if he fled from battle
+SD 1517
 JT 3577
 
 [.arabic-text]
-أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ الَّذِي لاَ إِلَهَ إِلاَّ هُوَ الْحَىَّ الْقَيُّومَ وَأَتُوبُ إِلَيْهِ
+أَسْتَغْفِرُ اللَّهَ الَّذِي لاَ إِلَهَ إِلاَّ هُوَ الْحَىُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ
 
 [.word-by-word]
 --
