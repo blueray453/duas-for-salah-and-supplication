@@ -4708,44 +4708,6 @@ All praise is due to Allah to the number of everything He has created. All prais
 --
 
 [.reference]
-.recited four words three times
-RAS 1433
-SD 1503
-
-[.arabic-text]
-سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ
-
-[.word-by-word]
---
-سُبْحَانَ اللَّهِ – আল্লাহর পবিত্রতা ঘোষণা করছি – Glory be to Allah
-وَبِحَمْدِهِ – এবং তাঁর প্রশংসাসহ – And with His praise
-عَدَدَ خَلْقِهِ – তাঁর সৃষ্টির সমান সংখ্যক – Equal to the number of His creation
-وَرِضَا نَفْسِهِ – তাঁর নিজ মর্জির সমান – And in accordance with His pleasure
-وَزِنَةَ عَرْشِهِ – তাঁর আরশের ওজনের সমান – Equal to the weight of His Throne
-وَمِدَادَ كَلِمَاتِهِ – এবং তাঁর বাণীসমূহের সমান সংখ্যক – Equal to the ink (extent) of His words
---
-
-[.translation-bangla]
---
-আল্লাহর সপ্রশংস পবিত্রতা ঘোষণা করি; তাঁর সৃষ্টির সমান সংখ্যক, তাঁর নিজ মর্জি অনুযায়ী, তাঁর আরশের ওজন বরাবর ও তাঁর বাণীসমূহের সমান সংখ্যক প্রশংসা।
---
-
-[.translation-computer-generated-bangla]
---
-আল্লাহর সপ্রশংস পবিত্রতা ঘোষণা করি; তাঁর সৃষ্টির সমান সংখ্যক, তাঁর নিজ মর্জি অনুযায়ী, তাঁর আরশের ওজন বরাবর, এবং তাঁর বাণীসমূহের সমান সংখ্যক প্রশংসা।
---
-
-[.translation-english]
---
-Allah is free from imperfection and I begin with His praise, as many times as the number of His creatures, in accordance with His Good Pleasure, equal to the weight of His Throne and equal to the ink that may be used in recording the words (for His Praise)
---
-
-[.translation-computer-generated-english]
---
-Glory be to Allah and praise be to Him; as many times as the number of His creation, according to His pleasure, equal to the weight of His Throne, and equal to the ink (extent) of His words.
---
-
-[.reference]
 SAN 1352
 
 [.arabic-text]
@@ -4759,6 +4721,7 @@ Glory be to Allah the number of His creation, glory be to Allah the number of Hi
 [.reference]
 .3 Times
 SM 2726a
+SD 1503
 
 [.arabic-text]
 --
