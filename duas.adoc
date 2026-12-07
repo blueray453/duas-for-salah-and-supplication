@@ -4564,8 +4564,6 @@ O Allah, Creator of the heavens and the earth, Knower of the unseen and the seen
 
 == Regular Zikir
 
-NOTE: Sunan Abi Dawud 5082: Reciting them three times morning and evening: Surah Ikhlas, Falaq, Naas
-
 [.reference]
 .After Duha (sunrise to 11 noon), a hundred times
 AAM 619
@@ -7264,6 +7262,10 @@ NOTE: The Use of Zam-Zam Water
 
 NOTE: According to Sahih Muslim 389c, Say Azan
 ====
+
+NOTE: Sunan Abi Dawud 5082: Reciting them three times morning and evening: Surah Ikhlas, Falaq, Naas
+
+NOTE: al-Mustadrak al-Hakim 2064: Whoever says it in the morning is protected from the jinn until evening, and whoever says it in the evening is protected from them until morning. Al-Hakim graded its chain sahih, and al-Albani graded it sahih.
 
 [.reference]
 .No Grade: https://sunnah.com/urn/7545205
