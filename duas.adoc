@@ -4751,6 +4751,35 @@ JT 3577
 I seek forgiveness from Allah, the Magnificent, whom there is none worthy of worship but Him, the Living, Al-Qayyum, and I repent to him
 --
 
+[.reference]
+SM 484d
+
+[.arabic-text]
+--
+سُبْحَانَ اللَّهِ وَبِحَمْدِهِ أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ
+--
+
+[.word-by-word]
+--
+--
+
+[.translation-bangla]
+--
+--
+
+[.translation-computer-generated-bangla]
+--
+--
+
+[.translation-english]
+--
+Hallowed be Allah and with His praise, I seek the forgiveness of Allah and return to Him.
+--
+
+[.translation-computer-generated-english]
+--
+--
+
 [.translation-computer-generated-english]
 --
 --
