@@ -4412,47 +4412,14 @@ Muwatta Malik Book 51, Hadith 1743 (No Grade)
 أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ
 
 [.reference]
-.Protection Against Saitan: In the morning and evening
-SIM 3867
-
-NOTE: আবূ দাউদ ৫০৭৭, আহমাদ ১৬১৪৭, আত-তালীকুর রাগীব ১/২২৭, ২২৮। তাহকীক আলবানীঃ সহীহ। উক্ত হাদিসের রাবী সুহায়ল বিন আবু সালিহ সম্পর্কে মুহাম্মাদ বিন সাঈদ বলেন, তিনি সিকাহ। সুফইয়ান বিন উয়াইনাহ বলেন, সাবত। আহমাদ বিন হাম্বল বলেন, তার বর্ণিত হাদিস সহিহ নয়। ইমাম নাসাঈ বলেন, কোন সমস্যা নেই। ইবনু আদী বলেন, তার খবর মাকবুল বা গ্রহণযোগ্য। ইবনু হিব্বান বলেন, তিনি সিকাহ তবে অন্যত্র বলেন, তিনি হাদিস বর্ণনায় ভুল করেন। (তাহযীবুল কামালঃ রাবী নং ২৬২৯, ১২/২২৩ নং পৃষ্ঠা)
+.one hundred times will get the same reward as given for manumitting ten slaves; and one hundred good deeds will be written in his accounts, and one hundred sins will be deducted from his accounts, and it (his saying) will be a shield for him from Satan on that day till night, and nobody will be able to do a better deed except the one who does more than he.
+SAB 6403
 
 [.arabic-text]
-لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ
-
-[.word-by-word]
---
-لاَ إِلَهَ – কোনো উপাস্য নেই – None has the right to be worshipped
-إِلاَّ اللَّهُ – আল্লাহ ছাড়া – Except Allah
-
-وَحْدَهُ – তিনি একক – Alone
-لاَ شَرِيكَ لَهُ – তাঁর কোনো অংশীদার নেই – With no partner or associate
-
-لَهُ الْمُلْكُ – তাঁরই রাজত্ব – His is the dominion
-وَلَهُ الْحَمْدُ – এবং তাঁর জন্যই সমস্ত প্রশংসা – And to Him belongs all praise
-وَهُوَ – এবং তিনি – And He
-عَلَى كُلِّ شَىْءٍ – সমস্ত বিষয়ে – Over all things
-قَدِيرٌ – ক্ষমতাবান – Is Able
---
-
-[.translation-bangla]
---
-আল্লাহ ব্যতীত কোন ইলাহ নই, তিনি এক, তাঁর কোন শরীক নাই, রাজত্ব-সার্বভোমত্ব তাঁর, সমস্ত প্রশংসা তাঁর জন্য, তিনি সর্ববিষয়ে শক্তিমান
---
-
-[.translation-computer-generated-bangla]
---
-আল্লাহ ছাড়া আর কোনো উপাস্য নেই, তিনি একক, তাঁর কোনো অংশীদার নেই। তাঁরই রাজত্ব এবং সমস্ত প্রশংসা তাঁরই জন্য, এবং তিনি সমস্ত বিষয়ে ক্ষমতাবান।
---
+لاَ إِلَهَ إِلاَّ اللَّهُ، وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهْوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ
 
 [.translation-english]
 --
-None has the right to be worshipped but Allah alone, with no partner or associate. His is the dominion and all praise is to Him, and He is Able to all things
---
-
-[.translation-computer-generated-english]
---
-None has the right to be worshipped but Allah alone, with no partner or associate. His is the dominion, and all praise is to Him, and He is Able to do all things.
 --
 
 [.reference]
@@ -4655,13 +4622,6 @@ JT 3525
 
 [.arabic-text]
 يَا ذَا الْجَلاَلِ وَالإِكْرَامِ
-
-[.reference]
-.Weak
-JT 3585
-
-[.arabic-text]
-لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
 
 [.reference]
 .Weak: Allah will forgive you, even if you were already forgiven
