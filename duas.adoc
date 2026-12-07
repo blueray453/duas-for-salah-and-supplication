@@ -8063,6 +8063,8 @@ SIM 721
 [.arabic-text]
 وَأَنَا أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ رَضِيتُ بِاللَّهِ رَبًّا وَبِالإِسْلاَمِ دِينًا وَبِمُحَمَّدٍ نَبِيًّا
 
+NOTE: When the caller says "Ash-hadu anna Muhammadan Rasulullah". Right at this pause—before the caller moves on to "Hayya 'alas-Salah"
+
 [.word-by-word]
 --
 --
