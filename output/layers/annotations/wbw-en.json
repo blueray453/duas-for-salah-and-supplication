@@ -3710,33 +3710,6 @@
  "d104:3:17": {
   "t": "You"
  },
- "d109:1:1": {
-  "t": "None has the right to be worshipped"
- },
- "d109:1:2": {
-  "t": "Except Allah"
- },
- "d109:2:1": {
-  "t": "Alone"
- },
- "d109:2:2": {
-  "t": "With no partner or associate"
- },
- "d109:3:1": {
-  "t": "His is the dominion"
- },
- "d109:3:2": {
-  "t": "And to Him belongs all praise"
- },
- "d109:3:3": {
-  "t": "And He"
- },
- "d109:3:4": {
-  "t": "Over all things"
- },
- "d109:3:5": {
-  "t": "Is Able"
- },
  "d110:1:1": {
   "t": "O Allah"
  },
@@ -3848,128 +3821,56 @@
  "d111:1:11": {
   "t": "The All-Knowing"
  },
- "d121:1:1": {
-  "t": "Glory be to Allah"
- },
- "d121:1:2": {
-  "t": "And with His praise"
- },
- "d121:1:3": {
-  "t": "Equal to the number of His creation"
- },
- "d121:1:4": {
-  "t": "And in accordance with His pleasure"
- },
- "d121:1:5": {
-  "t": "Equal to the weight of His Throne"
- },
- "d121:1:6": {
-  "t": "Equal to the ink (extent) of His words"
- },
- "d124:1:1": {
-  "t": "O Allah"
- },
- "d124:1:2": {
-  "t": "You are my Lord"
- },
- "d124:1:3": {
-  "t": "There is no god but You"
- },
- "d124:2:1": {
-  "t": "You created me"
- },
- "d124:2:2": {
-  "t": "I am Your servant"
- },
- "d124:2:3": {
-  "t": "I am faithful to my covenant with You"
- },
- "d124:2:4": {
-  "t": "And Your promise as much as I can"
- },
- "d124:3:1": {
-  "t": "I seek refuge in You"
- },
- "d124:3:2": {
-  "t": "From the evil of what I have done"
- },
- "d124:4:1": {
-  "t": "I acknowledge"
- },
- "d124:4:2": {
-  "t": "Your blessings upon me"
- },
- "d124:4:3": {
-  "t": "And I confess"
- },
- "d124:4:4": {
-  "t": "My sins"
- },
- "d124:5:1": {
-  "t": "So forgive me"
- },
- "d124:5:2": {
-  "t": "For indeed"
- },
- "d124:5:3": {
-  "t": "None can forgive sins"
- },
- "d124:5:4": {
-  "t": "Except You"
- },
  "d125:1:1": {
   "t": "O Allah"
  },
  "d125:1:2": {
-  "t": "Forgive me"
+  "t": "You are my Lord"
  },
  "d125:1:3": {
-  "t": "My mistakes"
- },
- "d125:1:4": {
-  "t": "And my ignorance"
- },
- "d125:1:5": {
-  "t": "And my excessiveness"
- },
- "d125:1:6": {
-  "t": "In my affairs"
+  "t": "There is no god but You"
  },
  "d125:2:1": {
-  "t": "And whatever"
+  "t": "You created me"
  },
  "d125:2:2": {
-  "t": "You"
+  "t": "I am Your servant"
  },
  "d125:2:3": {
-  "t": "Know better"
+  "t": "I am faithful to my covenant with You"
  },
  "d125:2:4": {
-  "t": "Than me"
+  "t": "And Your promise as much as I can"
  },
  "d125:3:1": {
-  "t": "O Allah"
+  "t": "I seek refuge in You"
  },
  "d125:3:2": {
-  "t": "Forgive me"
+  "t": "From the evil of what I have done"
  },
- "d125:3:3": {
-  "t": "My joking"
+ "d125:4:1": {
+  "t": "I acknowledge"
  },
- "d125:3:4": {
-  "t": "And my seriousness"
+ "d125:4:2": {
+  "t": "Your blessings upon me"
  },
- "d125:3:5": {
-  "t": "And my mistakes"
+ "d125:4:3": {
+  "t": "And I confess"
  },
- "d125:3:6": {
-  "t": "And my intentional sins"
+ "d125:4:4": {
+  "t": "My sins"
  },
- "d125:3:7": {
-  "t": "And all of that"
+ "d125:5:1": {
+  "t": "So forgive me"
  },
- "d125:3:8": {
-  "t": "Is within me"
+ "d125:5:2": {
+  "t": "For indeed"
+ },
+ "d125:5:3": {
+  "t": "None can forgive sins"
+ },
+ "d125:5:4": {
+  "t": "Except You"
  },
  "d126:1:1": {
   "t": "O Allah"
@@ -3978,25 +3879,28 @@
   "t": "Forgive me"
  },
  "d126:1:3": {
-  "t": "My sin"
+  "t": "My mistakes"
  },
  "d126:1:4": {
   "t": "And my ignorance"
  },
  "d126:1:5": {
-  "t": "And my transgression"
+  "t": "And my excessiveness"
  },
  "d126:1:6": {
   "t": "In my affairs"
  },
  "d126:2:1": {
-  "t": "And what"
+  "t": "And whatever"
  },
  "d126:2:2": {
   "t": "You"
  },
  "d126:2:3": {
-  "t": "Know better than me"
+  "t": "Know better"
+ },
+ "d126:2:4": {
+  "t": "Than me"
  },
  "d126:3:1": {
   "t": "O Allah"
@@ -4005,16 +3909,16 @@
   "t": "Forgive me"
  },
  "d126:3:3": {
-  "t": "My seriousness"
+  "t": "My joking"
  },
  "d126:3:4": {
-  "t": "And my jesting"
+  "t": "And my seriousness"
  },
  "d126:3:5": {
-  "t": "And my mistake"
+  "t": "And my mistakes"
  },
  "d126:3:6": {
-  "t": "And my intentional deed"
+  "t": "And my intentional sins"
  },
  "d126:3:7": {
   "t": "And all of that"
@@ -4022,404 +3926,407 @@
  "d126:3:8": {
   "t": "Is within me"
  },
- "d126:4:1": {
-  "t": "O Allah"
- },
- "d126:4:2": {
-  "t": "Forgive me"
- },
- "d126:4:3": {
-  "t": "What I have done before"
- },
- "d126:4:4": {
-  "t": "And what I will do later"
- },
- "d126:4:5": {
-  "t": "What I have done in secret"
- },
- "d126:4:6": {
-  "t": "And what I have done openly"
- },
- "d126:5:1": {
-  "t": "And what You"
- },
- "d126:5:2": {
-  "t": "Know better than me"
- },
- "d126:5:3": {
-  "t": "You are the One who brings forward"
- },
- "d126:5:4": {
-  "t": "And You are the One who delays"
- },
- "d126:5:5": {
-  "t": "And You"
- },
- "d126:5:6": {
-  "t": "Over all things"
- },
- "d126:5:7": {
-  "t": "Capable"
- },
  "d127:1:1": {
-  "t": "হে আল্লাহ!"
+  "t": "O Allah"
  },
  "d127:1:2": {
-  "t": "নিশ্চয়ই আপনি ক্ষমাশীল"
+  "t": "Forgive me"
  },
- "d128:1:1": {
+ "d127:1:3": {
+  "t": "My sin"
+ },
+ "d127:1:4": {
+  "t": "And my ignorance"
+ },
+ "d127:1:5": {
+  "t": "And my transgression"
+ },
+ "d127:1:6": {
+  "t": "In my affairs"
+ },
+ "d127:2:1": {
+  "t": "And what"
+ },
+ "d127:2:2": {
+  "t": "You"
+ },
+ "d127:2:3": {
+  "t": "Know better than me"
+ },
+ "d127:3:1": {
   "t": "O Allah"
  },
+ "d127:3:2": {
+  "t": "Forgive me"
+ },
+ "d127:3:3": {
+  "t": "My seriousness"
+ },
+ "d127:3:4": {
+  "t": "And my jesting"
+ },
+ "d127:3:5": {
+  "t": "And my mistake"
+ },
+ "d127:3:6": {
+  "t": "And my intentional deed"
+ },
+ "d127:3:7": {
+  "t": "And all of that"
+ },
+ "d127:3:8": {
+  "t": "Is within me"
+ },
+ "d127:4:1": {
+  "t": "O Allah"
+ },
+ "d127:4:2": {
+  "t": "Forgive me"
+ },
+ "d127:4:3": {
+  "t": "What I have done before"
+ },
+ "d127:4:4": {
+  "t": "And what I will do later"
+ },
+ "d127:4:5": {
+  "t": "What I have done in secret"
+ },
+ "d127:4:6": {
+  "t": "And what I have done openly"
+ },
+ "d127:5:1": {
+  "t": "And what You"
+ },
+ "d127:5:2": {
+  "t": "Know better than me"
+ },
+ "d127:5:3": {
+  "t": "You are the One who brings forward"
+ },
+ "d127:5:4": {
+  "t": "And You are the One who delays"
+ },
+ "d127:5:5": {
+  "t": "And You"
+ },
+ "d127:5:6": {
+  "t": "Over all things"
+ },
+ "d127:5:7": {
+  "t": "Capable"
+ },
+ "d128:1:1": {
+  "t": "হে আল্লাহ!"
+ },
  "d128:1:2": {
-  "t": "Indeed, I"
- },
- "d128:1:3": {
-  "t": "Seek refuge"
- },
- "d128:1:4": {
-  "t": "In You"
- },
- "d128:1:5": {
-  "t": "From"
- },
- "d128:1:6": {
-  "t": "Associate (anything as partner)"
- },
- "d128:1:7": {
-  "t": "With You"
- },
- "d128:1:8": {
-  "t": "While I"
- },
- "d128:1:9": {
-  "t": "Know"
- },
- "d128:1:10": {
-  "t": "And I seek Your forgiveness"
- },
- "d128:1:11": {
-  "t": "For what"
- },
- "d128:1:12": {
-  "t": "Not"
- },
- "d128:1:13": {
-  "t": "I know"
+  "t": "নিশ্চয়ই আপনি ক্ষমাশীল"
  },
  "d129:1:1": {
   "t": "O Allah"
  },
  "d129:1:2": {
-  "t": "Purify"
+  "t": "Indeed, I"
  },
  "d129:1:3": {
-  "t": "My heart"
+  "t": "Seek refuge"
  },
  "d129:1:4": {
-  "t": "From"
+  "t": "In You"
  },
  "d129:1:5": {
-  "t": "Hypocrisy"
+  "t": "From"
  },
  "d129:1:6": {
-  "t": "And my actions"
+  "t": "Associate (anything as partner)"
  },
  "d129:1:7": {
-  "t": "From"
+  "t": "With You"
  },
  "d129:1:8": {
-  "t": "Showing off (insincerity)"
+  "t": "While I"
  },
  "d129:1:9": {
-  "t": "And my tongue"
- },
- "d129:1:10": {
-  "t": "From"
- },
- "d129:1:11": {
-  "t": "Lies"
- },
- "d129:1:12": {
-  "t": "And my eyes"
- },
- "d129:1:13": {
-  "t": "From"
- },
- "d129:1:14": {
-  "t": "Deception"
- },
- "d129:1:15": {
-  "t": "For surely You"
- },
- "d129:1:16": {
   "t": "Know"
  },
- "d129:1:17": {
-  "t": "Deception"
+ "d129:1:10": {
+  "t": "And I seek Your forgiveness"
  },
- "d129:1:18": {
-  "t": "Of the eyes"
+ "d129:1:11": {
+  "t": "For what"
  },
- "d129:1:19": {
-  "t": "And what"
+ "d129:1:12": {
+  "t": "Not"
  },
- "d129:1:20": {
-  "t": "Conceals"
- },
- "d129:1:21": {
-  "t": "In the hearts (chests)"
+ "d129:1:13": {
+  "t": "I know"
  },
  "d130:1:1": {
   "t": "O Allah"
  },
  "d130:1:2": {
-  "t": "The Turner"
+  "t": "Purify"
  },
  "d130:1:3": {
-  "t": "Of the hearts"
+  "t": "My heart"
  },
  "d130:1:4": {
-  "t": "Turn"
+  "t": "From"
  },
  "d130:1:5": {
-  "t": "Our hearts"
+  "t": "Hypocrisy"
  },
  "d130:1:6": {
-  "t": "Towards"
+  "t": "And my actions"
  },
  "d130:1:7": {
-  "t": "Your obedience"
+  "t": "From"
+ },
+ "d130:1:8": {
+  "t": "Showing off (insincerity)"
+ },
+ "d130:1:9": {
+  "t": "And my tongue"
+ },
+ "d130:1:10": {
+  "t": "From"
+ },
+ "d130:1:11": {
+  "t": "Lies"
+ },
+ "d130:1:12": {
+  "t": "And my eyes"
+ },
+ "d130:1:13": {
+  "t": "From"
+ },
+ "d130:1:14": {
+  "t": "Deception"
+ },
+ "d130:1:15": {
+  "t": "For surely You"
+ },
+ "d130:1:16": {
+  "t": "Know"
+ },
+ "d130:1:17": {
+  "t": "Deception"
+ },
+ "d130:1:18": {
+  "t": "Of the eyes"
+ },
+ "d130:1:19": {
+  "t": "And what"
+ },
+ "d130:1:20": {
+  "t": "Conceals"
+ },
+ "d130:1:21": {
+  "t": "In the hearts (chests)"
  },
  "d131:1:1": {
   "t": "O Allah"
  },
  "d131:1:2": {
-  "t": "Make firm"
+  "t": "The Turner"
  },
  "d131:1:3": {
-  "t": "My heart"
- },
- "d131:1:4": {
-  "t": "Upon"
- },
- "d131:1:5": {
-  "t": "Your religion"
- },
- "d132:1:1": {
-  "t": "O"
- },
- "d132:1:2": {
-  "t": "One Who makes firm"
- },
- "d132:1:3": {
   "t": "Of the hearts"
  },
- "d132:1:4": {
-  "t": "Make firm"
+ "d131:1:4": {
+  "t": "Turn"
  },
- "d132:1:5": {
+ "d131:1:5": {
   "t": "Our hearts"
  },
- "d132:1:6": {
-  "t": "Upon"
+ "d131:1:6": {
+  "t": "Towards"
  },
- "d132:1:7": {
-  "t": "Your religion"
+ "d131:1:7": {
+  "t": "Your obedience"
  },
- "d134:1:1": {
+ "d132:1:1": {
   "t": "O Allah"
  },
- "d134:1:2": {
-  "t": "Indeed I"
+ "d132:1:2": {
+  "t": "Make firm"
  },
- "d134:1:3": {
-  "t": "seek refuge"
+ "d132:1:3": {
+  "t": "My heart"
  },
- "d134:1:4": {
-  "t": "in You"
+ "d132:1:4": {
+  "t": "Upon"
  },
- "d134:1:5": {
-  "t": "from"
+ "d132:1:5": {
+  "t": "Your religion"
  },
- "d134:1:6": {
-  "t": "knowledge"
+ "d133:1:1": {
+  "t": "O"
  },
- "d134:1:7": {
-  "t": "that does not"
+ "d133:1:2": {
+  "t": "One Who makes firm"
  },
- "d134:1:8": {
-  "t": "benefit"
+ "d133:1:3": {
+  "t": "Of the hearts"
  },
- "d134:1:9": {
-  "t": "and from"
+ "d133:1:4": {
+  "t": "Make firm"
  },
- "d134:1:10": {
-  "t": "supplication"
+ "d133:1:5": {
+  "t": "Our hearts"
  },
- "d134:1:11": {
-  "t": "that does not"
+ "d133:1:6": {
+  "t": "Upon"
  },
- "d134:1:12": {
-  "t": "is heard"
- },
- "d134:1:13": {
-  "t": "and from"
- },
- "d134:1:14": {
-  "t": "a heart"
- },
- "d134:1:15": {
-  "t": "that does not"
- },
- "d134:1:16": {
-  "t": "feel reverence"
- },
- "d134:1:17": {
-  "t": "and from"
- },
- "d134:1:18": {
-  "t": "a self/soul"
- },
- "d134:1:19": {
-  "t": "that does not"
- },
- "d134:1:20": {
-  "t": "feel content"
+ "d133:1:7": {
+  "t": "Your religion"
  },
  "d135:1:1": {
   "t": "O Allah"
  },
  "d135:1:2": {
-  "t": "Make beloved"
+  "t": "Indeed I"
  },
  "d135:1:3": {
-  "t": "To us"
+  "t": "seek refuge"
  },
  "d135:1:4": {
-  "t": "The faith (Iman)"
+  "t": "in You"
  },
  "d135:1:5": {
-  "t": "And beautify it"
+  "t": "from"
  },
  "d135:1:6": {
-  "t": "In"
+  "t": "knowledge"
  },
  "d135:1:7": {
-  "t": "Our hearts"
+  "t": "that does not"
  },
  "d135:1:8": {
-  "t": "And make hateful"
+  "t": "benefit"
  },
  "d135:1:9": {
-  "t": "To us"
+  "t": "and from"
  },
  "d135:1:10": {
-  "t": "Disbelief"
+  "t": "supplication"
  },
  "d135:1:11": {
-  "t": "Wickedness"
+  "t": "that does not"
  },
  "d135:1:12": {
-  "t": "Disobedience"
+  "t": "is heard"
  },
  "d135:1:13": {
-  "t": "And make us"
+  "t": "and from"
  },
  "d135:1:14": {
-  "t": "Among"
+  "t": "a heart"
  },
  "d135:1:15": {
-  "t": "The rightly guided"
+  "t": "that does not"
+ },
+ "d135:1:16": {
+  "t": "feel reverence"
+ },
+ "d135:1:17": {
+  "t": "and from"
+ },
+ "d135:1:18": {
+  "t": "a self/soul"
+ },
+ "d135:1:19": {
+  "t": "that does not"
+ },
+ "d135:1:20": {
+  "t": "feel content"
  },
  "d136:1:1": {
   "t": "O Allah"
  },
  "d136:1:2": {
-  "t": "Show us"
+  "t": "Make beloved"
  },
  "d136:1:3": {
-  "t": "The truth"
+  "t": "To us"
  },
  "d136:1:4": {
-  "t": "As truth"
+  "t": "The faith (Iman)"
  },
  "d136:1:5": {
-  "t": "And"
+  "t": "And beautify it"
  },
  "d136:1:6": {
-  "t": "Provide us"
+  "t": "In"
  },
  "d136:1:7": {
-  "t": "To follow it"
+  "t": "Our hearts"
  },
  "d136:1:8": {
-  "t": "And"
+  "t": "And make hateful"
  },
  "d136:1:9": {
-  "t": "Show us"
+  "t": "To us"
  },
  "d136:1:10": {
-  "t": "The falsehood"
+  "t": "Disbelief"
  },
  "d136:1:11": {
-  "t": "As falsehood"
+  "t": "Wickedness"
  },
  "d136:1:12": {
-  "t": "And"
+  "t": "Disobedience"
  },
  "d136:1:13": {
-  "t": "Provide us"
+  "t": "And make us"
  },
  "d136:1:14": {
-  "t": "To abstain from it"
+  "t": "Among"
+ },
+ "d136:1:15": {
+  "t": "The rightly guided"
  },
  "d137:1:1": {
   "t": "O Allah"
  },
  "d137:1:2": {
-  "t": "I ask You"
+  "t": "Show us"
  },
  "d137:1:3": {
-  "t": "For the doing of good deeds"
+  "t": "The truth"
  },
- "d137:2:1": {
-  "t": "For leaving evil deeds"
+ "d137:1:4": {
+  "t": "As truth"
  },
- "d137:2:2": {
-  "t": "For the love of the poor"
+ "d137:1:5": {
+  "t": "And"
  },
- "d137:3:1": {
-  "t": "For You to forgive me"
+ "d137:1:6": {
+  "t": "Provide us"
  },
- "d137:3:2": {
-  "t": "For You to have mercy on me"
+ "d137:1:7": {
+  "t": "To follow it"
  },
- "d137:4:1": {
-  "t": "And when You will"
+ "d137:1:8": {
+  "t": "And"
  },
- "d137:4:2": {
-  "t": "The trial for a people"
+ "d137:1:9": {
+  "t": "Show us"
  },
- "d137:4:3": {
-  "t": "Then give me death"
+ "d137:1:10": {
+  "t": "The falsehood"
  },
- "d137:4:4": {
-  "t": "Without being affected by the Fitnah"
+ "d137:1:11": {
+  "t": "As falsehood"
  },
- "d137:5:1": {
-  "t": "I ask You"
+ "d137:1:12": {
+  "t": "And"
  },
- "d137:5:2": {
-  "t": "For Your love"
+ "d137:1:13": {
+  "t": "Provide us"
  },
- "d137:5:3": {
-  "t": "And the love of those who love You"
- },
- "d137:5:4": {
-  "t": "The love of deeds"
- },
- "d137:5:5": {
-  "t": "That bring me closer to Your love"
+ "d137:1:14": {
+  "t": "To abstain from it"
  },
  "d138:1:1": {
   "t": "O Allah"
@@ -4428,1333 +4335,1351 @@
   "t": "I ask You"
  },
  "d138:1:3": {
-  "t": "For Your love"
- },
- "d138:1:4": {
-  "t": "And the love of those who love You"
+  "t": "For the doing of good deeds"
  },
  "d138:2:1": {
-  "t": "And the action"
+  "t": "For leaving evil deeds"
  },
  "d138:2:2": {
-  "t": "That will make me attain"
- },
- "d138:2:3": {
-  "t": "Your love"
+  "t": "For the love of the poor"
  },
  "d138:3:1": {
-  "t": "O Allah"
+  "t": "For You to forgive me"
  },
  "d138:3:2": {
-  "t": "Make"
+  "t": "For You to have mercy on me"
  },
- "d138:3:3": {
-  "t": "Your love"
+ "d138:4:1": {
+  "t": "And when You will"
  },
- "d138:3:4": {
-  "t": "More beloved to me"
+ "d138:4:2": {
+  "t": "The trial for a people"
  },
- "d138:3:5": {
-  "t": "Than myself"
+ "d138:4:3": {
+  "t": "Then give me death"
  },
- "d138:3:6": {
-  "t": "And my family"
+ "d138:4:4": {
+  "t": "Without being affected by the Fitnah"
  },
- "d138:3:7": {
-  "t": "And (even) cold water"
- },
- "d140:1:1": {
-  "t": "O Allah"
- },
- "d140:1:2": {
-  "t": "Indeed, I"
- },
- "d140:1:3": {
+ "d138:5:1": {
   "t": "I ask You"
  },
- "d140:1:4": {
-  "t": "Knowledge"
+ "d138:5:2": {
+  "t": "For Your love"
  },
- "d140:1:5": {
-  "t": "Beneficial"
+ "d138:5:3": {
+  "t": "And the love of those who love You"
  },
- "d140:1:6": {
-  "t": "And provision"
+ "d138:5:4": {
+  "t": "The love of deeds"
  },
- "d140:1:7": {
-  "t": "Goodly (pure)"
+ "d138:5:5": {
+  "t": "That bring me closer to Your love"
  },
- "d140:1:8": {
-  "t": "And deeds"
+ "d139:1:1": {
+  "t": "O Allah"
  },
- "d140:1:9": {
-  "t": "Acceptable"
+ "d139:1:2": {
+  "t": "I ask You"
+ },
+ "d139:1:3": {
+  "t": "For Your love"
+ },
+ "d139:1:4": {
+  "t": "And the love of those who love You"
+ },
+ "d139:2:1": {
+  "t": "And the action"
+ },
+ "d139:2:2": {
+  "t": "That will make me attain"
+ },
+ "d139:2:3": {
+  "t": "Your love"
+ },
+ "d139:3:1": {
+  "t": "O Allah"
+ },
+ "d139:3:2": {
+  "t": "Make"
+ },
+ "d139:3:3": {
+  "t": "Your love"
+ },
+ "d139:3:4": {
+  "t": "More beloved to me"
+ },
+ "d139:3:5": {
+  "t": "Than myself"
+ },
+ "d139:3:6": {
+  "t": "And my family"
+ },
+ "d139:3:7": {
+  "t": "And (even) cold water"
  },
  "d141:1:1": {
   "t": "O Allah"
  },
  "d141:1:2": {
-  "t": "No"
+  "t": "Indeed, I"
  },
  "d141:1:3": {
-  "t": "Easy"
+  "t": "I ask You"
  },
  "d141:1:4": {
-  "t": "Except"
- },
- "d141:1:5": {
-  "t": "What"
- },
- "d141:1:6": {
-  "t": "You make"
- },
- "d141:1:7": {
-  "t": "Easy"
- },
- "d141:1:8": {
-  "t": "And You"
- },
- "d141:1:9": {
-  "t": "You make"
- },
- "d141:1:10": {
-  "t": "The difficulty"
- },
- "d141:1:11": {
-  "t": "If"
- },
- "d141:1:12": {
-  "t": "You wish"
- },
- "d141:1:13": {
-  "t": "Easy"
- },
- "d143:1:1": {
-  "t": "O Allah"
- },
- "d143:1:2": {
-  "t": "Indeed, I"
- },
- "d143:1:3": {
-  "t": "Seek refuge"
- },
- "d143:1:4": {
-  "t": "In You"
- },
- "d143:1:5": {
-  "t": "From"
- },
- "d143:1:6": {
-  "t": "Incapacity"
- },
- "d143:1:7": {
-  "t": "And laziness"
- },
- "d143:1:8": {
-  "t": "And cowardice"
- },
- "d143:1:9": {
-  "t": "And miserliness"
- },
- "d143:1:10": {
-  "t": "And old age"
- },
- "d143:1:11": {
-  "t": "And the torment of"
- },
- "d143:1:12": {
-  "t": "The grave"
- },
- "d143:1:13": {
-  "t": "O Allah"
- },
- "d143:1:14": {
-  "t": "Grant"
- },
- "d143:1:15": {
-  "t": "My soul"
- },
- "d143:1:16": {
-  "t": "Its righteousness"
- },
- "d143:1:17": {
-  "t": "And purify it"
- },
- "d143:1:18": {
-  "t": "You are"
- },
- "d143:1:19": {
-  "t": "The Best"
- },
- "d143:1:20": {
-  "t": "Who"
- },
- "d143:1:21": {
-  "t": "Purifies it"
- },
- "d143:1:22": {
-  "t": "You are"
- },
- "d143:1:23": {
-  "t": "Its Guardian"
- },
- "d143:1:24": {
-  "t": "And its Protector"
- },
- "d143:1:25": {
-  "t": "O Allah"
- },
- "d143:1:26": {
-  "t": "Indeed, I"
- },
- "d143:1:27": {
-  "t": "Seek refuge"
- },
- "d143:1:28": {
-  "t": "In You"
- },
- "d143:1:29": {
-  "t": "From"
- },
- "d143:1:30": {
   "t": "Knowledge"
  },
- "d143:1:31": {
-  "t": "That does not"
+ "d141:1:5": {
+  "t": "Beneficial"
  },
- "d143:1:32": {
-  "t": "Benefit"
+ "d141:1:6": {
+  "t": "And provision"
  },
- "d143:1:33": {
-  "t": "And from"
+ "d141:1:7": {
+  "t": "Goodly (pure)"
  },
- "d143:1:34": {
-  "t": "A heart"
+ "d141:1:8": {
+  "t": "And deeds"
  },
- "d143:1:35": {
-  "t": "That does not"
+ "d141:1:9": {
+  "t": "Acceptable"
  },
- "d143:1:36": {
-  "t": "Fear (You)"
+ "d142:1:1": {
+  "t": "O Allah"
  },
- "d143:1:37": {
-  "t": "And from"
+ "d142:1:2": {
+  "t": "No"
  },
- "d143:1:38": {
-  "t": "A soul"
+ "d142:1:3": {
+  "t": "Easy"
  },
- "d143:1:39": {
-  "t": "That does not"
+ "d142:1:4": {
+  "t": "Except"
  },
- "d143:1:40": {
-  "t": "Feel content"
+ "d142:1:5": {
+  "t": "What"
  },
- "d143:1:41": {
-  "t": "And from"
+ "d142:1:6": {
+  "t": "You make"
  },
- "d143:1:42": {
-  "t": "A supplication"
+ "d142:1:7": {
+  "t": "Easy"
  },
- "d143:1:43": {
-  "t": "That does not"
+ "d142:1:8": {
+  "t": "And You"
  },
- "d143:1:44": {
-  "t": "Is answered"
+ "d142:1:9": {
+  "t": "You make"
+ },
+ "d142:1:10": {
+  "t": "The difficulty"
+ },
+ "d142:1:11": {
+  "t": "If"
+ },
+ "d142:1:12": {
+  "t": "You wish"
+ },
+ "d142:1:13": {
+  "t": "Easy"
  },
  "d144:1:1": {
   "t": "O Allah"
  },
  "d144:1:2": {
-  "t": "Benefit me"
- },
- "d144:1:3": {
-  "t": "With what"
- },
- "d144:1:4": {
-  "t": "You have taught me"
- },
- "d144:1:5": {
-  "t": "And teach me"
- },
- "d144:1:6": {
-  "t": "What"
- },
- "d144:1:7": {
-  "t": "Will benefit me"
- },
- "d144:1:8": {
-  "t": "And increase me"
- },
- "d144:1:9": {
-  "t": "In knowledge"
- },
- "d144:1:10": {
-  "t": "Praise"
- },
- "d144:1:11": {
-  "t": "Is for Allah"
- },
- "d144:1:12": {
-  "t": "In"
- },
- "d144:1:13": {
-  "t": "All"
- },
- "d144:1:14": {
-  "t": "Circumstances"
- },
- "d144:1:15": {
-  "t": "And I seek refuge"
- },
- "d144:1:16": {
-  "t": "In Allah"
- },
- "d144:1:17": {
-  "t": "From"
- },
- "d144:1:18": {
-  "t": "The state of"
- },
- "d144:1:19": {
-  "t": "The people of"
- },
- "d144:1:20": {
-  "t": "The Hellfire"
- },
- "d146:1:1": {
-  "t": "O Allah"
- },
- "d146:1:2": {
   "t": "Indeed, I"
  },
- "d146:1:3": {
-  "t": "I ask You"
+ "d144:1:3": {
+  "t": "Seek refuge"
  },
- "d146:1:4": {
-  "t": "By the fact that"
+ "d144:1:4": {
+  "t": "In You"
  },
- "d146:1:5": {
-  "t": "For You is"
+ "d144:1:5": {
+  "t": "From"
  },
- "d146:1:6": {
-  "t": "All praise"
+ "d144:1:6": {
+  "t": "Incapacity"
  },
- "d146:1:7": {
-  "t": "There is no god"
+ "d144:1:7": {
+  "t": "And laziness"
  },
- "d146:1:8": {
-  "t": "But You"
+ "d144:1:8": {
+  "t": "And cowardice"
  },
- "d146:1:9": {
-  "t": "The Most Generous"
+ "d144:1:9": {
+  "t": "And miserliness"
  },
- "d146:1:10": {
-  "t": "The Originator"
+ "d144:1:10": {
+  "t": "And old age"
  },
- "d146:1:11": {
-  "t": "Of the heavens"
+ "d144:1:11": {
+  "t": "And the torment of"
  },
- "d146:1:12": {
-  "t": "And the earth"
+ "d144:1:12": {
+  "t": "The grave"
  },
- "d146:1:13": {
-  "t": "O"
+ "d144:1:13": {
+  "t": "O Allah"
  },
- "d146:1:14": {
-  "t": "Possessor of Majesty"
+ "d144:1:14": {
+  "t": "Grant"
  },
- "d146:1:15": {
-  "t": "And Honor"
+ "d144:1:15": {
+  "t": "My soul"
  },
- "d146:1:16": {
-  "t": "O"
+ "d144:1:16": {
+  "t": "Its righteousness"
  },
- "d146:1:17": {
-  "t": "Ever-Living"
+ "d144:1:17": {
+  "t": "And purify it"
  },
- "d146:1:18": {
-  "t": "O"
+ "d144:1:18": {
+  "t": "You are"
  },
- "d146:1:19": {
-  "t": "Sustainer"
+ "d144:1:19": {
+  "t": "The Best"
+ },
+ "d144:1:20": {
+  "t": "Who"
+ },
+ "d144:1:21": {
+  "t": "Purifies it"
+ },
+ "d144:1:22": {
+  "t": "You are"
+ },
+ "d144:1:23": {
+  "t": "Its Guardian"
+ },
+ "d144:1:24": {
+  "t": "And its Protector"
+ },
+ "d144:1:25": {
+  "t": "O Allah"
+ },
+ "d144:1:26": {
+  "t": "Indeed, I"
+ },
+ "d144:1:27": {
+  "t": "Seek refuge"
+ },
+ "d144:1:28": {
+  "t": "In You"
+ },
+ "d144:1:29": {
+  "t": "From"
+ },
+ "d144:1:30": {
+  "t": "Knowledge"
+ },
+ "d144:1:31": {
+  "t": "That does not"
+ },
+ "d144:1:32": {
+  "t": "Benefit"
+ },
+ "d144:1:33": {
+  "t": "And from"
+ },
+ "d144:1:34": {
+  "t": "A heart"
+ },
+ "d144:1:35": {
+  "t": "That does not"
+ },
+ "d144:1:36": {
+  "t": "Fear (You)"
+ },
+ "d144:1:37": {
+  "t": "And from"
+ },
+ "d144:1:38": {
+  "t": "A soul"
+ },
+ "d144:1:39": {
+  "t": "That does not"
+ },
+ "d144:1:40": {
+  "t": "Feel content"
+ },
+ "d144:1:41": {
+  "t": "And from"
+ },
+ "d144:1:42": {
+  "t": "A supplication"
+ },
+ "d144:1:43": {
+  "t": "That does not"
+ },
+ "d144:1:44": {
+  "t": "Is answered"
+ },
+ "d145:1:1": {
+  "t": "O Allah"
+ },
+ "d145:1:2": {
+  "t": "Benefit me"
+ },
+ "d145:1:3": {
+  "t": "With what"
+ },
+ "d145:1:4": {
+  "t": "You have taught me"
+ },
+ "d145:1:5": {
+  "t": "And teach me"
+ },
+ "d145:1:6": {
+  "t": "What"
+ },
+ "d145:1:7": {
+  "t": "Will benefit me"
+ },
+ "d145:1:8": {
+  "t": "And increase me"
+ },
+ "d145:1:9": {
+  "t": "In knowledge"
+ },
+ "d145:1:10": {
+  "t": "Praise"
+ },
+ "d145:1:11": {
+  "t": "Is for Allah"
+ },
+ "d145:1:12": {
+  "t": "In"
+ },
+ "d145:1:13": {
+  "t": "All"
+ },
+ "d145:1:14": {
+  "t": "Circumstances"
+ },
+ "d145:1:15": {
+  "t": "And I seek refuge"
+ },
+ "d145:1:16": {
+  "t": "In Allah"
+ },
+ "d145:1:17": {
+  "t": "From"
+ },
+ "d145:1:18": {
+  "t": "The state of"
+ },
+ "d145:1:19": {
+  "t": "The people of"
+ },
+ "d145:1:20": {
+  "t": "The Hellfire"
  },
  "d147:1:1": {
   "t": "O Allah"
  },
  "d147:1:2": {
-  "t": "indeed I"
+  "t": "Indeed, I"
  },
  "d147:1:3": {
-  "t": "ask You"
+  "t": "I ask You"
  },
  "d147:1:4": {
-  "t": "by virtue of Your being"
+  "t": "By the fact that"
  },
  "d147:1:5": {
-  "t": "You are"
+  "t": "For You is"
  },
  "d147:1:6": {
-  "t": "Allah"
+  "t": "All praise"
  },
  "d147:1:7": {
-  "t": "the One"
+  "t": "There is no god"
  },
  "d147:1:8": {
-  "t": "the Self-Sufficient Master"
+  "t": "But You"
  },
  "d147:1:9": {
-  "t": "Who"
+  "t": "The Most Generous"
  },
  "d147:1:10": {
-  "t": "does not"
+  "t": "The Originator"
  },
  "d147:1:11": {
-  "t": "beget"
+  "t": "Of the heavens"
  },
  "d147:1:12": {
-  "t": "nor"
+  "t": "And the earth"
  },
  "d147:1:13": {
-  "t": "was begotten"
+  "t": "O"
  },
  "d147:1:14": {
-  "t": "and there is not"
+  "t": "Possessor of Majesty"
  },
  "d147:1:15": {
-  "t": "was"
+  "t": "And Honor"
  },
  "d147:1:16": {
-  "t": "for Him"
+  "t": "O"
  },
  "d147:1:17": {
-  "t": "equal"
+  "t": "Ever-Living"
  },
  "d147:1:18": {
-  "t": "anyone"
+  "t": "O"
+ },
+ "d147:1:19": {
+  "t": "Sustainer"
  },
  "d148:1:1": {
   "t": "O Allah"
  },
  "d148:1:2": {
-  "t": "Indeed, I"
+  "t": "indeed I"
  },
  "d148:1:3": {
-  "t": "I ask You"
+  "t": "ask You"
  },
- "d148:2:1": {
-  "t": "By virtue of the fact that"
+ "d148:1:4": {
+  "t": "by virtue of Your being"
  },
- "d148:2:2": {
-  "t": "All praise is due to You"
- },
- "d148:3:1": {
-  "t": "None has the right to be worshiped"
- },
- "d148:3:2": {
-  "t": "Except You"
- },
- "d148:4:1": {
-  "t": "You alone"
- },
- "d148:4:2": {
-  "t": "You have no partner"
- },
- "d148:5:1": {
-  "t": "The Bestower"
- },
- "d148:5:2": {
-  "t": "The Originator of the heavens and the earth"
- },
- "d148:6:1": {
-  "t": "The Possessor of majesty and honor"
- },
- "d152:1:1": {
-  "t": "there is no"
- },
- "d152:1:2": {
-  "t": "god"
- },
- "d152:1:3": {
-  "t": "except"
- },
- "d152:1:4": {
-  "t": "Allah"
- },
- "d152:1:5": {
-  "t": "alone"
- },
- "d152:1:6": {
-  "t": "no"
- },
- "d152:1:7": {
-  "t": "partner"
- },
- "d152:1:8": {
-  "t": "with Him"
- },
- "d152:1:9": {
-  "t": "His is"
- },
- "d152:1:10": {
-  "t": "the sovereignty"
- },
- "d152:1:11": {
-  "t": "and His is"
- },
- "d152:1:12": {
-  "t": "all praise"
- },
- "d152:1:13": {
-  "t": "and He is"
- },
- "d152:1:14": {
-  "t": "over"
- },
- "d152:1:15": {
-  "t": "all"
- },
- "d152:1:16": {
-  "t": "things"
- },
- "d152:1:17": {
-  "t": "Powerful"
- },
- "d152:1:18": {
-  "t": "there is no"
- },
- "d152:1:19": {
-  "t": "god"
- },
- "d152:1:20": {
-  "t": "except"
- },
- "d152:1:21": {
-  "t": "Allah"
- },
- "d152:1:22": {
-  "t": "alone"
- },
- "d152:1:23": {
-  "t": "fulfilled"
- },
- "d152:1:24": {
-  "t": "His promise"
- },
- "d152:1:25": {
-  "t": "and helped"
- },
- "d152:1:26": {
-  "t": "His servant"
- },
- "d152:1:27": {
-  "t": "and defeated"
- },
- "d152:1:28": {
-  "t": "the confederates"
- },
- "d152:1:29": {
-  "t": "alone"
- },
- "d154:1:1": {
-  "t": "O Allah"
- },
- "d154:1:2": {
+ "d148:1:5": {
   "t": "You are"
  },
- "d154:1:3": {
-  "t": "my supporter"
+ "d148:1:6": {
+  "t": "Allah"
  },
- "d154:1:4": {
-  "t": "and my helper"
+ "d148:1:7": {
+  "t": "the One"
  },
- "d154:1:5": {
-  "t": "by You"
+ "d148:1:8": {
+  "t": "the Self-Sufficient Master"
  },
- "d154:1:6": {
-  "t": "I move/turn"
+ "d148:1:9": {
+  "t": "Who"
  },
- "d154:1:7": {
-  "t": "and by You"
+ "d148:1:10": {
+  "t": "does not"
  },
- "d154:1:8": {
-  "t": "I attack"
+ "d148:1:11": {
+  "t": "beget"
  },
- "d154:1:9": {
-  "t": "and by You"
+ "d148:1:12": {
+  "t": "nor"
  },
- "d154:1:10": {
-  "t": "I fight"
+ "d148:1:13": {
+  "t": "was begotten"
+ },
+ "d148:1:14": {
+  "t": "and there is not"
+ },
+ "d148:1:15": {
+  "t": "was"
+ },
+ "d148:1:16": {
+  "t": "for Him"
+ },
+ "d148:1:17": {
+  "t": "equal"
+ },
+ "d148:1:18": {
+  "t": "anyone"
+ },
+ "d149:1:1": {
+  "t": "O Allah"
+ },
+ "d149:1:2": {
+  "t": "Indeed, I"
+ },
+ "d149:1:3": {
+  "t": "I ask You"
+ },
+ "d149:2:1": {
+  "t": "By virtue of the fact that"
+ },
+ "d149:2:2": {
+  "t": "All praise is due to You"
+ },
+ "d149:3:1": {
+  "t": "None has the right to be worshiped"
+ },
+ "d149:3:2": {
+  "t": "Except You"
+ },
+ "d149:4:1": {
+  "t": "You alone"
+ },
+ "d149:4:2": {
+  "t": "You have no partner"
+ },
+ "d149:5:1": {
+  "t": "The Bestower"
+ },
+ "d149:5:2": {
+  "t": "The Originator of the heavens and the earth"
+ },
+ "d149:6:1": {
+  "t": "The Possessor of majesty and honor"
+ },
+ "d153:1:1": {
+  "t": "there is no"
+ },
+ "d153:1:2": {
+  "t": "god"
+ },
+ "d153:1:3": {
+  "t": "except"
+ },
+ "d153:1:4": {
+  "t": "Allah"
+ },
+ "d153:1:5": {
+  "t": "alone"
+ },
+ "d153:1:6": {
+  "t": "no"
+ },
+ "d153:1:7": {
+  "t": "partner"
+ },
+ "d153:1:8": {
+  "t": "with Him"
+ },
+ "d153:1:9": {
+  "t": "His is"
+ },
+ "d153:1:10": {
+  "t": "the sovereignty"
+ },
+ "d153:1:11": {
+  "t": "and His is"
+ },
+ "d153:1:12": {
+  "t": "all praise"
+ },
+ "d153:1:13": {
+  "t": "and He is"
+ },
+ "d153:1:14": {
+  "t": "over"
+ },
+ "d153:1:15": {
+  "t": "all"
+ },
+ "d153:1:16": {
+  "t": "things"
+ },
+ "d153:1:17": {
+  "t": "Powerful"
+ },
+ "d153:1:18": {
+  "t": "there is no"
+ },
+ "d153:1:19": {
+  "t": "god"
+ },
+ "d153:1:20": {
+  "t": "except"
+ },
+ "d153:1:21": {
+  "t": "Allah"
+ },
+ "d153:1:22": {
+  "t": "alone"
+ },
+ "d153:1:23": {
+  "t": "fulfilled"
+ },
+ "d153:1:24": {
+  "t": "His promise"
+ },
+ "d153:1:25": {
+  "t": "and helped"
+ },
+ "d153:1:26": {
+  "t": "His servant"
+ },
+ "d153:1:27": {
+  "t": "and defeated"
+ },
+ "d153:1:28": {
+  "t": "the confederates"
+ },
+ "d153:1:29": {
+  "t": "alone"
  },
  "d155:1:1": {
   "t": "O Allah"
  },
  "d155:1:2": {
-  "t": "Revealer"
- },
- "d155:1:3": {
-  "t": "of the Book (the Qur’an)"
- },
- "d155:1:4": {
-  "t": "quick"
- },
- "d155:1:5": {
-  "t": "in taking account"
- },
- "d155:1:6": {
-  "t": "defeat"
- },
- "d155:1:7": {
-  "t": "the clans/groups"
- },
- "d155:1:8": {
-  "t": "O Allah"
- },
- "d155:1:9": {
-  "t": "defeat them"
- },
- "d155:1:10": {
-  "t": "and shake them"
- },
- "d157:1:1": {
-  "t": "O Allah"
- },
- "d157:1:2": {
-  "t": "to You is"
- },
- "d157:1:3": {
-  "t": "all praise"
- },
- "d157:1:4": {
-  "t": "all of it"
- },
- "d157:1:5": {
-  "t": "O Allah"
- },
- "d157:1:6": {
-  "t": "none"
- },
- "d157:1:7": {
-  "t": "can contract"
- },
- "d157:1:8": {
-  "t": "what"
- },
- "d157:1:9": {
-  "t": "You expand"
- },
- "d157:1:10": {
-  "t": "and none"
- },
- "d157:1:11": {
-  "t": "can bring near"
- },
- "d157:1:12": {
-  "t": "what"
- },
- "d157:1:13": {
-  "t": "You have put far"
- },
- "d157:1:14": {
-  "t": "and none"
- },
- "d157:1:15": {
-  "t": "can put far"
- },
- "d157:1:16": {
-  "t": "what"
- },
- "d157:1:17": {
-  "t": "You have brought near"
- },
- "d157:1:18": {
-  "t": "and none"
- },
- "d157:1:19": {
-  "t": "can give"
- },
- "d157:1:20": {
-  "t": "what"
- },
- "d157:1:21": {
-  "t": "You withhold"
- },
- "d157:1:22": {
-  "t": "and none"
- },
- "d157:1:23": {
-  "t": "can withhold"
- },
- "d157:1:24": {
-  "t": "what"
- },
- "d157:1:25": {
-  "t": "You give"
- },
- "d157:1:26": {
-  "t": "O Allah"
- },
- "d157:1:27": {
-  "t": "expand"
- },
- "d157:1:28": {
-  "t": "to us"
- },
- "d157:1:29": {
-  "t": "some of"
- },
- "d157:1:30": {
-  "t": "Your blessings"
- },
- "d157:1:31": {
-  "t": "and Your mercy"
- },
- "d157:1:32": {
-  "t": "and Your favour"
- },
- "d157:1:33": {
-  "t": "and Your provision"
- },
- "d157:1:34": {
-  "t": "O Allah"
- },
- "d157:1:35": {
-  "t": "indeed I"
- },
- "d157:1:36": {
-  "t": "ask You"
- },
- "d157:1:37": {
-  "t": "blessing"
- },
- "d157:1:38": {
-  "t": "abiding"
- },
- "d157:1:39": {
-  "t": "which"
- },
- "d157:1:40": {
-  "t": "neither"
- },
- "d157:1:41": {
-  "t": "changes"
- },
- "d157:1:42": {
-  "t": "nor"
- },
- "d157:1:43": {
-  "t": "is removed"
- },
- "d157:1:44": {
-  "t": "O Allah"
- },
- "d157:1:45": {
-  "t": "indeed I"
- },
- "d157:1:46": {
-  "t": "ask You"
- },
- "d157:1:47": {
-  "t": "blessing"
- },
- "d157:1:48": {
-  "t": "on the day"
- },
- "d157:1:49": {
-  "t": "of utter poverty"
- },
- "d157:1:50": {
-  "t": "and security"
- },
- "d157:1:51": {
-  "t": "on the day"
- },
- "d157:1:52": {
-  "t": "of fear"
- },
- "d157:1:53": {
-  "t": "O Allah"
- },
- "d157:1:54": {
-  "t": "I seek refuge"
- },
- "d157:1:55": {
-  "t": "in You"
- },
- "d157:1:56": {
-  "t": "from"
- },
- "d157:1:57": {
-  "t": "the evil"
- },
- "d157:1:58": {
-  "t": "of what"
- },
- "d157:1:59": {
-  "t": "You have given us"
- },
- "d157:1:60": {
-  "t": "and the harm"
- },
- "d157:1:61": {
-  "t": "of what"
- },
- "d157:1:62": {
-  "t": "You withheld"
- },
- "d157:1:63": {
-  "t": "from us"
- },
- "d157:1:64": {
-  "t": "O Allah"
- },
- "d157:1:65": {
-  "t": "make beloved"
- },
- "d157:1:66": {
-  "t": "to us"
- },
- "d157:1:67": {
-  "t": "belief"
- },
- "d157:1:68": {
-  "t": "and adorn it"
- },
- "d157:1:69": {
-  "t": "in"
- },
- "d157:1:70": {
-  "t": "our hearts"
- },
- "d157:1:71": {
-  "t": "make hateful"
- },
- "d157:1:72": {
-  "t": "to us"
- },
- "d157:1:73": {
-  "t": "disbelief"
- },
- "d157:1:74": {
-  "t": "deviance"
- },
- "d157:1:75": {
-  "t": "rebellion"
- },
- "d157:1:76": {
-  "t": "and make us"
- },
- "d157:1:77": {
-  "t": "among"
- },
- "d157:1:78": {
-  "t": "the rightly guided"
- },
- "d157:1:79": {
-  "t": "O Allah"
- },
- "d157:1:80": {
-  "t": "let us die"
- },
- "d157:1:81": {
-  "t": "as Muslims"
- },
- "d157:1:82": {
-  "t": "and let us live"
- },
- "d157:1:83": {
-  "t": "as Muslims"
- },
- "d157:1:84": {
-  "t": "and join us"
- },
- "d157:1:85": {
-  "t": "with the righteous"
- },
- "d157:1:86": {
-  "t": "without"
- },
- "d157:1:87": {
-  "t": "disgrace"
- },
- "d157:1:88": {
-  "t": "and not"
- },
- "d157:1:89": {
-  "t": "afflicted"
- },
- "d157:1:90": {
-  "t": "O Allah"
- },
- "d157:1:91": {
-  "t": "fight"
- },
- "d157:1:92": {
-  "t": "the disbelievers"
- },
- "d157:1:93": {
-  "t": "those who"
- },
- "d157:1:94": {
-  "t": "bar"
- },
- "d157:1:95": {
-  "t": "from"
- },
- "d157:1:96": {
-  "t": "Your path"
- },
- "d157:1:97": {
-  "t": "and deny"
- },
- "d157:1:98": {
-  "t": "Your messengers"
- },
- "d157:1:99": {
-  "t": "and place"
- },
- "d157:1:100": {
-  "t": "upon them"
- },
- "d157:1:101": {
-  "t": "Your punishment"
- },
- "d157:1:102": {
-  "t": "and Your torment"
- },
- "d157:1:103": {
-  "t": "O Allah"
- },
- "d157:1:104": {
-  "t": "fight"
- },
- "d157:1:105": {
-  "t": "the disbelievers"
- },
- "d157:1:106": {
-  "t": "those who"
- },
- "d157:1:107": {
-  "t": "were given"
- },
- "d157:1:108": {
-  "t": "the Book"
- },
- "d157:1:109": {
-  "t": "O Lord"
- },
- "d157:1:110": {
-  "t": "of Truth"
- },
- "d158:1:1": {
-  "t": "we are returning"
- },
- "d158:1:2": {
-  "t": "if"
- },
- "d158:1:3": {
-  "t": "wills"
- },
- "d158:1:4": {
-  "t": "Allah"
- },
- "d158:1:5": {
-  "t": "with repentance"
- },
- "d158:1:6": {
-  "t": "worshipping"
- },
- "d158:1:7": {
-  "t": "praising"
- },
- "d158:1:8": {
-  "t": "for our Lord"
- },
- "d158:1:9": {
-  "t": "prostrating"
- },
- "d158:1:10": {
-  "t": "fulfilled"
- },
- "d158:1:11": {
-  "t": "Allah"
- },
- "d158:1:12": {
-  "t": "His promise"
- },
- "d158:1:13": {
-  "t": "and helped"
- },
- "d158:1:14": {
-  "t": "His servant"
- },
- "d158:1:15": {
-  "t": "and defeated"
- },
- "d158:1:16": {
-  "t": "the clans/groups"
- },
- "d158:1:17": {
-  "t": "alone"
- },
- "d159:1:1": {
-  "t": "indeed we"
- },
- "d159:1:2": {
-  "t": "belong to Allah"
- },
- "d159:1:3": {
-  "t": "and indeed we"
- },
- "d159:1:4": {
-  "t": "to Him"
- },
- "d159:1:5": {
-  "t": "will return"
- },
- "d159:1:6": {
-  "t": "O Allah"
- },
- "d159:1:7": {
-  "t": "reward me"
- },
- "d159:1:8": {
-  "t": "in"
- },
- "d159:1:9": {
-  "t": "my affliction"
- },
- "d159:1:10": {
-  "t": "and give in exchange"
- },
- "d159:1:11": {
-  "t": "to me"
- },
- "d159:1:12": {
-  "t": "something better"
- },
- "d159:1:13": {
-  "t": "than it"
- },
- "d161:1:1": {
-  "t": "O Allah"
- },
- "d161:1:2": {
-  "t": "To You"
- },
- "d161:1:3": {
-  "t": "I complain"
- },
- "d161:1:4": {
-  "t": "Of weakness"
- },
- "d161:1:5": {
-  "t": "My strength"
- },
- "d161:1:6": {
-  "t": "And scarcity of"
- },
- "d161:1:7": {
-  "t": "My resources"
- },
- "d161:1:8": {
-  "t": "And my humiliation"
- },
- "d161:1:9": {
-  "t": "Before"
- },
- "d161:1:10": {
-  "t": "The people"
- },
- "d161:1:11": {
-  "t": "O"
- },
- "d161:1:12": {
-  "t": "Most merciful"
- },
- "d161:1:13": {
-  "t": "Of those who show mercy"
- },
- "d161:1:14": {
   "t": "You are"
  },
- "d161:1:15": {
-  "t": "The Lord"
+ "d155:1:3": {
+  "t": "my supporter"
  },
- "d161:1:16": {
-  "t": "Of the weak"
+ "d155:1:4": {
+  "t": "and my helper"
  },
- "d161:1:17": {
-  "t": "And You are"
+ "d155:1:5": {
+  "t": "by You"
  },
- "d161:1:18": {
-  "t": "My Lord"
+ "d155:1:6": {
+  "t": "I move/turn"
  },
- "d161:1:19": {
-  "t": "To whom"
+ "d155:1:7": {
+  "t": "and by You"
  },
- "d161:1:20": {
-  "t": "Have You entrusted me"
+ "d155:1:8": {
+  "t": "I attack"
  },
- "d161:1:21": {
-  "t": "To one distant"
+ "d155:1:9": {
+  "t": "and by You"
  },
- "d161:1:22": {
-  "t": "Who receives me with hostility"
+ "d155:1:10": {
+  "t": "I fight"
  },
- "d161:1:23": {
-  "t": "Or"
- },
- "d161:1:24": {
-  "t": "To an enemy"
- },
- "d161:1:25": {
-  "t": "To whom You have given control"
- },
- "d161:1:26": {
-  "t": "Of my affairs"
- },
- "d161:1:27": {
-  "t": "If not"
- },
- "d161:1:28": {
-  "t": "It be"
- },
- "d161:1:29": {
-  "t": "From You"
- },
- "d161:1:30": {
-  "t": "Anger"
- },
- "d161:1:31": {
-  "t": "Upon me"
- },
- "d161:1:32": {
-  "t": "Then I do not"
- },
- "d161:1:33": {
-  "t": "Mind"
- },
- "d161:1:34": {
-  "t": "But"
- },
- "d161:1:35": {
-  "t": "Your protection"
- },
- "d161:1:36": {
-  "t": "Is"
- },
- "d161:1:37": {
-  "t": "More encompassing"
- },
- "d161:1:38": {
-  "t": "For me"
- },
- "d161:1:39": {
-  "t": "I seek refuge"
- },
- "d161:1:40": {
-  "t": "In the light of"
- },
- "d161:1:41": {
-  "t": "Your Face"
- },
- "d161:1:42": {
-  "t": "By which"
- },
- "d161:1:43": {
-  "t": "Illuminates"
- },
- "d161:1:44": {
-  "t": "By it"
- },
- "d161:1:45": {
-  "t": "The darkness"
- },
- "d161:1:46": {
-  "t": "And is set right"
- },
- "d161:1:48": {
-  "t": "The affairs"
- },
- "d161:1:49": {
-  "t": "Of the world"
- },
- "d161:1:50": {
-  "t": "And the Hereafter"
- },
- "d161:1:51": {
-  "t": "From"
- },
- "d161:1:52": {
-  "t": "That"
- },
- "d161:1:53": {
-  "t": "You descend"
- },
- "d161:1:54": {
-  "t": "Upon me"
- },
- "d161:1:55": {
-  "t": "Your anger"
- },
- "d161:1:56": {
-  "t": "Or"
- },
- "d161:1:57": {
-  "t": "You befall"
- },
- "d161:1:58": {
-  "t": "Upon me"
- },
- "d161:1:59": {
-  "t": "Your displeasure"
- },
- "d161:1:60": {
-  "t": "Yours is"
- },
- "d161:1:61": {
-  "t": "The right to reprimand"
- },
- "d161:1:62": {
-  "t": "Until"
- },
- "d161:1:63": {
-  "t": "You are pleased"
- },
- "d161:1:64": {
-  "t": "And no"
- },
- "d161:1:65": {
-  "t": "Power"
- },
- "d161:1:66": {
-  "t": "And no might"
- },
- "d161:1:67": {
-  "t": "Except"
- },
- "d161:1:68": {
-  "t": "Through You"
- },
- "d162:1:1": {
-  "t": "হে আল্লাহ!"
- },
- "d162:1:2": {
-  "t": "নিশ্চয়ই আমি"
- },
- "d162:1:3": {
-  "t": "আপনার আশ্রয় প্রার্থনা করছি"
- },
- "d162:1:4": {
-  "t": "ক্ষুধা থেকে"
- },
- "d162:1:5": {
-  "t": "কারণ নিশ্চয়ই তা"
- },
- "d162:1:6": {
-  "t": "খুবই খারাপ"
- },
- "d162:1:7": {
-  "t": "সঙ্গী"
- },
- "d162:1:8": {
-  "t": "এবং আমি আপনার আশ্রয় প্রার্থনা করছি"
- },
- "d162:1:9": {
-  "t": "বিশ্বাসঘাতকতা থেকে"
- },
- "d162:1:10": {
-  "t": "কারণ নিশ্চয়ই এটি"
- },
- "d162:1:11": {
-  "t": "খুবই খারাপ"
- },
- "d162:1:12": {
-  "t": "অন্তরের গোপন বিষয় (খারাপ জিনিস যা গোপনে রাখা হয়)"
- },
- "d165:1:1": {
+ "d156:1:1": {
   "t": "O Allah"
  },
- "d165:1:2": {
-  "t": "Lord of the seven heavens"
+ "d156:1:2": {
+  "t": "Revealer"
  },
- "d165:1:3": {
-  "t": "And Lord of the Mighty Throne"
+ "d156:1:3": {
+  "t": "of the Book (the Qur’an)"
  },
- "d165:2:1": {
-  "t": "Our Lord"
+ "d156:1:4": {
+  "t": "quick"
  },
- "d165:2:2": {
-  "t": "And the Lord of everything"
+ "d156:1:5": {
+  "t": "in taking account"
  },
- "d165:3:1": {
-  "t": "Revealer of the Tawrah"
+ "d156:1:6": {
+  "t": "defeat"
  },
- "d165:3:2": {
-  "t": "And the Injil"
+ "d156:1:7": {
+  "t": "the clans/groups"
  },
- "d165:3:3": {
-  "t": "And the Magnificent Qur'an"
+ "d156:1:8": {
+  "t": "O Allah"
  },
- "d165:4:1": {
-  "t": "You are the First"
+ "d156:1:9": {
+  "t": "defeat them"
  },
- "d165:4:2": {
-  "t": "And there is nothing before You"
+ "d156:1:10": {
+  "t": "and shake them"
  },
- "d165:5:1": {
-  "t": "And You are the Last"
+ "d158:1:1": {
+  "t": "O Allah"
  },
- "d165:5:2": {
-  "t": "And there is nothing after You"
+ "d158:1:2": {
+  "t": "to You is"
  },
- "d165:6:1": {
-  "t": "And You are the Most High"
+ "d158:1:3": {
+  "t": "all praise"
  },
- "d165:6:2": {
-  "t": "And there is nothing above You"
+ "d158:1:4": {
+  "t": "all of it"
  },
- "d165:7:1": {
-  "t": "And You are the Most Near"
+ "d158:1:5": {
+  "t": "O Allah"
  },
- "d165:7:2": {
-  "t": "And there is nothing nearer than You"
+ "d158:1:6": {
+  "t": "none"
  },
- "d165:8:1": {
-  "t": "Settle our debts"
+ "d158:1:7": {
+  "t": "can contract"
  },
- "d165:8:2": {
-  "t": "And make us free of want (poverty)"
+ "d158:1:8": {
+  "t": "what"
+ },
+ "d158:1:9": {
+  "t": "You expand"
+ },
+ "d158:1:10": {
+  "t": "and none"
+ },
+ "d158:1:11": {
+  "t": "can bring near"
+ },
+ "d158:1:12": {
+  "t": "what"
+ },
+ "d158:1:13": {
+  "t": "You have put far"
+ },
+ "d158:1:14": {
+  "t": "and none"
+ },
+ "d158:1:15": {
+  "t": "can put far"
+ },
+ "d158:1:16": {
+  "t": "what"
+ },
+ "d158:1:17": {
+  "t": "You have brought near"
+ },
+ "d158:1:18": {
+  "t": "and none"
+ },
+ "d158:1:19": {
+  "t": "can give"
+ },
+ "d158:1:20": {
+  "t": "what"
+ },
+ "d158:1:21": {
+  "t": "You withhold"
+ },
+ "d158:1:22": {
+  "t": "and none"
+ },
+ "d158:1:23": {
+  "t": "can withhold"
+ },
+ "d158:1:24": {
+  "t": "what"
+ },
+ "d158:1:25": {
+  "t": "You give"
+ },
+ "d158:1:26": {
+  "t": "O Allah"
+ },
+ "d158:1:27": {
+  "t": "expand"
+ },
+ "d158:1:28": {
+  "t": "to us"
+ },
+ "d158:1:29": {
+  "t": "some of"
+ },
+ "d158:1:30": {
+  "t": "Your blessings"
+ },
+ "d158:1:31": {
+  "t": "and Your mercy"
+ },
+ "d158:1:32": {
+  "t": "and Your favour"
+ },
+ "d158:1:33": {
+  "t": "and Your provision"
+ },
+ "d158:1:34": {
+  "t": "O Allah"
+ },
+ "d158:1:35": {
+  "t": "indeed I"
+ },
+ "d158:1:36": {
+  "t": "ask You"
+ },
+ "d158:1:37": {
+  "t": "blessing"
+ },
+ "d158:1:38": {
+  "t": "abiding"
+ },
+ "d158:1:39": {
+  "t": "which"
+ },
+ "d158:1:40": {
+  "t": "neither"
+ },
+ "d158:1:41": {
+  "t": "changes"
+ },
+ "d158:1:42": {
+  "t": "nor"
+ },
+ "d158:1:43": {
+  "t": "is removed"
+ },
+ "d158:1:44": {
+  "t": "O Allah"
+ },
+ "d158:1:45": {
+  "t": "indeed I"
+ },
+ "d158:1:46": {
+  "t": "ask You"
+ },
+ "d158:1:47": {
+  "t": "blessing"
+ },
+ "d158:1:48": {
+  "t": "on the day"
+ },
+ "d158:1:49": {
+  "t": "of utter poverty"
+ },
+ "d158:1:50": {
+  "t": "and security"
+ },
+ "d158:1:51": {
+  "t": "on the day"
+ },
+ "d158:1:52": {
+  "t": "of fear"
+ },
+ "d158:1:53": {
+  "t": "O Allah"
+ },
+ "d158:1:54": {
+  "t": "I seek refuge"
+ },
+ "d158:1:55": {
+  "t": "in You"
+ },
+ "d158:1:56": {
+  "t": "from"
+ },
+ "d158:1:57": {
+  "t": "the evil"
+ },
+ "d158:1:58": {
+  "t": "of what"
+ },
+ "d158:1:59": {
+  "t": "You have given us"
+ },
+ "d158:1:60": {
+  "t": "and the harm"
+ },
+ "d158:1:61": {
+  "t": "of what"
+ },
+ "d158:1:62": {
+  "t": "You withheld"
+ },
+ "d158:1:63": {
+  "t": "from us"
+ },
+ "d158:1:64": {
+  "t": "O Allah"
+ },
+ "d158:1:65": {
+  "t": "make beloved"
+ },
+ "d158:1:66": {
+  "t": "to us"
+ },
+ "d158:1:67": {
+  "t": "belief"
+ },
+ "d158:1:68": {
+  "t": "and adorn it"
+ },
+ "d158:1:69": {
+  "t": "in"
+ },
+ "d158:1:70": {
+  "t": "our hearts"
+ },
+ "d158:1:71": {
+  "t": "make hateful"
+ },
+ "d158:1:72": {
+  "t": "to us"
+ },
+ "d158:1:73": {
+  "t": "disbelief"
+ },
+ "d158:1:74": {
+  "t": "deviance"
+ },
+ "d158:1:75": {
+  "t": "rebellion"
+ },
+ "d158:1:76": {
+  "t": "and make us"
+ },
+ "d158:1:77": {
+  "t": "among"
+ },
+ "d158:1:78": {
+  "t": "the rightly guided"
+ },
+ "d158:1:79": {
+  "t": "O Allah"
+ },
+ "d158:1:80": {
+  "t": "let us die"
+ },
+ "d158:1:81": {
+  "t": "as Muslims"
+ },
+ "d158:1:82": {
+  "t": "and let us live"
+ },
+ "d158:1:83": {
+  "t": "as Muslims"
+ },
+ "d158:1:84": {
+  "t": "and join us"
+ },
+ "d158:1:85": {
+  "t": "with the righteous"
+ },
+ "d158:1:86": {
+  "t": "without"
+ },
+ "d158:1:87": {
+  "t": "disgrace"
+ },
+ "d158:1:88": {
+  "t": "and not"
+ },
+ "d158:1:89": {
+  "t": "afflicted"
+ },
+ "d158:1:90": {
+  "t": "O Allah"
+ },
+ "d158:1:91": {
+  "t": "fight"
+ },
+ "d158:1:92": {
+  "t": "the disbelievers"
+ },
+ "d158:1:93": {
+  "t": "those who"
+ },
+ "d158:1:94": {
+  "t": "bar"
+ },
+ "d158:1:95": {
+  "t": "from"
+ },
+ "d158:1:96": {
+  "t": "Your path"
+ },
+ "d158:1:97": {
+  "t": "and deny"
+ },
+ "d158:1:98": {
+  "t": "Your messengers"
+ },
+ "d158:1:99": {
+  "t": "and place"
+ },
+ "d158:1:100": {
+  "t": "upon them"
+ },
+ "d158:1:101": {
+  "t": "Your punishment"
+ },
+ "d158:1:102": {
+  "t": "and Your torment"
+ },
+ "d158:1:103": {
+  "t": "O Allah"
+ },
+ "d158:1:104": {
+  "t": "fight"
+ },
+ "d158:1:105": {
+  "t": "the disbelievers"
+ },
+ "d158:1:106": {
+  "t": "those who"
+ },
+ "d158:1:107": {
+  "t": "were given"
+ },
+ "d158:1:108": {
+  "t": "the Book"
+ },
+ "d158:1:109": {
+  "t": "O Lord"
+ },
+ "d158:1:110": {
+  "t": "of Truth"
+ },
+ "d159:1:1": {
+  "t": "we are returning"
+ },
+ "d159:1:2": {
+  "t": "if"
+ },
+ "d159:1:3": {
+  "t": "wills"
+ },
+ "d159:1:4": {
+  "t": "Allah"
+ },
+ "d159:1:5": {
+  "t": "with repentance"
+ },
+ "d159:1:6": {
+  "t": "worshipping"
+ },
+ "d159:1:7": {
+  "t": "praising"
+ },
+ "d159:1:8": {
+  "t": "for our Lord"
+ },
+ "d159:1:9": {
+  "t": "prostrating"
+ },
+ "d159:1:10": {
+  "t": "fulfilled"
+ },
+ "d159:1:11": {
+  "t": "Allah"
+ },
+ "d159:1:12": {
+  "t": "His promise"
+ },
+ "d159:1:13": {
+  "t": "and helped"
+ },
+ "d159:1:14": {
+  "t": "His servant"
+ },
+ "d159:1:15": {
+  "t": "and defeated"
+ },
+ "d159:1:16": {
+  "t": "the clans/groups"
+ },
+ "d159:1:17": {
+  "t": "alone"
+ },
+ "d160:1:1": {
+  "t": "indeed we"
+ },
+ "d160:1:2": {
+  "t": "belong to Allah"
+ },
+ "d160:1:3": {
+  "t": "and indeed we"
+ },
+ "d160:1:4": {
+  "t": "to Him"
+ },
+ "d160:1:5": {
+  "t": "will return"
+ },
+ "d160:1:6": {
+  "t": "O Allah"
+ },
+ "d160:1:7": {
+  "t": "reward me"
+ },
+ "d160:1:8": {
+  "t": "in"
+ },
+ "d160:1:9": {
+  "t": "my affliction"
+ },
+ "d160:1:10": {
+  "t": "and give in exchange"
+ },
+ "d160:1:11": {
+  "t": "to me"
+ },
+ "d160:1:12": {
+  "t": "something better"
+ },
+ "d160:1:13": {
+  "t": "than it"
+ },
+ "d162:1:1": {
+  "t": "O Allah"
+ },
+ "d162:1:2": {
+  "t": "To You"
+ },
+ "d162:1:3": {
+  "t": "I complain"
+ },
+ "d162:1:4": {
+  "t": "Of weakness"
+ },
+ "d162:1:5": {
+  "t": "My strength"
+ },
+ "d162:1:6": {
+  "t": "And scarcity of"
+ },
+ "d162:1:7": {
+  "t": "My resources"
+ },
+ "d162:1:8": {
+  "t": "And my humiliation"
+ },
+ "d162:1:9": {
+  "t": "Before"
+ },
+ "d162:1:10": {
+  "t": "The people"
+ },
+ "d162:1:11": {
+  "t": "O"
+ },
+ "d162:1:12": {
+  "t": "Most merciful"
+ },
+ "d162:1:13": {
+  "t": "Of those who show mercy"
+ },
+ "d162:1:14": {
+  "t": "You are"
+ },
+ "d162:1:15": {
+  "t": "The Lord"
+ },
+ "d162:1:16": {
+  "t": "Of the weak"
+ },
+ "d162:1:17": {
+  "t": "And You are"
+ },
+ "d162:1:18": {
+  "t": "My Lord"
+ },
+ "d162:1:19": {
+  "t": "To whom"
+ },
+ "d162:1:20": {
+  "t": "Have You entrusted me"
+ },
+ "d162:1:21": {
+  "t": "To one distant"
+ },
+ "d162:1:22": {
+  "t": "Who receives me with hostility"
+ },
+ "d162:1:23": {
+  "t": "Or"
+ },
+ "d162:1:24": {
+  "t": "To an enemy"
+ },
+ "d162:1:25": {
+  "t": "To whom You have given control"
+ },
+ "d162:1:26": {
+  "t": "Of my affairs"
+ },
+ "d162:1:27": {
+  "t": "If not"
+ },
+ "d162:1:28": {
+  "t": "It be"
+ },
+ "d162:1:29": {
+  "t": "From You"
+ },
+ "d162:1:30": {
+  "t": "Anger"
+ },
+ "d162:1:31": {
+  "t": "Upon me"
+ },
+ "d162:1:32": {
+  "t": "Then I do not"
+ },
+ "d162:1:33": {
+  "t": "Mind"
+ },
+ "d162:1:34": {
+  "t": "But"
+ },
+ "d162:1:35": {
+  "t": "Your protection"
+ },
+ "d162:1:36": {
+  "t": "Is"
+ },
+ "d162:1:37": {
+  "t": "More encompassing"
+ },
+ "d162:1:38": {
+  "t": "For me"
+ },
+ "d162:1:39": {
+  "t": "I seek refuge"
+ },
+ "d162:1:40": {
+  "t": "In the light of"
+ },
+ "d162:1:41": {
+  "t": "Your Face"
+ },
+ "d162:1:42": {
+  "t": "By which"
+ },
+ "d162:1:43": {
+  "t": "Illuminates"
+ },
+ "d162:1:44": {
+  "t": "By it"
+ },
+ "d162:1:45": {
+  "t": "The darkness"
+ },
+ "d162:1:46": {
+  "t": "And is set right"
+ },
+ "d162:1:48": {
+  "t": "The affairs"
+ },
+ "d162:1:49": {
+  "t": "Of the world"
+ },
+ "d162:1:50": {
+  "t": "And the Hereafter"
+ },
+ "d162:1:51": {
+  "t": "From"
+ },
+ "d162:1:52": {
+  "t": "That"
+ },
+ "d162:1:53": {
+  "t": "You descend"
+ },
+ "d162:1:54": {
+  "t": "Upon me"
+ },
+ "d162:1:55": {
+  "t": "Your anger"
+ },
+ "d162:1:56": {
+  "t": "Or"
+ },
+ "d162:1:57": {
+  "t": "You befall"
+ },
+ "d162:1:58": {
+  "t": "Upon me"
+ },
+ "d162:1:59": {
+  "t": "Your displeasure"
+ },
+ "d162:1:60": {
+  "t": "Yours is"
+ },
+ "d162:1:61": {
+  "t": "The right to reprimand"
+ },
+ "d162:1:62": {
+  "t": "Until"
+ },
+ "d162:1:63": {
+  "t": "You are pleased"
+ },
+ "d162:1:64": {
+  "t": "And no"
+ },
+ "d162:1:65": {
+  "t": "Power"
+ },
+ "d162:1:66": {
+  "t": "And no might"
+ },
+ "d162:1:67": {
+  "t": "Except"
+ },
+ "d162:1:68": {
+  "t": "Through You"
+ },
+ "d163:1:1": {
+  "t": "হে আল্লাহ!"
+ },
+ "d163:1:2": {
+  "t": "নিশ্চয়ই আমি"
+ },
+ "d163:1:3": {
+  "t": "আপনার আশ্রয় প্রার্থনা করছি"
+ },
+ "d163:1:4": {
+  "t": "ক্ষুধা থেকে"
+ },
+ "d163:1:5": {
+  "t": "কারণ নিশ্চয়ই তা"
+ },
+ "d163:1:6": {
+  "t": "খুবই খারাপ"
+ },
+ "d163:1:7": {
+  "t": "সঙ্গী"
+ },
+ "d163:1:8": {
+  "t": "এবং আমি আপনার আশ্রয় প্রার্থনা করছি"
+ },
+ "d163:1:9": {
+  "t": "বিশ্বাসঘাতকতা থেকে"
+ },
+ "d163:1:10": {
+  "t": "কারণ নিশ্চয়ই এটি"
+ },
+ "d163:1:11": {
+  "t": "খুবই খারাপ"
+ },
+ "d163:1:12": {
+  "t": "অন্তরের গোপন বিষয় (খারাপ জিনিস যা গোপনে রাখা হয়)"
  },
  "d166:1:1": {
   "t": "O Allah"
  },
  "d166:1:2": {
-  "t": "Indeed, I"
+  "t": "Lord of the seven heavens"
  },
  "d166:1:3": {
-  "t": "Seek refuge in You"
- },
- "d166:1:4": {
-  "t": "From poverty"
+  "t": "And Lord of the Mighty Throne"
  },
  "d166:2:1": {
-  "t": "And I seek refuge in You"
+  "t": "Our Lord"
  },
  "d166:2:2": {
-  "t": "From want"
- },
- "d166:2:3": {
-  "t": "And from humiliation"
+  "t": "And the Lord of everything"
  },
  "d166:3:1": {
-  "t": "And I seek refuge in You"
+  "t": "Revealer of the Tawrah"
  },
  "d166:3:2": {
-  "t": "From wronging others"
+  "t": "And the Injil"
  },
  "d166:3:3": {
-  "t": "Or being wronged"
+  "t": "And the Magnificent Qur'an"
+ },
+ "d166:4:1": {
+  "t": "You are the First"
+ },
+ "d166:4:2": {
+  "t": "And there is nothing before You"
+ },
+ "d166:5:1": {
+  "t": "And You are the Last"
+ },
+ "d166:5:2": {
+  "t": "And there is nothing after You"
+ },
+ "d166:6:1": {
+  "t": "And You are the Most High"
+ },
+ "d166:6:2": {
+  "t": "And there is nothing above You"
+ },
+ "d166:7:1": {
+  "t": "And You are the Most Near"
+ },
+ "d166:7:2": {
+  "t": "And there is nothing nearer than You"
+ },
+ "d166:8:1": {
+  "t": "Settle our debts"
+ },
+ "d166:8:2": {
+  "t": "And make us free of want (poverty)"
  },
  "d167:1:1": {
   "t": "O Allah"
@@ -5766,409 +5691,337 @@
   "t": "Seek refuge in You"
  },
  "d167:1:4": {
-  "t": "From worry"
- },
- "d167:1:5": {
-  "t": "And from grief"
+  "t": "From poverty"
  },
  "d167:2:1": {
-  "t": "And from incapacity"
+  "t": "And I seek refuge in You"
  },
  "d167:2:2": {
-  "t": "And from laziness"
+  "t": "From want"
+ },
+ "d167:2:3": {
+  "t": "And from humiliation"
  },
  "d167:3:1": {
-  "t": "And from miserliness"
+  "t": "And I seek refuge in You"
  },
  "d167:3:2": {
-  "t": "And from cowardice"
+  "t": "From wronging others"
  },
- "d167:4:1": {
-  "t": "From the burden of debt"
+ "d167:3:3": {
+  "t": "Or being wronged"
  },
- "d167:4:2": {
-  "t": "And from being overpowered by men"
- },
- "d170:1:1": {
+ "d168:1:1": {
   "t": "O Allah"
  },
- "d170:1:2": {
-  "t": "Lord"
- },
- "d170:1:3": {
-  "t": "of mankind"
- },
- "d170:1:4": {
-  "t": "remove"
- },
- "d170:1:5": {
-  "t": "the hardship"
- },
- "d170:1:6": {
-  "t": "heal him"
- },
- "d170:1:7": {
-  "t": "and You are"
- },
- "d170:1:8": {
-  "t": "the Healer"
- },
- "d170:1:9": {
-  "t": "there is no"
- },
- "d170:1:10": {
-  "t": "healing"
- },
- "d170:1:11": {
-  "t": "except"
- },
- "d170:1:12": {
-  "t": "Your healing"
- },
- "d170:1:13": {
-  "t": "healing"
- },
- "d170:1:14": {
-  "t": "that does not"
- },
- "d170:1:15": {
-  "t": "leave"
- },
- "d170:1:16": {
-  "t": "any sickness"
- },
- "d174:1:1": {
-  "t": "O"
- },
- "d174:1:2": {
-  "t": "The Ever-Living"
- },
- "d174:1:3": {
-  "t": "O"
- },
- "d174:1:4": {
-  "t": "The Sustainer"
- },
- "d174:1:5": {
-  "t": "Through Your mercy"
- },
- "d174:1:6": {
-  "t": "I seek relief"
- },
- "d174:1:7": {
-  "t": "O"
- },
- "d174:1:8": {
-  "t": "Possessor of"
- },
- "d174:1:9": {
-  "t": "Glory"
- },
- "d174:1:10": {
-  "t": "And honor"
- },
- "d176:1:1": {
-  "t": "There is no god"
- },
- "d176:1:2": {
-  "t": "Except You"
- },
- "d176:1:3": {
-  "t": "Glory be to You"
- },
- "d176:1:4": {
+ "d168:1:2": {
   "t": "Indeed, I"
  },
- "d176:1:5": {
-  "t": "Have been"
+ "d168:1:3": {
+  "t": "Seek refuge in You"
  },
- "d176:1:6": {
-  "t": "Of the wrongdoers"
+ "d168:1:4": {
+  "t": "From worry"
+ },
+ "d168:1:5": {
+  "t": "And from grief"
+ },
+ "d168:2:1": {
+  "t": "And from incapacity"
+ },
+ "d168:2:2": {
+  "t": "And from laziness"
+ },
+ "d168:3:1": {
+  "t": "And from miserliness"
+ },
+ "d168:3:2": {
+  "t": "And from cowardice"
+ },
+ "d168:4:1": {
+  "t": "From the burden of debt"
+ },
+ "d168:4:2": {
+  "t": "And from being overpowered by men"
+ },
+ "d171:1:1": {
+  "t": "O Allah"
+ },
+ "d171:1:2": {
+  "t": "Lord"
+ },
+ "d171:1:3": {
+  "t": "of mankind"
+ },
+ "d171:1:4": {
+  "t": "remove"
+ },
+ "d171:1:5": {
+  "t": "the hardship"
+ },
+ "d171:1:6": {
+  "t": "heal him"
+ },
+ "d171:1:7": {
+  "t": "and You are"
+ },
+ "d171:1:8": {
+  "t": "the Healer"
+ },
+ "d171:1:9": {
+  "t": "there is no"
+ },
+ "d171:1:10": {
+  "t": "healing"
+ },
+ "d171:1:11": {
+  "t": "except"
+ },
+ "d171:1:12": {
+  "t": "Your healing"
+ },
+ "d171:1:13": {
+  "t": "healing"
+ },
+ "d171:1:14": {
+  "t": "that does not"
+ },
+ "d171:1:15": {
+  "t": "leave"
+ },
+ "d171:1:16": {
+  "t": "any sickness"
+ },
+ "d175:1:1": {
+  "t": "O"
+ },
+ "d175:1:2": {
+  "t": "The Ever-Living"
+ },
+ "d175:1:3": {
+  "t": "O"
+ },
+ "d175:1:4": {
+  "t": "The Sustainer"
+ },
+ "d175:1:5": {
+  "t": "Through Your mercy"
+ },
+ "d175:1:6": {
+  "t": "I seek relief"
+ },
+ "d175:1:7": {
+  "t": "O"
+ },
+ "d175:1:8": {
+  "t": "Possessor of"
+ },
+ "d175:1:9": {
+  "t": "Glory"
+ },
+ "d175:1:10": {
+  "t": "And honor"
  },
  "d177:1:1": {
   "t": "There is no god"
  },
  "d177:1:2": {
-  "t": "Except Allah"
+  "t": "Except You"
  },
  "d177:1:3": {
-  "t": "The Most High"
+  "t": "Glory be to You"
  },
  "d177:1:4": {
-  "t": "The Most Forbearing"
+  "t": "Indeed, I"
  },
  "d177:1:5": {
-  "t": "There is no god"
+  "t": "Have been"
  },
  "d177:1:6": {
-  "t": "Except Allah"
- },
- "d177:1:7": {
-  "t": "The Lord"
- },
- "d177:1:8": {
-  "t": "Of the Throne"
- },
- "d177:1:9": {
-  "t": "The Magnificent"
- },
- "d177:1:10": {
-  "t": "There is no god"
- },
- "d177:1:11": {
-  "t": "Except Allah"
- },
- "d177:1:12": {
-  "t": "The Lord"
- },
- "d177:1:13": {
-  "t": "Of the heavens"
- },
- "d177:1:14": {
-  "t": "And the earth"
- },
- "d177:1:15": {
-  "t": "And the Lord"
- },
- "d177:1:16": {
-  "t": "Of the Throne"
- },
- "d177:1:17": {
-  "t": "The Noble"
+  "t": "Of the wrongdoers"
  },
  "d178:1:1": {
-  "t": "O Allah"
+  "t": "There is no god"
  },
  "d178:1:2": {
-  "t": "Save me from them"
+  "t": "Except Allah"
  },
  "d178:1:3": {
-  "t": "In whatever way You will"
+  "t": "The Most High"
+ },
+ "d178:1:4": {
+  "t": "The Most Forbearing"
+ },
+ "d178:1:5": {
+  "t": "There is no god"
+ },
+ "d178:1:6": {
+  "t": "Except Allah"
+ },
+ "d178:1:7": {
+  "t": "The Lord"
+ },
+ "d178:1:8": {
+  "t": "Of the Throne"
+ },
+ "d178:1:9": {
+  "t": "The Magnificent"
+ },
+ "d178:1:10": {
+  "t": "There is no god"
+ },
+ "d178:1:11": {
+  "t": "Except Allah"
+ },
+ "d178:1:12": {
+  "t": "The Lord"
+ },
+ "d178:1:13": {
+  "t": "Of the heavens"
+ },
+ "d178:1:14": {
+  "t": "And the earth"
+ },
+ "d178:1:15": {
+  "t": "And the Lord"
+ },
+ "d178:1:16": {
+  "t": "Of the Throne"
+ },
+ "d178:1:17": {
+  "t": "The Noble"
  },
  "d179:1:1": {
   "t": "O Allah"
  },
  "d179:1:2": {
-  "t": "Indeed, we"
+  "t": "Save me from them"
  },
  "d179:1:3": {
-  "t": "We make You"
- },
- "d179:1:4": {
-  "t": "In their front (against them)"
- },
- "d179:1:5": {
-  "t": "And we seek refuge"
- },
- "d179:1:6": {
-  "t": "In You"
- },
- "d179:1:7": {
-  "t": "From"
- },
- "d179:1:8": {
-  "t": "Their evils"
+  "t": "In whatever way You will"
  },
  "d180:1:1": {
-  "t": "Allah"
+  "t": "O Allah"
  },
  "d180:1:2": {
-  "t": "Is the greatest"
+  "t": "Indeed, we"
  },
  "d180:1:3": {
-  "t": "Allah"
+  "t": "We make You"
  },
  "d180:1:4": {
-  "t": "Is mightier"
+  "t": "In their front (against them)"
  },
  "d180:1:5": {
-  "t": "Than all His creation"
+  "t": "And we seek refuge"
  },
  "d180:1:6": {
-  "t": "Allah"
+  "t": "In You"
  },
  "d180:1:7": {
-  "t": "Is greater"
- },
- "d180:1:8": {
-  "t": "Than all I fear"
- },
- "d180:1:9": {
-  "t": "And all I am wary of"
- },
- "d180:1:10": {
-  "t": "And I seek refuge"
- },
- "d180:1:11": {
-  "t": "With Allah"
- },
- "d180:1:12": {
-  "t": "The One who"
- },
- "d180:1:13": {
-  "t": "There is no god but Him"
- },
- "d180:1:14": {
-  "t": "The One who holds"
- },
- "d180:1:15": {
-  "t": "The seven heavens"
- },
- "d180:1:16": {
-  "t": "From falling"
- },
- "d180:1:17": {
-  "t": "Onto the earth"
- },
- "d180:1:18": {
-  "t": "Except by His permission"
- },
- "d180:1:19": {
   "t": "From"
  },
- "d180:1:20": {
+ "d180:1:8": {
+  "t": "Their evils"
+ },
+ "d181:1:1": {
+  "t": "Allah"
+ },
+ "d181:1:2": {
+  "t": "Is the greatest"
+ },
+ "d181:1:3": {
+  "t": "Allah"
+ },
+ "d181:1:4": {
+  "t": "Is mightier"
+ },
+ "d181:1:5": {
+  "t": "Than all His creation"
+ },
+ "d181:1:6": {
+  "t": "Allah"
+ },
+ "d181:1:7": {
+  "t": "Is greater"
+ },
+ "d181:1:8": {
+  "t": "Than all I fear"
+ },
+ "d181:1:9": {
+  "t": "And all I am wary of"
+ },
+ "d181:1:10": {
+  "t": "And I seek refuge"
+ },
+ "d181:1:11": {
+  "t": "With Allah"
+ },
+ "d181:1:12": {
+  "t": "The One who"
+ },
+ "d181:1:13": {
+  "t": "There is no god but Him"
+ },
+ "d181:1:14": {
+  "t": "The One who holds"
+ },
+ "d181:1:15": {
+  "t": "The seven heavens"
+ },
+ "d181:1:16": {
+  "t": "From falling"
+ },
+ "d181:1:17": {
+  "t": "Onto the earth"
+ },
+ "d181:1:18": {
+  "t": "Except by His permission"
+ },
+ "d181:1:19": {
+  "t": "From"
+ },
+ "d181:1:20": {
   "t": "The evil"
  },
- "d180:1:21": {
+ "d181:1:21": {
   "t": "Of Your slave"
  },
- "d180:2:1": {
+ "d181:2:1": {
   "t": "And his armies"
  },
- "d180:2:2": {
+ "d181:2:2": {
   "t": "And his followers"
  },
- "d180:2:3": {
+ "d181:2:3": {
   "t": "And his supporters"
  },
- "d180:2:4": {
+ "d181:2:4": {
   "t": "From the jinn"
  },
- "d180:2:5": {
+ "d181:2:5": {
   "t": "And humans"
  },
- "d180:2:6": {
+ "d181:2:6": {
   "t": "O Allah"
  },
- "d180:2:7": {
+ "d181:2:7": {
   "t": "Be my protector"
  },
- "d180:2:8": {
+ "d181:2:8": {
   "t": "From their evil"
  },
- "d180:2:9": {
+ "d181:2:9": {
   "t": "Exalted is Your praise"
  },
- "d180:2:10": {
+ "d181:2:10": {
   "t": "Mighty is Your protection"
  },
- "d180:2:11": {
+ "d181:2:11": {
   "t": "Blessed is Your name"
  },
- "d180:3:1": {
+ "d181:3:1": {
   "t": "There is no god but You"
- },
- "d188:1:1": {
-  "t": "O Allah"
- },
- "d188:1:2": {
-  "t": "Indeed, I"
- },
- "d188:1:3": {
-  "t": "Your servant"
- },
- "d188:1:4": {
-  "t": "Son of Your male servant"
- },
- "d188:1:5": {
-  "t": "And son of Your female servant"
- },
- "d188:2:1": {
-  "t": "My forelock"
- },
- "d188:2:2": {
-  "t": "Is in Your hand"
- },
- "d188:2:3": {
-  "t": "Executed"
- },
- "d188:2:4": {
-  "t": "Over me"
- },
- "d188:2:5": {
-  "t": "Your command"
- },
- "d188:2:6": {
-  "t": "Just"
- },
- "d188:2:7": {
-  "t": "Over me"
- },
- "d188:2:8": {
-  "t": "Your decree"
- },
- "d188:3:1": {
-  "t": "I ask You"
- },
- "d188:3:2": {
-  "t": "By every Name"
- },
- "d188:3:3": {
-  "t": "Belonging to You"
- },
- "d188:3:4": {
-  "t": "Which You named Yourself with"
- },
- "d188:3:5": {
-  "t": "Or"
- },
- "d188:3:6": {
-  "t": "Taught"
- },
- "d188:3:7": {
-  "t": "To any of Your creation"
- },
- "d188:3:8": {
-  "t": "Or"
- },
- "d188:3:9": {
-  "t": "Revealed it"
- },
- "d188:3:10": {
-  "t": "In Your Book"
- },
- "d188:4:1": {
-  "t": "Or"
- },
- "d188:4:2": {
-  "t": "Preserved"
- },
- "d188:4:3": {
-  "t": "In the knowledge of the unseen"
- },
- "d188:4:4": {
-  "t": "With You"
- },
- "d188:5:1": {
-  "t": "That"
- },
- "d188:5:2": {
-  "t": "You make"
- },
- "d188:5:3": {
-  "t": "The Qur'an"
- },
- "d188:5:4": {
-  "t": "The life of my heart"
- },
- "d188:5:5": {
-  "t": "And the light of my breast"
- },
- "d188:5:6": {
-  "t": "The banisher of my sorrow"
- },
- "d188:5:7": {
-  "t": "And the reliever of my anxiety"
  },
  "d189:1:1": {
   "t": "O Allah"
@@ -6177,37 +6030,100 @@
   "t": "Indeed, I"
  },
  "d189:1:3": {
-  "t": "Seek refuge"
+  "t": "Your servant"
  },
  "d189:1:4": {
-  "t": "In You"
+  "t": "Son of Your male servant"
  },
  "d189:1:5": {
-  "t": "From"
+  "t": "And son of Your female servant"
  },
- "d189:1:6": {
-  "t": "Withdrawal"
+ "d189:2:1": {
+  "t": "My forelock"
  },
- "d189:1:7": {
-  "t": "Of Your blessing"
+ "d189:2:2": {
+  "t": "Is in Your hand"
  },
- "d189:1:8": {
-  "t": "Change"
+ "d189:2:3": {
+  "t": "Executed"
  },
- "d189:1:9": {
-  "t": "Of Your protection"
+ "d189:2:4": {
+  "t": "Over me"
  },
- "d189:1:10": {
-  "t": "Sudden"
+ "d189:2:5": {
+  "t": "Your command"
  },
- "d189:1:11": {
-  "t": "Of Your punishment"
+ "d189:2:6": {
+  "t": "Just"
  },
- "d189:1:12": {
-  "t": "And all"
+ "d189:2:7": {
+  "t": "Over me"
  },
- "d189:1:13": {
-  "t": "Of Your displeasure"
+ "d189:2:8": {
+  "t": "Your decree"
+ },
+ "d189:3:1": {
+  "t": "I ask You"
+ },
+ "d189:3:2": {
+  "t": "By every Name"
+ },
+ "d189:3:3": {
+  "t": "Belonging to You"
+ },
+ "d189:3:4": {
+  "t": "Which You named Yourself with"
+ },
+ "d189:3:5": {
+  "t": "Or"
+ },
+ "d189:3:6": {
+  "t": "Taught"
+ },
+ "d189:3:7": {
+  "t": "To any of Your creation"
+ },
+ "d189:3:8": {
+  "t": "Or"
+ },
+ "d189:3:9": {
+  "t": "Revealed it"
+ },
+ "d189:3:10": {
+  "t": "In Your Book"
+ },
+ "d189:4:1": {
+  "t": "Or"
+ },
+ "d189:4:2": {
+  "t": "Preserved"
+ },
+ "d189:4:3": {
+  "t": "In the knowledge of the unseen"
+ },
+ "d189:4:4": {
+  "t": "With You"
+ },
+ "d189:5:1": {
+  "t": "That"
+ },
+ "d189:5:2": {
+  "t": "You make"
+ },
+ "d189:5:3": {
+  "t": "The Qur'an"
+ },
+ "d189:5:4": {
+  "t": "The life of my heart"
+ },
+ "d189:5:5": {
+  "t": "And the light of my breast"
+ },
+ "d189:5:6": {
+  "t": "The banisher of my sorrow"
+ },
+ "d189:5:7": {
+  "t": "And the reliever of my anxiety"
  },
  "d190:1:1": {
   "t": "O Allah"
@@ -6216,858 +6132,813 @@
   "t": "Indeed, I"
  },
  "d190:1:3": {
-  "t": "Seek refuge in You"
+  "t": "Seek refuge"
  },
  "d190:1:4": {
-  "t": "From being crushed by a falling wall"
+  "t": "In You"
  },
- "d190:2:1": {
-  "t": "And I seek refuge in You"
+ "d190:1:5": {
+  "t": "From"
  },
- "d190:2:2": {
-  "t": "From falling from a height"
+ "d190:1:6": {
+  "t": "Withdrawal"
  },
- "d190:3:1": {
-  "t": "And I seek refuge in You"
+ "d190:1:7": {
+  "t": "Of Your blessing"
  },
- "d190:3:2": {
-  "t": "From drowning"
+ "d190:1:8": {
+  "t": "Change"
  },
- "d190:3:3": {
-  "t": "And from being burned"
+ "d190:1:9": {
+  "t": "Of Your protection"
  },
- "d190:4:1": {
-  "t": "And I seek refuge in You"
+ "d190:1:10": {
+  "t": "Sudden"
  },
- "d190:4:2": {
-  "t": "From being led astray by Shaytan"
+ "d190:1:11": {
+  "t": "Of Your punishment"
  },
- "d190:4:3": {
-  "t": "At the time of death"
+ "d190:1:12": {
+  "t": "And all"
  },
- "d190:5:1": {
-  "t": "And I seek refuge in You"
- },
- "d190:5:2": {
-  "t": "From dying"
- },
- "d190:5:3": {
-  "t": "In Your cause"
- },
- "d190:5:4": {
-  "t": "While fleeing"
- },
- "d190:6:1": {
-  "t": "And I seek refuge in You"
- },
- "d190:6:2": {
-  "t": "From dying"
- },
- "d190:6:3": {
-  "t": "From a scorpion sting"
+ "d190:1:13": {
+  "t": "Of Your displeasure"
  },
  "d191:1:1": {
   "t": "O Allah"
  },
  "d191:1:2": {
-  "t": "I ask You"
+  "t": "Indeed, I"
  },
  "d191:1:3": {
-  "t": "For all that is good"
+  "t": "Seek refuge in You"
  },
  "d191:1:4": {
-  "t": "All of it"
- },
- "d191:1:5": {
-  "t": "In this world"
- },
- "d191:1:6": {
-  "t": "And in the Hereafter"
- },
- "d191:1:7": {
-  "t": "What I know"
- },
- "d191:1:8": {
-  "t": "Of it"
- },
- "d191:1:9": {
-  "t": "And what I do not know"
+  "t": "From being crushed by a falling wall"
  },
  "d191:2:1": {
   "t": "And I seek refuge in You"
  },
  "d191:2:2": {
-  "t": "From evil"
- },
- "d191:2:3": {
-  "t": "All of it"
- },
- "d191:2:4": {
-  "t": "In this world"
- },
- "d191:2:5": {
-  "t": "And in the Hereafter"
- },
- "d191:2:6": {
-  "t": "What I know"
- },
- "d191:2:7": {
-  "t": "Of it"
- },
- "d191:2:8": {
-  "t": "And what I do not know"
+  "t": "From falling from a height"
  },
  "d191:3:1": {
-  "t": "O Allah"
+  "t": "And I seek refuge in You"
  },
  "d191:3:2": {
-  "t": "I ask You"
+  "t": "From drowning"
  },
  "d191:3:3": {
-  "t": "For the good"
- },
- "d191:3:4": {
-  "t": "That has been asked of You"
- },
- "d191:3:5": {
-  "t": "Your servant and Prophet"
+  "t": "And from being burned"
  },
  "d191:4:1": {
   "t": "And I seek refuge in You"
  },
  "d191:4:2": {
-  "t": "From the evil"
+  "t": "From being led astray by Shaytan"
  },
  "d191:4:3": {
-  "t": "Sought refuge"
- },
- "d191:4:4": {
-  "t": "From it"
- },
- "d191:4:5": {
-  "t": "Your servant and Prophet"
+  "t": "At the time of death"
  },
  "d191:5:1": {
-  "t": "O Allah"
+  "t": "And I seek refuge in You"
  },
  "d191:5:2": {
-  "t": "I ask You"
+  "t": "From dying"
  },
  "d191:5:3": {
-  "t": "For Paradise"
+  "t": "In Your cause"
  },
  "d191:5:4": {
-  "t": "And what brings one closer to it"
- },
- "d191:5:5": {
-  "t": "By words"
- },
- "d191:5:6": {
-  "t": "Or deeds"
+  "t": "While fleeing"
  },
  "d191:6:1": {
   "t": "And I seek refuge in You"
  },
  "d191:6:2": {
-  "t": "From Hell"
+  "t": "From dying"
  },
  "d191:6:3": {
+  "t": "From a scorpion sting"
+ },
+ "d192:1:1": {
+  "t": "O Allah"
+ },
+ "d192:1:2": {
+  "t": "I ask You"
+ },
+ "d192:1:3": {
+  "t": "For all that is good"
+ },
+ "d192:1:4": {
+  "t": "All of it"
+ },
+ "d192:1:5": {
+  "t": "In this world"
+ },
+ "d192:1:6": {
+  "t": "And in the Hereafter"
+ },
+ "d192:1:7": {
+  "t": "What I know"
+ },
+ "d192:1:8": {
+  "t": "Of it"
+ },
+ "d192:1:9": {
+  "t": "And what I do not know"
+ },
+ "d192:2:1": {
+  "t": "And I seek refuge in You"
+ },
+ "d192:2:2": {
+  "t": "From evil"
+ },
+ "d192:2:3": {
+  "t": "All of it"
+ },
+ "d192:2:4": {
+  "t": "In this world"
+ },
+ "d192:2:5": {
+  "t": "And in the Hereafter"
+ },
+ "d192:2:6": {
+  "t": "What I know"
+ },
+ "d192:2:7": {
+  "t": "Of it"
+ },
+ "d192:2:8": {
+  "t": "And what I do not know"
+ },
+ "d192:3:1": {
+  "t": "O Allah"
+ },
+ "d192:3:2": {
+  "t": "I ask You"
+ },
+ "d192:3:3": {
+  "t": "For the good"
+ },
+ "d192:3:4": {
+  "t": "That has been asked of You"
+ },
+ "d192:3:5": {
+  "t": "Your servant and Prophet"
+ },
+ "d192:4:1": {
+  "t": "And I seek refuge in You"
+ },
+ "d192:4:2": {
+  "t": "From the evil"
+ },
+ "d192:4:3": {
+  "t": "Sought refuge"
+ },
+ "d192:4:4": {
+  "t": "From it"
+ },
+ "d192:4:5": {
+  "t": "Your servant and Prophet"
+ },
+ "d192:5:1": {
+  "t": "O Allah"
+ },
+ "d192:5:2": {
+  "t": "I ask You"
+ },
+ "d192:5:3": {
+  "t": "For Paradise"
+ },
+ "d192:5:4": {
   "t": "And what brings one closer to it"
  },
- "d191:6:4": {
+ "d192:5:5": {
   "t": "By words"
  },
- "d191:6:5": {
+ "d192:5:6": {
   "t": "Or deeds"
  },
- "d191:7:1": {
+ "d192:6:1": {
+  "t": "And I seek refuge in You"
+ },
+ "d192:6:2": {
+  "t": "From Hell"
+ },
+ "d192:6:3": {
+  "t": "And what brings one closer to it"
+ },
+ "d192:6:4": {
+  "t": "By words"
+ },
+ "d192:6:5": {
+  "t": "Or deeds"
+ },
+ "d192:7:1": {
   "t": "And I ask You"
  },
- "d191:7:2": {
+ "d192:7:2": {
   "t": "To make"
  },
- "d191:7:3": {
+ "d192:7:3": {
   "t": "Every decree"
  },
- "d191:7:4": {
+ "d192:7:4": {
   "t": "That You decree concerning me"
  },
- "d191:7:5": {
+ "d192:7:5": {
   "t": "Good"
  },
- "d193:1:1": {
+ "d194:1:1": {
   "t": "I seek refuge"
  },
- "d193:1:2": {
+ "d194:1:2": {
   "t": "in the words"
  },
- "d193:1:3": {
+ "d194:1:3": {
   "t": "of Allah"
  },
- "d193:1:4": {
+ "d194:1:4": {
   "t": "perfect"
  },
- "d193:1:5": {
+ "d194:1:5": {
   "t": "from"
  },
- "d193:1:6": {
-  "t": "every"
- },
- "d193:1:7": {
-  "t": "devil"
- },
- "d193:1:8": {
-  "t": "and"
- },
- "d193:1:9": {
-  "t": "poisonous creature"
- },
- "d193:1:10": {
-  "t": "and from"
- },
- "d193:1:11": {
-  "t": "every"
- },
- "d193:1:12": {
-  "t": "eye"
- },
- "d193:1:13": {
-  "t": "harmful"
- },
- "d194:1:1": {
-  "t": "O Allah"
- },
- "d194:1:2": {
-  "t": "Indeed, I"
- },
- "d194:1:3": {
-  "t": "Seek Your guidance"
- },
- "d194:1:4": {
-  "t": "Through Your knowledge"
- },
- "d194:1:5": {
-  "t": "And seek ability from You"
- },
  "d194:1:6": {
-  "t": "Through Your power"
+  "t": "every"
  },
  "d194:1:7": {
-  "t": "And I ask You"
+  "t": "devil"
  },
  "d194:1:8": {
-  "t": "From Your bounty"
+  "t": "and"
  },
  "d194:1:9": {
-  "t": "The great"
+  "t": "poisonous creature"
  },
  "d194:1:10": {
-  "t": "Indeed, You"
+  "t": "and from"
  },
  "d194:1:11": {
-  "t": "Are capable"
+  "t": "every"
  },
  "d194:1:12": {
-  "t": "And I am not"
+  "t": "eye"
  },
  "d194:1:13": {
-  "t": "And You know"
+  "t": "harmful"
  },
- "d194:1:14": {
-  "t": "And I do not"
- },
- "d194:1:15": {
-  "t": "And You are"
- },
- "d194:1:16": {
-  "t": "The Knower of the unseen"
- },
- "d194:1:17": {
+ "d195:1:1": {
   "t": "O Allah"
  },
- "d194:1:18": {
+ "d195:1:2": {
+  "t": "Indeed, I"
+ },
+ "d195:1:3": {
+  "t": "Seek Your guidance"
+ },
+ "d195:1:4": {
+  "t": "Through Your knowledge"
+ },
+ "d195:1:5": {
+  "t": "And seek ability from You"
+ },
+ "d195:1:6": {
+  "t": "Through Your power"
+ },
+ "d195:1:7": {
+  "t": "And I ask You"
+ },
+ "d195:1:8": {
+  "t": "From Your bounty"
+ },
+ "d195:1:9": {
+  "t": "The great"
+ },
+ "d195:1:10": {
+  "t": "Indeed, You"
+ },
+ "d195:1:11": {
+  "t": "Are capable"
+ },
+ "d195:1:12": {
+  "t": "And I am not"
+ },
+ "d195:1:13": {
+  "t": "And You know"
+ },
+ "d195:1:14": {
+  "t": "And I do not"
+ },
+ "d195:1:15": {
+  "t": "And You are"
+ },
+ "d195:1:16": {
+  "t": "The Knower of the unseen"
+ },
+ "d195:1:17": {
+  "t": "O Allah"
+ },
+ "d195:1:18": {
   "t": "If You know"
  },
- "d194:1:20": {
+ "d195:1:20": {
   "t": "This matter"
  },
- "d194:1:21": {
+ "d195:1:21": {
   "t": "Is good for me"
  },
- "d194:1:22": {
+ "d195:1:22": {
   "t": "In my religion"
  },
- "d194:1:23": {
+ "d195:1:23": {
   "t": "And my livelihood"
  },
- "d194:1:24": {
+ "d195:1:24": {
   "t": "And the outcome of my affairs"
  },
- "d194:1:25": {
+ "d195:1:25": {
   "t": "Then decree it for me"
  },
- "d194:1:26": {
+ "d195:1:26": {
   "t": "And make it easy for me"
  },
- "d194:1:27": {
+ "d195:1:27": {
   "t": "Then bless me in it"
  },
- "d194:1:28": {
+ "d195:1:28": {
   "t": "And if You know"
  },
- "d194:1:29": {
+ "d195:1:29": {
   "t": "That this matter"
  },
- "d194:1:30": {
+ "d195:1:30": {
   "t": "Is bad for me"
  },
- "d194:1:31": {
+ "d195:1:31": {
   "t": "In my religion"
  },
- "d194:1:32": {
+ "d195:1:32": {
   "t": "And my livelihood"
  },
- "d194:1:33": {
+ "d195:1:33": {
   "t": "And the outcome of my affairs"
  },
- "d194:1:34": {
+ "d195:1:34": {
   "t": "Then turn it away from me"
  },
- "d194:1:35": {
+ "d195:1:35": {
   "t": "And turn me away from it"
  },
- "d194:1:36": {
+ "d195:1:36": {
   "t": "And decree for me"
  },
- "d194:1:37": {
+ "d195:1:37": {
   "t": "What is good"
  },
- "d194:1:38": {
+ "d195:1:38": {
   "t": "Wherever it may be"
  },
- "d194:1:39": {
+ "d195:1:39": {
   "t": "And make me content with it"
  },
- "d199:3:1": {
+ "d200:3:1": {
   "t": "Grant"
  },
- "d199:3:2": {
+ "d200:3:2": {
   "t": "To Muhammad"
  },
- "d199:3:3": {
+ "d200:3:3": {
   "t": "The means of intercession"
  },
- "d199:3:4": {
+ "d200:3:4": {
   "t": "And the virtue (illustriousness)"
  },
- "d204:1:1": {
-  "t": "praise"
- },
- "d204:1:2": {
-  "t": "is to Allah"
- },
- "d204:1:3": {
-  "t": "praise"
- },
- "d204:1:4": {
-  "t": "abundant"
- },
- "d204:1:5": {
-  "t": "good"
- },
- "d204:1:6": {
-  "t": "blessed"
- },
- "d204:1:7": {
-  "t": "not"
- },
- "d204:1:8": {
-  "t": "sufficient/ending"
- },
- "d204:1:9": {
-  "t": "and not"
- },
- "d204:1:10": {
-  "t": "bid farewell to"
- },
- "d204:1:11": {
-  "t": "and not"
- },
- "d204:1:12": {
-  "t": "dispensable"
- },
- "d204:1:13": {
-  "t": "from it"
- },
- "d204:1:14": {
-  "t": "our Lord"
- },
  "d205:1:1": {
-  "t": "Praise"
+  "t": "praise"
  },
  "d205:1:2": {
   "t": "is to Allah"
  },
  "d205:1:3": {
-  "t": "Who"
+  "t": "praise"
  },
  "d205:1:4": {
-  "t": "has satisfied our needs"
+  "t": "abundant"
  },
  "d205:1:5": {
-  "t": "and quenched our thirst"
+  "t": "good"
  },
  "d205:1:6": {
-  "t": "not"
+  "t": "blessed"
  },
  "d205:1:7": {
-  "t": "compensated"
- },
- "d205:1:8": {
-  "t": "nor"
- },
- "d205:1:9": {
-  "t": "denied"
- },
- "d205:2:1": {
-  "t": "Praise"
- },
- "d205:2:2": {
-  "t": "is to Allah"
- },
- "d205:2:3": {
-  "t": "our Lord"
- },
- "d205:2:4": {
   "t": "not"
  },
- "d205:2:5": {
-  "t": "compensated"
+ "d205:1:8": {
+  "t": "sufficient/ending"
  },
- "d205:2:6": {
-  "t": "nor"
+ "d205:1:9": {
+  "t": "and not"
  },
- "d205:2:7": {
-  "t": "left/bid farewell to"
+ "d205:1:10": {
+  "t": "bid farewell to"
  },
- "d205:2:8": {
-  "t": "nor"
+ "d205:1:11": {
+  "t": "and not"
  },
- "d205:2:9": {
+ "d205:1:12": {
   "t": "dispensable"
  },
- "d205:2:10": {
+ "d205:1:13": {
+  "t": "from it"
+ },
+ "d205:1:14": {
   "t": "our Lord"
  },
  "d206:1:1": {
-  "t": "All praise"
+  "t": "Praise"
  },
  "d206:1:2": {
-  "t": "is due to Allah"
+  "t": "is to Allah"
  },
  "d206:1:3": {
-  "t": "praise"
+  "t": "Who"
  },
  "d206:1:4": {
-  "t": "abundant"
+  "t": "has satisfied our needs"
  },
  "d206:1:5": {
-  "t": "good"
+  "t": "and quenched our thirst"
  },
  "d206:1:6": {
-  "t": "blessed"
+  "t": "not"
  },
  "d206:1:7": {
-  "t": "in it"
+  "t": "compensated"
  },
  "d206:1:8": {
-  "t": "without being"
- },
- "d206:1:9": {
-  "t": "left off"
- },
- "d206:1:10": {
   "t": "nor"
  },
- "d206:1:11": {
-  "t": "dispensable/without need of it"
+ "d206:1:9": {
+  "t": "denied"
  },
- "d206:1:12": {
-  "t": "from it"
+ "d206:2:1": {
+  "t": "Praise"
  },
- "d206:1:13": {
+ "d206:2:2": {
+  "t": "is to Allah"
+ },
+ "d206:2:3": {
   "t": "our Lord"
  },
- "d213:1:1": {
-  "t": "O Allah"
+ "d206:2:4": {
+  "t": "not"
  },
- "d213:1:2": {
-  "t": "Lord of"
+ "d206:2:5": {
+  "t": "compensated"
  },
- "d213:1:3": {
-  "t": "the heavens"
+ "d206:2:6": {
+  "t": "nor"
  },
- "d213:1:4": {
-  "t": "and Lord of"
+ "d206:2:7": {
+  "t": "left/bid farewell to"
  },
- "d213:1:5": {
-  "t": "the earth"
+ "d206:2:8": {
+  "t": "nor"
  },
- "d213:1:6": {
-  "t": "and Lord of"
+ "d206:2:9": {
+  "t": "dispensable"
  },
- "d213:1:7": {
-  "t": "all"
+ "d206:2:10": {
+  "t": "our Lord"
  },
- "d213:1:8": {
-  "t": "things"
+ "d207:1:1": {
+  "t": "All praise"
  },
- "d213:1:9": {
-  "t": "Cleaver of"
+ "d207:1:2": {
+  "t": "is due to Allah"
  },
- "d213:1:10": {
-  "t": "the seed"
+ "d207:1:3": {
+  "t": "praise"
  },
- "d213:1:11": {
-  "t": "and the kernel"
+ "d207:1:4": {
+  "t": "abundant"
  },
- "d213:1:12": {
-  "t": "Revealer of"
+ "d207:1:5": {
+  "t": "good"
  },
- "d213:1:13": {
-  "t": "the Tawrah (Torah)"
+ "d207:1:6": {
+  "t": "blessed"
  },
- "d213:1:14": {
-  "t": "and the Injil (Gospel)"
+ "d207:1:7": {
+  "t": "in it"
  },
- "d213:1:15": {
-  "t": "and the Qur’an"
+ "d207:1:8": {
+  "t": "without being"
  },
- "d213:1:16": {
-  "t": "the Magnificent"
+ "d207:1:9": {
+  "t": "left off"
  },
- "d213:1:17": {
-  "t": "I seek refuge"
+ "d207:1:10": {
+  "t": "nor"
  },
- "d213:1:18": {
-  "t": "with You"
+ "d207:1:11": {
+  "t": "dispensable/without need of it"
  },
- "d213:1:19": {
-  "t": "from"
+ "d207:1:12": {
+  "t": "from it"
  },
- "d213:1:20": {
-  "t": "the evil"
- },
- "d213:1:21": {
-  "t": "of every"
- },
- "d213:1:22": {
-  "t": "creature"
- },
- "d213:1:23": {
-  "t": "You"
- },
- "d213:1:24": {
-  "t": "seize"
- },
- "d213:1:25": {
-  "t": "by its forelock"
- },
- "d213:1:26": {
-  "t": "You are"
- },
- "d213:1:27": {
-  "t": "the First"
- },
- "d213:1:28": {
-  "t": "so there is nothing"
- },
- "d213:1:29": {
-  "t": "before You"
- },
- "d213:1:30": {
-  "t": "anything"
- },
- "d213:1:31": {
-  "t": "and You are"
- },
- "d213:1:32": {
-  "t": "the Last"
- },
- "d213:1:33": {
-  "t": "so there is nothing"
- },
- "d213:1:34": {
-  "t": "after You"
- },
- "d213:1:35": {
-  "t": "anything"
- },
- "d213:1:36": {
-  "t": "and You are"
- },
- "d213:1:37": {
-  "t": "the Most High (Az-Zahir)"
- },
- "d213:1:38": {
-  "t": "so there is nothing"
- },
- "d213:1:39": {
-  "t": "above You"
- },
- "d213:1:40": {
-  "t": "anything"
- },
- "d213:1:41": {
-  "t": "and You are"
- },
- "d213:1:42": {
-  "t": "the Most Near (Al-Batin)"
- },
- "d213:1:43": {
-  "t": "so there is nothing"
- },
- "d213:1:44": {
-  "t": "nearer than You"
- },
- "d213:1:45": {
-  "t": "anything"
- },
- "d213:1:46": {
-  "t": "settle"
- },
- "d213:1:47": {
-  "t": "for me"
- },
- "d213:1:48": {
-  "t": "the debt"
- },
- "d213:1:49": {
-  "t": "and spare me"
- },
- "d213:1:50": {
-  "t": "from"
- },
- "d213:1:51": {
-  "t": "poverty"
+ "d207:1:13": {
+  "t": "our Lord"
  },
  "d214:1:1": {
-  "t": "O Lord"
- },
- "d214:1:2": {
-  "t": "by Your leave"
- },
- "d214:1:3": {
-  "t": "I lie down"
- },
- "d214:1:4": {
-  "t": "my side"
- },
- "d214:1:5": {
-  "t": "and by Your leave"
- },
- "d214:1:6": {
-  "t": "I rise it"
- },
- "d214:1:7": {
-  "t": "so if"
- },
- "d214:1:8": {
-  "t": "You take"
- },
- "d214:1:9": {
-  "t": "my soul"
- },
- "d214:1:10": {
-  "t": "then have mercy on it"
- },
- "d214:1:11": {
-  "t": "and if"
- },
- "d214:1:12": {
-  "t": "You return it"
- },
- "d214:1:13": {
-  "t": "then protect it"
- },
- "d214:1:14": {
-  "t": "as"
- },
- "d214:1:15": {
-  "t": "You protect"
- },
- "d214:1:16": {
-  "t": "with it"
- },
- "d214:1:17": {
-  "t": "Your slaves"
- },
- "d214:1:18": {
-  "t": "righteous"
- },
- "d216:1:1": {
   "t": "O Allah"
  },
- "d216:1:2": {
-  "t": "I have submitted"
+ "d214:1:2": {
+  "t": "Lord of"
  },
- "d216:1:3": {
-  "t": "my face (i.e., myself)"
+ "d214:1:3": {
+  "t": "the heavens"
  },
- "d216:1:4": {
-  "t": "to You"
+ "d214:1:4": {
+  "t": "and Lord of"
  },
- "d216:1:5": {
-  "t": "and I have entrusted"
+ "d214:1:5": {
+  "t": "the earth"
  },
- "d216:1:6": {
-  "t": "all my affairs"
+ "d214:1:6": {
+  "t": "and Lord of"
  },
- "d216:1:7": {
-  "t": "to You"
+ "d214:1:7": {
+  "t": "all"
  },
- "d216:1:8": {
-  "t": "and I have taken refuge"
+ "d214:1:8": {
+  "t": "things"
  },
- "d216:1:9": {
-  "t": "my back"
+ "d214:1:9": {
+  "t": "Cleaver of"
  },
- "d216:1:10": {
-  "t": "to You"
+ "d214:1:10": {
+  "t": "the seed"
  },
- "d216:1:11": {
-  "t": "with hope"
+ "d214:1:11": {
+  "t": "and the kernel"
  },
- "d216:1:12": {
-  "t": "and with fear"
+ "d214:1:12": {
+  "t": "Revealer of"
  },
- "d216:1:13": {
-  "t": "to You"
+ "d214:1:13": {
+  "t": "the Tawrah (Torah)"
  },
- "d216:1:14": {
-  "t": "there is no"
+ "d214:1:14": {
+  "t": "and the Injil (Gospel)"
  },
- "d216:1:15": {
-  "t": "refuge"
+ "d214:1:15": {
+  "t": "and the Qur’an"
  },
- "d216:1:16": {
-  "t": "and no"
+ "d214:1:16": {
+  "t": "the Magnificent"
  },
- "d216:1:17": {
-  "t": "place of escape"
+ "d214:1:17": {
+  "t": "I seek refuge"
  },
- "d216:1:18": {
-  "t": "from You"
+ "d214:1:18": {
+  "t": "with You"
  },
- "d216:1:19": {
-  "t": "except"
+ "d214:1:19": {
+  "t": "from"
  },
- "d216:1:20": {
-  "t": "to You"
+ "d214:1:20": {
+  "t": "the evil"
  },
- "d216:1:21": {
-  "t": "I believe"
+ "d214:1:21": {
+  "t": "of every"
  },
- "d216:1:22": {
-  "t": "in Your Book"
+ "d214:1:22": {
+  "t": "creature"
  },
- "d216:1:23": {
-  "t": "which"
+ "d214:1:23": {
+  "t": "You"
  },
- "d216:1:24": {
-  "t": "You have revealed"
+ "d214:1:24": {
+  "t": "seize"
  },
- "d216:1:25": {
-  "t": "and in Your Prophet"
+ "d214:1:25": {
+  "t": "by its forelock"
  },
- "d216:1:26": {
-  "t": "whom"
+ "d214:1:26": {
+  "t": "You are"
  },
- "d216:1:27": {
-  "t": "You have sent"
+ "d214:1:27": {
+  "t": "the First"
+ },
+ "d214:1:28": {
+  "t": "so there is nothing"
+ },
+ "d214:1:29": {
+  "t": "before You"
+ },
+ "d214:1:30": {
+  "t": "anything"
+ },
+ "d214:1:31": {
+  "t": "and You are"
+ },
+ "d214:1:32": {
+  "t": "the Last"
+ },
+ "d214:1:33": {
+  "t": "so there is nothing"
+ },
+ "d214:1:34": {
+  "t": "after You"
+ },
+ "d214:1:35": {
+  "t": "anything"
+ },
+ "d214:1:36": {
+  "t": "and You are"
+ },
+ "d214:1:37": {
+  "t": "the Most High (Az-Zahir)"
+ },
+ "d214:1:38": {
+  "t": "so there is nothing"
+ },
+ "d214:1:39": {
+  "t": "above You"
+ },
+ "d214:1:40": {
+  "t": "anything"
+ },
+ "d214:1:41": {
+  "t": "and You are"
+ },
+ "d214:1:42": {
+  "t": "the Most Near (Al-Batin)"
+ },
+ "d214:1:43": {
+  "t": "so there is nothing"
+ },
+ "d214:1:44": {
+  "t": "nearer than You"
+ },
+ "d214:1:45": {
+  "t": "anything"
+ },
+ "d214:1:46": {
+  "t": "settle"
+ },
+ "d214:1:47": {
+  "t": "for me"
+ },
+ "d214:1:48": {
+  "t": "the debt"
+ },
+ "d214:1:49": {
+  "t": "and spare me"
+ },
+ "d214:1:50": {
+  "t": "from"
+ },
+ "d214:1:51": {
+  "t": "poverty"
+ },
+ "d215:1:1": {
+  "t": "O Lord"
+ },
+ "d215:1:2": {
+  "t": "by Your leave"
+ },
+ "d215:1:3": {
+  "t": "I lie down"
+ },
+ "d215:1:4": {
+  "t": "my side"
+ },
+ "d215:1:5": {
+  "t": "and by Your leave"
+ },
+ "d215:1:6": {
+  "t": "I rise it"
+ },
+ "d215:1:7": {
+  "t": "so if"
+ },
+ "d215:1:8": {
+  "t": "You take"
+ },
+ "d215:1:9": {
+  "t": "my soul"
+ },
+ "d215:1:10": {
+  "t": "then have mercy on it"
+ },
+ "d215:1:11": {
+  "t": "and if"
+ },
+ "d215:1:12": {
+  "t": "You return it"
+ },
+ "d215:1:13": {
+  "t": "then protect it"
+ },
+ "d215:1:14": {
+  "t": "as"
+ },
+ "d215:1:15": {
+  "t": "You protect"
+ },
+ "d215:1:16": {
+  "t": "with it"
+ },
+ "d215:1:17": {
+  "t": "Your slaves"
+ },
+ "d215:1:18": {
+  "t": "righteous"
  },
  "d217:1:1": {
   "t": "O Allah"
  },
  "d217:1:2": {
-  "t": "indeed I"
+  "t": "I have submitted"
  },
  "d217:1:3": {
-  "t": "have submitted"
- },
- "d217:1:4": {
   "t": "my face (i.e., myself)"
  },
- "d217:1:5": {
-  "t": "towards You"
+ "d217:1:4": {
+  "t": "to You"
  },
- "d217:1:6": {
+ "d217:1:5": {
   "t": "and I have entrusted"
  },
- "d217:1:7": {
+ "d217:1:6": {
   "t": "all my affairs"
  },
- "d217:1:8": {
+ "d217:1:7": {
   "t": "to You"
  },
- "d217:1:9": {
+ "d217:1:8": {
   "t": "and I have taken refuge"
  },
- "d217:1:10": {
+ "d217:1:9": {
   "t": "my back"
  },
- "d217:1:11": {
+ "d217:1:10": {
   "t": "to You"
  },
- "d217:1:12": {
+ "d217:1:11": {
   "t": "with hope"
  },
- "d217:1:13": {
+ "d217:1:12": {
   "t": "and with fear"
  },
- "d217:1:14": {
-  "t": "in You"
- },
- "d217:1:15": {
-  "t": "there is no"
- },
- "d217:1:16": {
-  "t": "refuge"
- },
- "d217:1:17": {
-  "t": "and no"
- },
- "d217:1:18": {
-  "t": "deliverer"
- },
- "d217:1:19": {
-  "t": "from You"
- },
- "d217:1:20": {
-  "t": "except"
- },
- "d217:1:21": {
+ "d217:1:13": {
   "t": "to You"
  },
- "d217:1:22": {
+ "d217:1:14": {
+  "t": "there is no"
+ },
+ "d217:1:15": {
+  "t": "refuge"
+ },
+ "d217:1:16": {
+  "t": "and no"
+ },
+ "d217:1:17": {
+  "t": "place of escape"
+ },
+ "d217:1:18": {
+  "t": "from You"
+ },
+ "d217:1:19": {
+  "t": "except"
+ },
+ "d217:1:20": {
+  "t": "to You"
+ },
+ "d217:1:21": {
   "t": "I believe"
  },
- "d217:1:23": {
+ "d217:1:22": {
   "t": "in Your Book"
  },
- "d217:1:24": {
+ "d217:1:23": {
   "t": "which"
  },
- "d217:1:25": {
+ "d217:1:24": {
   "t": "You have revealed"
  },
- "d217:1:26": {
+ "d217:1:25": {
   "t": "and in Your Prophet"
  },
- "d217:1:27": {
+ "d217:1:26": {
   "t": "whom"
  },
- "d217:1:28": {
+ "d217:1:27": {
   "t": "You have sent"
  },
  "d218:1:1": {
@@ -7077,28 +6948,28 @@
   "t": "indeed I"
  },
  "d218:1:3": {
-  "t": "I have submitted"
+  "t": "have submitted"
  },
  "d218:1:4": {
-  "t": "myself"
+  "t": "my face (i.e., myself)"
  },
  "d218:1:5": {
-  "t": "to You"
+  "t": "towards You"
  },
  "d218:1:6": {
-  "t": "and I turn"
+  "t": "and I have entrusted"
  },
  "d218:1:7": {
-  "t": "my face (i.e., myself)"
+  "t": "all my affairs"
  },
  "d218:1:8": {
   "t": "to You"
  },
  "d218:1:9": {
-  "t": "and I have entrusted"
+  "t": "and I have taken refuge"
  },
  "d218:1:10": {
-  "t": "all my affairs"
+  "t": "my back"
  },
  "d218:1:11": {
   "t": "to You"
@@ -7110,1047 +6981,1131 @@
   "t": "and with fear"
  },
  "d218:1:14": {
-  "t": "towards You"
- },
- "d218:1:15": {
-  "t": "and I have placed"
- },
- "d218:1:16": {
-  "t": "my back"
- },
- "d218:1:17": {
-  "t": "in Your protection"
- },
- "d218:1:18": {
-  "t": "there is no"
- },
- "d218:1:19": {
-  "t": "refuge"
- },
- "d218:1:20": {
-  "t": "and no"
- },
- "d218:1:21": {
-  "t": "place of escape"
- },
- "d218:1:22": {
-  "t": "from You"
- },
- "d218:1:23": {
-  "t": "except"
- },
- "d218:1:24": {
-  "t": "to You"
- },
- "d218:1:25": {
-  "t": "I believe"
- },
- "d218:1:26": {
-  "t": "in Your Book"
- },
- "d218:1:27": {
-  "t": "which"
- },
- "d218:1:28": {
-  "t": "You have revealed"
- },
- "d218:1:29": {
-  "t": "and in Your Prophet"
- },
- "d218:1:30": {
-  "t": "whom"
- },
- "d218:1:31": {
-  "t": "You have sent"
- },
- "d225:1:1": {
-  "t": "in Your name"
- },
- "d225:1:2": {
-  "t": "O my Lord"
- },
- "d225:1:3": {
-  "t": "I have placed"
- },
- "d225:1:4": {
-  "t": "my side (body)"
- },
- "d225:1:5": {
-  "t": "and by Your will"
- },
- "d225:1:6": {
-  "t": "I will raise it"
- },
- "d225:1:7": {
-  "t": "if"
- },
- "d225:1:8": {
-  "t": "You seize"
- },
- "d225:1:9": {
-  "t": "my soul"
- },
- "d225:1:10": {
-  "t": "then have mercy on it"
- },
- "d225:1:11": {
-  "t": "and if"
- },
- "d225:1:12": {
-  "t": "You return it"
- },
- "d225:1:13": {
-  "t": "then protect it"
- },
- "d225:1:14": {
-  "t": "as"
- },
- "d225:1:15": {
-  "t": "You protect"
- },
- "d225:1:16": {
-  "t": "with it"
- },
- "d225:1:17": {
-  "t": "Your servants"
- },
- "d225:1:18": {
-  "t": "the righteous"
- },
- "d226:1:1": {
-  "t": "Glory be to You"
- },
- "d226:1:2": {
-  "t": "O Allah"
- },
- "d226:1:3": {
-  "t": "my Lord"
- },
- "d226:1:4": {
-  "t": "by Your grace"
- },
- "d226:1:5": {
-  "t": "I place"
- },
- "d226:1:6": {
-  "t": "my side (body)"
- },
- "d226:1:7": {
-  "t": "and by Your will"
- },
- "d226:1:8": {
-  "t": "I take it up"
- },
- "d226:1:9": {
-  "t": "if"
- },
- "d226:1:10": {
-  "t": "You withhold"
- },
- "d226:1:11": {
-  "t": "my soul"
- },
- "d226:1:12": {
-  "t": "then forgive"
- },
- "d226:1:13": {
-  "t": "it"
- },
- "d226:1:14": {
-  "t": "and if"
- },
- "d226:1:15": {
-  "t": "You return it"
- },
- "d226:1:16": {
-  "t": "then protect it"
- },
- "d226:1:17": {
-  "t": "with that with which"
- },
- "d226:1:18": {
-  "t": "You protect"
- },
- "d226:1:19": {
-  "t": "with it"
- },
- "d226:1:20": {
-  "t": "Your servants"
- },
- "d226:1:21": {
-  "t": "the righteous"
- },
- "d236:1:1": {
-  "t": "O Allah"
- },
- "d236:1:2": {
-  "t": "All the praises are for You"
- },
- "d236:1:3": {
-  "t": "You are"
- },
- "d236:1:4": {
-  "t": "The light of the heavens and the earth"
- },
- "d236:2:1": {
-  "t": "And all the praises are for You"
- },
- "d236:2:2": {
-  "t": "You are"
- },
- "d236:2:3": {
-  "t": "The Sustainer of the heavens and the earth"
- },
- "d236:3:1": {
-  "t": "And all the praises are for You"
- },
- "d236:3:2": {
-  "t": "You are"
- },
- "d236:3:3": {
-  "t": "The Lord of the heavens and the earth"
- },
- "d236:3:4": {
-  "t": "And whatever is within them"
- },
- "d236:4:1": {
-  "t": "You are the Truth"
- },
- "d236:4:2": {
-  "t": "And Your promise is the Truth"
- },
- "d236:4:3": {
-  "t": "And Your speech is the Truth"
- },
- "d236:4:4": {
-  "t": "And meeting You is the Truth"
- },
- "d236:5:1": {
-  "t": "And Paradise is the Truth"
- },
- "d236:5:2": {
-  "t": "And Hellfire is the Truth"
- },
- "d236:5:3": {
-  "t": "And the Prophets are the Truth"
- },
- "d236:5:4": {
-  "t": "And the Hour is the Truth"
- },
- "d236:6:1": {
-  "t": "O Allah"
- },
- "d236:6:2": {
-  "t": "I submit to You"
- },
- "d236:6:3": {
-  "t": "And believe in You"
- },
- "d236:6:4": {
-  "t": "And depend upon You"
- },
- "d236:6:5": {
-  "t": "And turn to You"
- },
- "d236:7:1": {
-  "t": "And through You, I fight"
- },
- "d236:7:2": {
-  "t": "And through You, I judge"
- },
- "d236:7:3": {
-  "t": "So forgive me"
- },
- "d236:7:4": {
-  "t": "My past and future sins"
- },
- "d236:7:5": {
-  "t": "Those I did in secret and those I did in public"
- },
- "d236:8:1": {
-  "t": "You are my God"
- },
- "d236:8:2": {
-  "t": "There is no god but You"
- },
- "d238:1:1": {
-  "t": "a listener listened"
- },
- "d238:1:2": {
-  "t": "a listener"
- },
- "d238:1:3": {
-  "t": "to the praise"
- },
- "d238:1:4": {
-  "t": "of Allah"
- },
- "d238:1:5": {
-  "t": "and good"
- },
- "d238:1:6": {
-  "t": "His trial"
- },
- "d238:1:7": {
-  "t": "upon us"
- },
- "d238:1:8": {
-  "t": "O our Lord"
- },
- "d238:1:9": {
-  "t": "accompany us"
- },
- "d238:1:10": {
-  "t": "and bestow grace"
- },
- "d238:1:11": {
-  "t": "upon us"
- },
- "d238:1:12": {
-  "t": "seeking refuge"
- },
- "d238:1:13": {
-  "t": "in Allah"
- },
- "d238:1:14": {
-  "t": "from"
- },
- "d238:1:15": {
-  "t": "the Fire"
- },
- "d239:1:1": {
-  "t": "in the name"
- },
- "d239:1:2": {
-  "t": "of Allah"
- },
- "d239:1:3": {
-  "t": "I trust"
- },
- "d239:1:4": {
-  "t": "upon"
- },
- "d239:1:5": {
-  "t": "Allah"
- },
- "d239:1:6": {
-  "t": "there is no"
- },
- "d239:1:7": {
-  "t": "might"
- },
- "d239:1:8": {
-  "t": "and no"
- },
- "d239:1:9": {
-  "t": "power"
- },
- "d239:1:10": {
-  "t": "except"
- },
- "d239:1:11": {
-  "t": "by Allah"
- },
- "d240:1:1": {
-  "t": "O Allah"
- },
- "d240:1:2": {
-  "t": "indeed I"
- },
- "d240:1:3": {
-  "t": "seek refuge"
- },
- "d240:1:4": {
   "t": "in You"
  },
- "d240:1:5": {
-  "t": "that"
- },
- "d240:1:6": {
-  "t": "I go astray"
- },
- "d240:1:7": {
-  "t": "or"
- },
- "d240:1:8": {
-  "t": "be led astray"
- },
- "d240:1:9": {
-  "t": "or"
- },
- "d240:1:10": {
-  "t": "I slip (into sin)"
- },
- "d240:1:11": {
-  "t": "or"
- },
- "d240:1:12": {
-  "t": "be made to slip"
- },
- "d240:1:13": {
-  "t": "or"
- },
- "d240:1:14": {
-  "t": "I oppress"
- },
- "d240:1:15": {
-  "t": "or"
- },
- "d240:1:16": {
-  "t": "be oppressed"
- },
- "d240:1:17": {
-  "t": "or"
- },
- "d240:1:18": {
-  "t": "I act ignorantly"
- },
- "d240:1:19": {
-  "t": "or"
- },
- "d240:1:20": {
-  "t": "ignorance be shown"
- },
- "d240:1:21": {
-  "t": "towards me"
- },
- "d250:1:1": {
-  "t": "Glory be"
- },
- "d250:1:2": {
-  "t": "to your Lord"
- },
- "d250:1:3": {
-  "t": "the Lord"
- },
- "d250:1:4": {
-  "t": "of might, honor"
- },
- "d250:1:5": {
-  "t": "above what"
- },
- "d250:1:6": {
-  "t": "they ascribe/describe"
- },
- "d250:2:1": {
-  "t": "and peace"
- },
- "d250:2:2": {
-  "t": "upon"
- },
- "d250:2:3": {
-  "t": "the messengers"
- },
- "d250:3:1": {
-  "t": "and praise"
- },
- "d250:3:2": {
-  "t": "be to Allah"
- },
- "d250:3:3": {
-  "t": "the Lord"
- },
- "d250:3:4": {
-  "t": "of all worlds"
- },
- "d251:1:1": {
-  "t": "Glory is to You"
- },
- "d251:1:2": {
-  "t": "O Allah"
- },
- "d251:1:3": {
-  "t": "and with Your praise"
- },
- "d251:1:4": {
-  "t": "I bear witness"
- },
- "d251:1:5": {
-  "t": "that"
- },
- "d251:1:6": {
+ "d218:1:15": {
   "t": "there is no"
  },
- "d251:1:7": {
-  "t": "god"
+ "d218:1:16": {
+  "t": "refuge"
  },
- "d251:1:8": {
+ "d218:1:17": {
+  "t": "and no"
+ },
+ "d218:1:18": {
+  "t": "deliverer"
+ },
+ "d218:1:19": {
+  "t": "from You"
+ },
+ "d218:1:20": {
   "t": "except"
  },
- "d251:1:9": {
-  "t": "You"
- },
- "d251:1:10": {
-  "t": "I seek Your forgiveness"
- },
- "d251:1:11": {
-  "t": "and I repent"
- },
- "d251:1:12": {
+ "d218:1:21": {
   "t": "to You"
  },
- "d252:1:1": {
-  "t": "O my Lord"
+ "d218:1:22": {
+  "t": "I believe"
  },
- "d252:1:2": {
-  "t": "forgive"
+ "d218:1:23": {
+  "t": "in Your Book"
  },
- "d252:1:3": {
-  "t": "me"
+ "d218:1:24": {
+  "t": "which"
  },
- "d252:1:4": {
-  "t": "and accept repentance"
+ "d218:1:25": {
+  "t": "You have revealed"
  },
- "d252:1:5": {
-  "t": "upon me"
+ "d218:1:26": {
+  "t": "and in Your Prophet"
  },
- "d252:1:6": {
-  "t": "indeed You"
+ "d218:1:27": {
+  "t": "whom"
  },
- "d252:1:7": {
-  "t": "You are"
+ "d218:1:28": {
+  "t": "You have sent"
  },
- "d252:1:8": {
-  "t": "the Oft-Returning"
- },
- "d252:1:9": {
-  "t": "the Most Forgiving"
- },
- "d253:1:1": {
+ "d219:1:1": {
   "t": "O Allah"
  },
+ "d219:1:2": {
+  "t": "indeed I"
+ },
+ "d219:1:3": {
+  "t": "I have submitted"
+ },
+ "d219:1:4": {
+  "t": "myself"
+ },
+ "d219:1:5": {
+  "t": "to You"
+ },
+ "d219:1:6": {
+  "t": "and I turn"
+ },
+ "d219:1:7": {
+  "t": "my face (i.e., myself)"
+ },
+ "d219:1:8": {
+  "t": "to You"
+ },
+ "d219:1:9": {
+  "t": "and I have entrusted"
+ },
+ "d219:1:10": {
+  "t": "all my affairs"
+ },
+ "d219:1:11": {
+  "t": "to You"
+ },
+ "d219:1:12": {
+  "t": "with hope"
+ },
+ "d219:1:13": {
+  "t": "and with fear"
+ },
+ "d219:1:14": {
+  "t": "towards You"
+ },
+ "d219:1:15": {
+  "t": "and I have placed"
+ },
+ "d219:1:16": {
+  "t": "my back"
+ },
+ "d219:1:17": {
+  "t": "in Your protection"
+ },
+ "d219:1:18": {
+  "t": "there is no"
+ },
+ "d219:1:19": {
+  "t": "refuge"
+ },
+ "d219:1:20": {
+  "t": "and no"
+ },
+ "d219:1:21": {
+  "t": "place of escape"
+ },
+ "d219:1:22": {
+  "t": "from You"
+ },
+ "d219:1:23": {
+  "t": "except"
+ },
+ "d219:1:24": {
+  "t": "to You"
+ },
+ "d219:1:25": {
+  "t": "I believe"
+ },
+ "d219:1:26": {
+  "t": "in Your Book"
+ },
+ "d219:1:27": {
+  "t": "which"
+ },
+ "d219:1:28": {
+  "t": "You have revealed"
+ },
+ "d219:1:29": {
+  "t": "and in Your Prophet"
+ },
+ "d219:1:30": {
+  "t": "whom"
+ },
+ "d219:1:31": {
+  "t": "You have sent"
+ },
+ "d226:1:1": {
+  "t": "in Your name"
+ },
+ "d226:1:2": {
+  "t": "O my Lord"
+ },
+ "d226:1:3": {
+  "t": "I have placed"
+ },
+ "d226:1:4": {
+  "t": "my side (body)"
+ },
+ "d226:1:5": {
+  "t": "and by Your will"
+ },
+ "d226:1:6": {
+  "t": "I will raise it"
+ },
+ "d226:1:7": {
+  "t": "if"
+ },
+ "d226:1:8": {
+  "t": "You seize"
+ },
+ "d226:1:9": {
+  "t": "my soul"
+ },
+ "d226:1:10": {
+  "t": "then have mercy on it"
+ },
+ "d226:1:11": {
+  "t": "and if"
+ },
+ "d226:1:12": {
+  "t": "You return it"
+ },
+ "d226:1:13": {
+  "t": "then protect it"
+ },
+ "d226:1:14": {
+  "t": "as"
+ },
+ "d226:1:15": {
+  "t": "You protect"
+ },
+ "d226:1:16": {
+  "t": "with it"
+ },
+ "d226:1:17": {
+  "t": "Your servants"
+ },
+ "d226:1:18": {
+  "t": "the righteous"
+ },
+ "d227:1:1": {
+  "t": "Glory be to You"
+ },
+ "d227:1:2": {
+  "t": "O Allah"
+ },
+ "d227:1:3": {
+  "t": "my Lord"
+ },
+ "d227:1:4": {
+  "t": "by Your grace"
+ },
+ "d227:1:5": {
+  "t": "I place"
+ },
+ "d227:1:6": {
+  "t": "my side (body)"
+ },
+ "d227:1:7": {
+  "t": "and by Your will"
+ },
+ "d227:1:8": {
+  "t": "I take it up"
+ },
+ "d227:1:9": {
+  "t": "if"
+ },
+ "d227:1:10": {
+  "t": "You withhold"
+ },
+ "d227:1:11": {
+  "t": "my soul"
+ },
+ "d227:1:12": {
+  "t": "then forgive"
+ },
+ "d227:1:13": {
+  "t": "it"
+ },
+ "d227:1:14": {
+  "t": "and if"
+ },
+ "d227:1:15": {
+  "t": "You return it"
+ },
+ "d227:1:16": {
+  "t": "then protect it"
+ },
+ "d227:1:17": {
+  "t": "with that with which"
+ },
+ "d227:1:18": {
+  "t": "You protect"
+ },
+ "d227:1:19": {
+  "t": "with it"
+ },
+ "d227:1:20": {
+  "t": "Your servants"
+ },
+ "d227:1:21": {
+  "t": "the righteous"
+ },
+ "d237:1:1": {
+  "t": "O Allah"
+ },
+ "d237:1:2": {
+  "t": "All the praises are for You"
+ },
+ "d237:1:3": {
+  "t": "You are"
+ },
+ "d237:1:4": {
+  "t": "The light of the heavens and the earth"
+ },
+ "d237:2:1": {
+  "t": "And all the praises are for You"
+ },
+ "d237:2:2": {
+  "t": "You are"
+ },
+ "d237:2:3": {
+  "t": "The Sustainer of the heavens and the earth"
+ },
+ "d237:3:1": {
+  "t": "And all the praises are for You"
+ },
+ "d237:3:2": {
+  "t": "You are"
+ },
+ "d237:3:3": {
+  "t": "The Lord of the heavens and the earth"
+ },
+ "d237:3:4": {
+  "t": "And whatever is within them"
+ },
+ "d237:4:1": {
+  "t": "You are the Truth"
+ },
+ "d237:4:2": {
+  "t": "And Your promise is the Truth"
+ },
+ "d237:4:3": {
+  "t": "And Your speech is the Truth"
+ },
+ "d237:4:4": {
+  "t": "And meeting You is the Truth"
+ },
+ "d237:5:1": {
+  "t": "And Paradise is the Truth"
+ },
+ "d237:5:2": {
+  "t": "And Hellfire is the Truth"
+ },
+ "d237:5:3": {
+  "t": "And the Prophets are the Truth"
+ },
+ "d237:5:4": {
+  "t": "And the Hour is the Truth"
+ },
+ "d237:6:1": {
+  "t": "O Allah"
+ },
+ "d237:6:2": {
+  "t": "I submit to You"
+ },
+ "d237:6:3": {
+  "t": "And believe in You"
+ },
+ "d237:6:4": {
+  "t": "And depend upon You"
+ },
+ "d237:6:5": {
+  "t": "And turn to You"
+ },
+ "d237:7:1": {
+  "t": "And through You, I fight"
+ },
+ "d237:7:2": {
+  "t": "And through You, I judge"
+ },
+ "d237:7:3": {
+  "t": "So forgive me"
+ },
+ "d237:7:4": {
+  "t": "My past and future sins"
+ },
+ "d237:7:5": {
+  "t": "Those I did in secret and those I did in public"
+ },
+ "d237:8:1": {
+  "t": "You are my God"
+ },
+ "d237:8:2": {
+  "t": "There is no god but You"
+ },
+ "d239:1:1": {
+  "t": "a listener listened"
+ },
+ "d239:1:2": {
+  "t": "a listener"
+ },
+ "d239:1:3": {
+  "t": "to the praise"
+ },
+ "d239:1:4": {
+  "t": "of Allah"
+ },
+ "d239:1:5": {
+  "t": "and good"
+ },
+ "d239:1:6": {
+  "t": "His trial"
+ },
+ "d239:1:7": {
+  "t": "upon us"
+ },
+ "d239:1:8": {
+  "t": "O our Lord"
+ },
+ "d239:1:9": {
+  "t": "accompany us"
+ },
+ "d239:1:10": {
+  "t": "and bestow grace"
+ },
+ "d239:1:11": {
+  "t": "upon us"
+ },
+ "d239:1:12": {
+  "t": "seeking refuge"
+ },
+ "d239:1:13": {
+  "t": "in Allah"
+ },
+ "d239:1:14": {
+  "t": "from"
+ },
+ "d239:1:15": {
+  "t": "the Fire"
+ },
+ "d240:1:1": {
+  "t": "in the name"
+ },
+ "d240:1:2": {
+  "t": "of Allah"
+ },
+ "d240:1:3": {
+  "t": "I trust"
+ },
+ "d240:1:4": {
+  "t": "upon"
+ },
+ "d240:1:5": {
+  "t": "Allah"
+ },
+ "d240:1:6": {
+  "t": "there is no"
+ },
+ "d240:1:7": {
+  "t": "might"
+ },
+ "d240:1:8": {
+  "t": "and no"
+ },
+ "d240:1:9": {
+  "t": "power"
+ },
+ "d240:1:10": {
+  "t": "except"
+ },
+ "d240:1:11": {
+  "t": "by Allah"
+ },
+ "d241:1:1": {
+  "t": "O Allah"
+ },
+ "d241:1:2": {
+  "t": "indeed I"
+ },
+ "d241:1:3": {
+  "t": "seek refuge"
+ },
+ "d241:1:4": {
+  "t": "in You"
+ },
+ "d241:1:5": {
+  "t": "that"
+ },
+ "d241:1:6": {
+  "t": "I go astray"
+ },
+ "d241:1:7": {
+  "t": "or"
+ },
+ "d241:1:8": {
+  "t": "be led astray"
+ },
+ "d241:1:9": {
+  "t": "or"
+ },
+ "d241:1:10": {
+  "t": "I slip (into sin)"
+ },
+ "d241:1:11": {
+  "t": "or"
+ },
+ "d241:1:12": {
+  "t": "be made to slip"
+ },
+ "d241:1:13": {
+  "t": "or"
+ },
+ "d241:1:14": {
+  "t": "I oppress"
+ },
+ "d241:1:15": {
+  "t": "or"
+ },
+ "d241:1:16": {
+  "t": "be oppressed"
+ },
+ "d241:1:17": {
+  "t": "or"
+ },
+ "d241:1:18": {
+  "t": "I act ignorantly"
+ },
+ "d241:1:19": {
+  "t": "or"
+ },
+ "d241:1:20": {
+  "t": "ignorance be shown"
+ },
+ "d241:1:21": {
+  "t": "towards me"
+ },
+ "d251:1:1": {
+  "t": "Glory be"
+ },
+ "d251:1:2": {
+  "t": "to your Lord"
+ },
+ "d251:1:3": {
+  "t": "the Lord"
+ },
+ "d251:1:4": {
+  "t": "of might, honor"
+ },
+ "d251:1:5": {
+  "t": "above what"
+ },
+ "d251:1:6": {
+  "t": "they ascribe/describe"
+ },
+ "d251:2:1": {
+  "t": "and peace"
+ },
+ "d251:2:2": {
+  "t": "upon"
+ },
+ "d251:2:3": {
+  "t": "the messengers"
+ },
+ "d251:3:1": {
+  "t": "and praise"
+ },
+ "d251:3:2": {
+  "t": "be to Allah"
+ },
+ "d251:3:3": {
+  "t": "the Lord"
+ },
+ "d251:3:4": {
+  "t": "of all worlds"
+ },
+ "d252:1:1": {
+  "t": "Glory is to You"
+ },
+ "d252:1:2": {
+  "t": "O Allah"
+ },
+ "d252:1:3": {
+  "t": "and with Your praise"
+ },
+ "d252:1:4": {
+  "t": "I bear witness"
+ },
+ "d252:1:5": {
+  "t": "that"
+ },
+ "d252:1:6": {
+  "t": "there is no"
+ },
+ "d252:1:7": {
+  "t": "god"
+ },
+ "d252:1:8": {
+  "t": "except"
+ },
+ "d252:1:9": {
+  "t": "You"
+ },
+ "d252:1:10": {
+  "t": "I seek Your forgiveness"
+ },
+ "d252:1:11": {
+  "t": "and I repent"
+ },
+ "d252:1:12": {
+  "t": "to You"
+ },
+ "d253:1:1": {
+  "t": "O my Lord"
+ },
  "d253:1:2": {
-  "t": "Apportion for us"
+  "t": "forgive"
  },
  "d253:1:3": {
-  "t": "From Your fear"
+  "t": "me"
  },
  "d253:1:4": {
-  "t": "That"
+  "t": "and accept repentance"
  },
  "d253:1:5": {
-  "t": "Will come between"
+  "t": "upon me"
  },
  "d253:1:6": {
-  "t": "Us"
+  "t": "indeed You"
  },
  "d253:1:7": {
+  "t": "You are"
+ },
+ "d253:1:8": {
+  "t": "the Oft-Returning"
+ },
+ "d253:1:9": {
+  "t": "the Most Forgiving"
+ },
+ "d254:1:1": {
+  "t": "O Allah"
+ },
+ "d254:1:2": {
+  "t": "Apportion for us"
+ },
+ "d254:1:3": {
+  "t": "From Your fear"
+ },
+ "d254:1:4": {
+  "t": "That"
+ },
+ "d254:1:5": {
+  "t": "Will come between"
+ },
+ "d254:1:6": {
+  "t": "Us"
+ },
+ "d254:1:7": {
   "t": "And disobedience to You"
  },
- "d253:2:1": {
+ "d254:2:1": {
   "t": "And of obedience to You"
  },
- "d253:2:2": {
+ "d254:2:2": {
   "t": "That"
  },
- "d253:2:3": {
+ "d254:2:3": {
   "t": "Will bring us"
  },
- "d253:2:4": {
+ "d254:2:4": {
   "t": "By it"
  },
- "d253:2:5": {
+ "d254:2:5": {
   "t": "Your Paradise"
  },
- "d253:3:1": {
+ "d254:3:1": {
   "t": "And of certainty"
  },
- "d253:3:2": {
+ "d254:3:2": {
   "t": "That"
  },
- "d253:3:3": {
+ "d254:3:3": {
   "t": "Will make easy"
  },
- "d253:3:4": {
+ "d254:3:4": {
   "t": "By it"
  },
- "d253:3:5": {
+ "d254:3:5": {
   "t": "For us"
  },
- "d253:3:6": {
+ "d254:3:6": {
   "t": "The trials of the world"
  },
- "d253:4:1": {
+ "d254:4:1": {
   "t": "Grant us enjoyment"
  },
- "d253:4:2": {
+ "d254:4:2": {
   "t": "Of our hearing"
  },
- "d253:4:3": {
+ "d254:4:3": {
   "t": "And our seeing"
  },
- "d253:4:4": {
+ "d254:4:4": {
   "t": "And our strength"
  },
- "d253:4:5": {
+ "d254:4:5": {
   "t": "As long as You keep us alive"
  },
- "d253:4:6": {
+ "d254:4:6": {
   "t": "And make it"
  },
- "d253:4:7": {
+ "d254:4:7": {
   "t": "The inheritor of us"
  },
- "d253:5:1": {
+ "d254:5:1": {
   "t": "And make our vengeance"
  },
- "d253:5:2": {
+ "d254:5:2": {
   "t": "Upon those who"
  },
- "d253:5:3": {
+ "d254:5:3": {
   "t": "Have wronged us"
  },
- "d253:5:4": {
+ "d254:5:4": {
   "t": "And aid us"
  },
- "d253:5:5": {
+ "d254:5:5": {
   "t": "Against those who"
  },
- "d253:5:6": {
+ "d254:5:6": {
   "t": "Show enmity towards us"
  },
- "d253:6:1": {
+ "d254:6:1": {
   "t": "And do not make"
  },
- "d253:6:2": {
+ "d254:6:2": {
   "t": "Our affliction"
  },
- "d253:6:3": {
+ "d254:6:3": {
   "t": "In our religion"
  },
- "d253:6:4": {
+ "d254:6:4": {
   "t": "And do not make"
  },
- "d253:6:5": {
+ "d254:6:5": {
   "t": "This world"
  },
- "d253:6:6": {
+ "d254:6:6": {
   "t": "Our greatest concern"
  },
- "d253:6:7": {
+ "d254:6:7": {
   "t": "Nor the extent of our knowledge"
  },
- "d253:7:1": {
+ "d254:7:1": {
   "t": "And do not give power over us"
  },
- "d253:7:2": {
+ "d254:7:2": {
   "t": "Upon us"
  },
- "d253:7:3": {
+ "d254:7:3": {
   "t": "Those who"
  },
- "d253:7:4": {
+ "d254:7:4": {
   "t": "Will not have mercy on us"
- },
- "d257:1:1": {
-  "t": "হে আল্লাহ!"
- },
- "d257:1:2": {
-  "t": "আমাকে সাহায্য করুন"
- },
- "d257:1:3": {
-  "t": "উপর"
- },
- "d257:1:4": {
-  "t": "মৃত্যুর কঠিন মুহূর্তগুলি"
- },
- "d257:1:5": {
-  "t": "অথবা মৃত্যুর যন্ত্রণা"
  },
  "d258:1:1": {
   "t": "হে আল্লাহ!"
  },
  "d258:1:2": {
-  "t": "আমি আপনার কাছে প্রার্থনা করছি"
+  "t": "আমাকে সাহায্য করুন"
  },
  "d258:1:3": {
-  "t": "সঠিক পথনির্দেশনা"
+  "t": "উপর"
  },
  "d258:1:4": {
-  "t": "এবং তাকওয়া"
+  "t": "মৃত্যুর কঠিন মুহূর্তগুলি"
  },
  "d258:1:5": {
-  "t": "এবং পবিত্রতা (খারাপ চরিত্র থেকে)"
- },
- "d258:1:6": {
-  "t": "এবং ধনশালী হওয়া/মুক্তি"
+  "t": "অথবা মৃত্যুর যন্ত্রণা"
  },
  "d259:1:1": {
   "t": "হে আল্লাহ!"
  },
  "d259:1:2": {
-  "t": "হে আমাদের প্রতিপালক!"
+  "t": "আমি আপনার কাছে প্রার্থনা করছি"
  },
  "d259:1:3": {
-  "t": "আমাদের দান করুন"
+  "t": "সঠিক পথনির্দেশনা"
+ },
+ "d259:1:4": {
+  "t": "এবং তাকওয়া"
+ },
+ "d259:1:5": {
+  "t": "এবং পবিত্রতা (খারাপ চরিত্র থেকে)"
+ },
+ "d259:1:6": {
+  "t": "এবং ধনশালী হওয়া/মুক্তি"
  },
  "d260:1:1": {
-  "t": "O Allah"
+  "t": "হে আল্লাহ!"
  },
  "d260:1:2": {
-  "t": "indeed I"
+  "t": "হে আমাদের প্রতিপালক!"
  },
  "d260:1:3": {
-  "t": "seek refuge"
+  "t": "আমাদের দান করুন"
  },
- "d260:1:4": {
-  "t": "in You"
- },
- "d260:1:5": {
-  "t": "from"
- },
- "d260:1:6": {
-  "t": "the evil"
- },
- "d260:1:7": {
-  "t": "of what"
- },
- "d260:1:8": {
-  "t": "I have done"
- },
- "d260:1:9": {
-  "t": "and from"
- },
- "d260:1:10": {
-  "t": "the evil"
- },
- "d260:1:11": {
-  "t": "of what"
- },
- "d260:1:12": {
-  "t": "I have not done"
- },
- "d260:1:13": {
-  "t": "I did"
- },
- "d263:1:1": {
+ "d261:1:1": {
   "t": "O Allah"
  },
- "d263:1:2": {
-  "t": "Indeed, we"
+ "d261:1:2": {
+  "t": "indeed I"
  },
- "d263:1:3": {
-  "t": "We seek refuge"
+ "d261:1:3": {
+  "t": "seek refuge"
  },
- "d263:1:4": {
-  "t": "We seek refuge"
+ "d261:1:4": {
+  "t": "in You"
  },
- "d263:1:5": {
-  "t": "In You"
+ "d261:1:5": {
+  "t": "from"
  },
- "d263:1:6": {
-  "t": "From"
+ "d261:1:6": {
+  "t": "the evil"
  },
- "d263:1:7": {
-  "t": "The hardship of"
+ "d261:1:7": {
+  "t": "of what"
  },
- "d263:1:8": {
-  "t": "Trials (severe calamities)"
+ "d261:1:8": {
+  "t": "I have done"
  },
- "d263:1:9": {
-  "t": "And reaching"
+ "d261:1:9": {
+  "t": "and from"
  },
- "d263:1:10": {
-  "t": "A wretched state"
+ "d261:1:10": {
+  "t": "the evil"
  },
- "d263:1:11": {
-  "t": "And bad"
+ "d261:1:11": {
+  "t": "of what"
  },
- "d263:1:12": {
-  "t": "Fate/decree"
+ "d261:1:12": {
+  "t": "I have not done"
  },
- "d263:1:13": {
-  "t": "The malicious joy"
- },
- "d263:1:14": {
-  "t": "Of the enemies"
+ "d261:1:13": {
+  "t": "I did"
  },
  "d264:1:1": {
   "t": "O Allah"
  },
  "d264:1:2": {
-  "t": "Indeed, I"
+  "t": "Indeed, we"
  },
  "d264:1:3": {
-  "t": "Seek refuge"
+  "t": "We seek refuge"
  },
  "d264:1:4": {
-  "t": "In You"
+  "t": "We seek refuge"
  },
  "d264:1:5": {
-  "t": "From"
+  "t": "In You"
  },
  "d264:1:6": {
-  "t": "Evils"
+  "t": "From"
  },
  "d264:1:7": {
-  "t": "Of character"
+  "t": "The hardship of"
  },
  "d264:1:8": {
-  "t": "And actions"
+  "t": "Trials (severe calamities)"
  },
  "d264:1:9": {
-  "t": "And desires"
+  "t": "And reaching"
+ },
+ "d264:1:10": {
+  "t": "A wretched state"
+ },
+ "d264:1:11": {
+  "t": "And bad"
+ },
+ "d264:1:12": {
+  "t": "Fate/decree"
+ },
+ "d264:1:13": {
+  "t": "The malicious joy"
+ },
+ "d264:1:14": {
+  "t": "Of the enemies"
  },
  "d265:1:1": {
   "t": "O Allah"
  },
  "d265:1:2": {
-  "t": "forgive"
+  "t": "Indeed, I"
  },
  "d265:1:3": {
-  "t": "those of us who are living"
+  "t": "Seek refuge"
  },
  "d265:1:4": {
-  "t": "and those of us who are dead"
+  "t": "In You"
  },
  "d265:1:5": {
-  "t": "and our young"
+  "t": "From"
  },
  "d265:1:6": {
-  "t": "and our old"
+  "t": "Evils"
  },
  "d265:1:7": {
-  "t": "and our males"
+  "t": "Of character"
  },
  "d265:1:8": {
-  "t": "and our females"
+  "t": "And actions"
  },
  "d265:1:9": {
-  "t": "and those who are present"
- },
- "d265:1:10": {
-  "t": "and those who are absent"
- },
- "d265:1:11": {
-  "t": "O Allah"
- },
- "d265:1:12": {
-  "t": "whoever"
- },
- "d265:1:13": {
-  "t": "You give life to"
- },
- "d265:1:14": {
-  "t": "among us"
- },
- "d265:1:15": {
-  "t": "grant him life"
- },
- "d265:1:16": {
-  "t": "upon"
- },
- "d265:1:17": {
-  "t": "faith"
- },
- "d265:1:18": {
-  "t": "and whoever"
- },
- "d265:1:19": {
-  "t": "You take in death"
- },
- "d265:1:20": {
-  "t": "among us"
- },
- "d265:1:21": {
-  "t": "take him in death"
- },
- "d265:1:22": {
-  "t": "upon"
- },
- "d265:1:23": {
-  "t": "Islam"
- },
- "d265:1:24": {
-  "t": "O Allah"
- },
- "d265:1:25": {
-  "t": "do not"
- },
- "d265:1:26": {
-  "t": "withhold from us"
- },
- "d265:1:27": {
-  "t": "his reward"
- },
- "d265:1:28": {
-  "t": "and do not"
- },
- "d265:1:29": {
-  "t": "lead us astray"
- },
- "d265:1:30": {
-  "t": "after him"
+  "t": "And desires"
  },
  "d266:1:1": {
   "t": "O Allah"
  },
  "d266:1:2": {
-  "t": "Raise (the standing of)"
+  "t": "forgive"
  },
  "d266:1:3": {
-  "t": "Islam"
+  "t": "those of us who are living"
  },
  "d266:1:4": {
-  "t": "And the Muslims"
+  "t": "and those of us who are dead"
  },
- "d266:2:1": {
+ "d266:1:5": {
+  "t": "and our young"
+ },
+ "d266:1:6": {
+  "t": "and our old"
+ },
+ "d266:1:7": {
+  "t": "and our males"
+ },
+ "d266:1:8": {
+  "t": "and our females"
+ },
+ "d266:1:9": {
+  "t": "and those who are present"
+ },
+ "d266:1:10": {
+  "t": "and those who are absent"
+ },
+ "d266:1:11": {
   "t": "O Allah"
  },
- "d266:2:2": {
-  "t": "Raise (the standing of)"
+ "d266:1:12": {
+  "t": "whoever"
  },
- "d266:2:3": {
+ "d266:1:13": {
+  "t": "You give life to"
+ },
+ "d266:1:14": {
+  "t": "among us"
+ },
+ "d266:1:15": {
+  "t": "grant him life"
+ },
+ "d266:1:16": {
+  "t": "upon"
+ },
+ "d266:1:17": {
+  "t": "faith"
+ },
+ "d266:1:18": {
+  "t": "and whoever"
+ },
+ "d266:1:19": {
+  "t": "You take in death"
+ },
+ "d266:1:20": {
+  "t": "among us"
+ },
+ "d266:1:21": {
+  "t": "take him in death"
+ },
+ "d266:1:22": {
+  "t": "upon"
+ },
+ "d266:1:23": {
   "t": "Islam"
  },
- "d266:2:4": {
-  "t": "And the Muslims"
+ "d266:1:24": {
+  "t": "O Allah"
  },
- "d266:3:1": {
-  "t": "Degrade (the standing of)"
+ "d266:1:25": {
+  "t": "do not"
  },
- "d266:3:2": {
-  "t": "Shirk"
+ "d266:1:26": {
+  "t": "withhold from us"
  },
- "d266:3:3": {
-  "t": "And the Mushrikeen (polytheists)"
+ "d266:1:27": {
+  "t": "his reward"
  },
- "d266:4:1": {
-  "t": "And destroy"
+ "d266:1:28": {
+  "t": "and do not"
  },
- "d266:4:2": {
-  "t": "The enemies of the Deen"
+ "d266:1:29": {
+  "t": "lead us astray"
  },
- "d266:4:3": {
-  "t": "And protect"
- },
- "d266:4:4": {
-  "t": "The lands of Islam"
- },
- "d266:4:5": {
-  "t": "O Lord of the Worlds"
+ "d266:1:30": {
+  "t": "after him"
  },
  "d267:1:1": {
   "t": "O Allah"
  },
  "d267:1:2": {
-  "t": "Grant victory to"
+  "t": "Raise (the standing of)"
  },
  "d267:1:3": {
-  "t": "Your religion"
+  "t": "Islam"
  },
  "d267:1:4": {
-  "t": "And Your book"
+  "t": "And the Muslims"
  },
- "d267:1:5": {
-  "t": "And the Sunnah of Your Prophet"
+ "d267:2:1": {
+  "t": "O Allah"
  },
- "d267:1:6": {
-  "t": "And Your monotheist slaves"
+ "d267:2:2": {
+  "t": "Raise (the standing of)"
+ },
+ "d267:2:3": {
+  "t": "Islam"
+ },
+ "d267:2:4": {
+  "t": "And the Muslims"
+ },
+ "d267:3:1": {
+  "t": "Degrade (the standing of)"
+ },
+ "d267:3:2": {
+  "t": "Shirk"
+ },
+ "d267:3:3": {
+  "t": "And the Mushrikeen (polytheists)"
+ },
+ "d267:4:1": {
+  "t": "And destroy"
+ },
+ "d267:4:2": {
+  "t": "The enemies of the Deen"
+ },
+ "d267:4:3": {
+  "t": "And protect"
+ },
+ "d267:4:4": {
+  "t": "The lands of Islam"
+ },
+ "d267:4:5": {
+  "t": "O Lord of the Worlds"
  },
  "d268:1:1": {
-  "t": "That You grant victory"
+  "t": "O Allah"
  },
  "d268:1:2": {
-  "t": "To Islam"
+  "t": "Grant victory to"
  },
  "d268:1:3": {
-  "t": "And its followers"
+  "t": "Your religion"
  },
  "d268:1:4": {
-  "t": "Everywhere"
+  "t": "And Your book"
  },
- "d268:2:1": {
-  "t": "O Allah"
+ "d268:1:5": {
+  "t": "And the Sunnah of Your Prophet"
  },
- "d268:2:2": {
-  "t": "Grant victory to"
- },
- "d268:2:3": {
-  "t": "To Islam"
- },
- "d268:2:4": {
-  "t": "And its followers"
- },
- "d268:2:5": {
-  "t": "Everywhere"
- },
- "d268:3:1": {
-  "t": "O Allah"
- },
- "d268:3:2": {
-  "t": "Grant victory to"
- },
- "d268:3:3": {
-  "t": "To Islam"
- },
- "d268:3:4": {
-  "t": "And its followers"
- },
- "d268:3:5": {
-  "t": "Everywhere"
+ "d268:1:6": {
+  "t": "And Your monotheist slaves"
  },
  "d269:1:1": {
-  "t": "O Allah"
+  "t": "That You grant victory"
  },
  "d269:1:2": {
-  "t": "Indeed, they"
+  "t": "To Islam"
  },
  "d269:1:3": {
-  "t": "Are barefoot (without means of transport)"
+  "t": "And its followers"
  },
  "d269:1:4": {
-  "t": "So grant them transportation"
+  "t": "Everywhere"
  },
  "d269:2:1": {
   "t": "O Allah"
  },
  "d269:2:2": {
-  "t": "Indeed, they"
+  "t": "Grant victory to"
  },
  "d269:2:3": {
-  "t": "Are unclothed"
+  "t": "To Islam"
  },
  "d269:2:4": {
-  "t": "So clothe them"
+  "t": "And its followers"
+ },
+ "d269:2:5": {
+  "t": "Everywhere"
  },
  "d269:3:1": {
   "t": "O Allah"
  },
  "d269:3:2": {
-  "t": "Indeed, they"
+  "t": "Grant victory to"
  },
  "d269:3:3": {
-  "t": "Are hungry"
+  "t": "To Islam"
  },
  "d269:3:4": {
-  "t": "So feed them"
+  "t": "And its followers"
+ },
+ "d269:3:5": {
+  "t": "Everywhere"
  },
  "d270:1:1": {
-  "t": "Our Lord"
+  "t": "O Allah"
  },
  "d270:1:2": {
-  "t": "Pour forth"
+  "t": "Indeed, they"
  },
  "d270:1:3": {
-  "t": "Upon us"
+  "t": "Are barefoot (without means of transport)"
  },
  "d270:1:4": {
-  "t": "Patience"
+  "t": "So grant them transportation"
  },
  "d270:2:1": {
-  "t": "And make firm"
+  "t": "O Allah"
  },
  "d270:2:2": {
-  "t": "Our feet"
+  "t": "Indeed, they"
+ },
+ "d270:2:3": {
+  "t": "Are unclothed"
+ },
+ "d270:2:4": {
+  "t": "So clothe them"
  },
  "d270:3:1": {
-  "t": "And grant us victory"
+  "t": "O Allah"
  },
  "d270:3:2": {
-  "t": "Over"
+  "t": "Indeed, they"
  },
  "d270:3:3": {
+  "t": "Are hungry"
+ },
+ "d270:3:4": {
+  "t": "So feed them"
+ },
+ "d271:1:1": {
+  "t": "Our Lord"
+ },
+ "d271:1:2": {
+  "t": "Pour forth"
+ },
+ "d271:1:3": {
+  "t": "Upon us"
+ },
+ "d271:1:4": {
+  "t": "Patience"
+ },
+ "d271:2:1": {
+  "t": "And make firm"
+ },
+ "d271:2:2": {
+  "t": "Our feet"
+ },
+ "d271:3:1": {
+  "t": "And grant us victory"
+ },
+ "d271:3:2": {
+  "t": "Over"
+ },
+ "d271:3:3": {
   "t": "The disbelieving people"
  }
 }
