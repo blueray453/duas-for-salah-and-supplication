@@ -8452,6 +8452,8 @@ SD 4
 
 === Sleeping
 
+NOTE: SB 5362: recite "Subhan Allah' thirty three times, 'Al hamdulil-lah' thirty three times, and 'Allahu Akbar' thirty four times.
+
 [.reference]
 .When you go to your bed, perform the Wudu’ as you would perform for Salat. Then lie on your right side, then say
 JT 3574
