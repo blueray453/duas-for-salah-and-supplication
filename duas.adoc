@@ -473,37 +473,6 @@ Praise be to Allah who does not forget the one who remembers Him. Praise be to A
 == 40 Rabbana
 
 [.reference]
-Quran 2:32
-
-[.arabic-text]
-سُبْحَانَكَ لَا عِلْمَ لَنَا إِلَّا مَا عَلَّمْتَنَا ۖ إِنَّكَ أَنْتَ الْعَلِيمُ الْحَكِيمُ
-
-[.word-by-word]
---
-سُبْحَانَكَ - আপনি পবিত্র - Glory be to You
-لَا - নেই - no
-عِلْمَ - জ্ঞান - knowledge
-لَنَا - আমাদের জন্য - for us
-إِلَّا - ছাড়া - except
-مَا - যা - what
-عَلَّمْتَنَا - আপনি আমাদের শিক্ষা দিয়েছেন - You have taught us
-إِنَّكَ - নিশ্চয়ই আপনি - indeed You
-أَنْتَ - আপনি - You are
-الْعَلِيمُ - মহাজ্ঞানী - the All-Knowing
-الْحَكِيمُ - বিজ্ঞানময় - the All-Wise
---
-
-[.translation-bangla]
---
-আপনি পরম পবিত্র! আপনি আমাদেরকে যা শিক্ষা দিয়েছেন তদ্ব্যতীত আমাদের কোনই জ্ঞান নেই, নিশ্চয়ই আপনি মহাজ্ঞানী, বিজ্ঞানময়।
---
-
-[.translation-english]
---
-Glory be to You! We have no knowledge except what You have taught us. You are truly the All-Knowing, All-Wise.
---
-
-[.reference]
 Quran 2:127
 
 [.arabic-text]
@@ -1249,63 +1218,6 @@ Quran 20:114
 [.translation-english]
 --
 My Lord! Increase me in knowledge.
---
-
-[.reference]
-.In Distress
-Quran 21:83
-
-[.arabic-text]
-أَنِّي مَسَّنِيَ الضُّرُّ وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ
-
-[.word-by-word]
---
-أَنِّي - নিশ্চয়ই আমি - Indeed, I
-مَسَّنِيَ - আক্রান্ত হয়েছি - have been touched
-الضُّرُّ - দুঃখ-কষ্টে - with adversity
-وَأَنْتَ - এবং আপনি - and You are
-أَرْحَمُ - সর্বশ্রেষ্ঠ দয়ালু - the Most Merciful
-الرَّاحِمِينَ - দয়ালুদের মধ্যে - of the merciful
---
-
-[.translation-bangla]
---
-আমি দুঃখ কষ্টে পতিত হয়েছি, আপনিতো দয়ালুদের মধ্যে সর্বশ্রেষ্ঠ দয়ালু।
---
-
-[.translation-english]
---
-I have been touched with adversity, and You are the Most Merciful of the merciful.
---
-
-[.reference]
-.the Man of the Whale
-Quran 21:87
-
-[.arabic-text]
-لَا إِلَـٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ
-
-[.word-by-word]
---
-لَا - নেই - There is no
-إِلَـٰهَ - মা‘বূদ - god
-إِلَّا - ছাড়া - except
-أَنْتَ - আপনি - You
-سُبْحَانَكَ - আপনি পবিত্র, মহান - Glory be to You
-إِنِّي - নিশ্চয়ই আমি - Indeed, I
-كُنْتُ - ছিলাম - have been
-مِنَ - অন্তর্ভুক্ত - among
-الظَّالِمِينَ - সীমালংঘনকারীদের - the wrongdoers
---
-
-[.translation-bangla]
---
-আপনি ছাড়া কোন মা‘বূদ নেই; আপনি পবিত্র, মহান; আমিতো সীমালংঘনকারী।
---
-
-[.translation-english]
---
-There is no god ˹worthy of worship˺ except You. Glory be to You! I have certainly done wrong.
 --
 
 [.reference]
