@@ -9,22 +9,6 @@
 
 == Praise Allah Quran
 
-&&&&
-[.arabic-text]
---
---
-
-[.word-by-word]
---
---
-
-[.translation-bangla]
---
---
-
-[.translation-english]
-&&&&
-
 [.reference]
 Quran 1:1-4
 
@@ -4584,6 +4568,64 @@ NOTE: Fajr Prayer on Friday: Surah As-Sajdah (32). SAB 891
 NOTE: Friday Daytime: Surah Al-Kahf (Chapter 18) https://www.salafiri.com/kahf_friday/ Al-Sunan al-Kubra by al-Bayhaqi 5996
 
 == Regular Zikir
+
+NOTE: When Allah Subhanawatayala says: "Say", those are the ayahs for Zikir for me.
+
+[.reference]
+Quran 2:32
+
+[.arabic-text]
+--
+سُبْحَانَكَ لَا عِلْمَ لَنَا إِلَّا مَا عَلَّمْتَنَا إِنَّكَ أَنتَ الْعَلِيمُ الْحَكِيمُ
+--
+
+[.reference]
+Quran 21:87
+
+[.arabic-text]
+--
+لَا عِلْمَ لَنَا إِلَّا مَا عَلَّمْتَنَا إِنَّكَ أَنتَ الْعَلِيمُ الْحَكِيمُ
+--
+
+[.reference]
+Quran 3:26
+
+[.arabic-text]
+--
+اللَّهُمَّ مَالِكَ الْمُلْكِ تُؤْتِي الْمُلْكَ مَن تَشَاءُ وَتَنزِعُ الْمُلْكَ مِمَّن تَشَاءُ وَتُعِزُّ مَن تَشَاءُ وَتُذِلُّ مَن تَشَاءُ بِيَدِكَ الْخَيْرُ إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ
+--
+
+[.reference]
+Quran 3:173
+
+[.arabic-text]
+--
+حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ
+--
+
+[.reference]
+Quran 21:83
+
+[.arabic-text]
+--
+أَنِّي مَسَّنِيَ الضُّرُّ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ
+--
+
+[.reference]
+Quran 39:46
+
+[.arabic-text]
+--
+اللَّهُمَّ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ أَنتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِي مَا كَانُوا فِيهِ يَخْتَلِفُونَ
+--
+
+[.reference]
+Quran 40:44
+
+[.arabic-text]
+--
+أُفَوِّضُ أَمْرِي إِلَى اللَّهِ إِنَّ اللَّهَ بَصِيرٌ بِالْعِبَادِ
+--
 
 [.reference]
 .The Messenger of Allah ﷺ said to Fatimah (may Allah be pleased with her) What prevents you from listening to what I advise you to say when you enter the morning and when you enter the evening:
