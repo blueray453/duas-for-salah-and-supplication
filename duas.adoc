@@ -3475,6 +3475,35 @@ Hallowed be Allah and praise is due to Him according to the number of His creati
 --
 --
 
+[.reference]
+SM 2717
+
+[.arabic-text]
+--
+اللَّهُمَّ لَكَ أَسْلَمْتُ وَبِكَ آمَنْتُ وَعَلَيْكَ تَوَكَّلْتُ وَإِلَيْكَ أَنَبْتُ وَبِكَ خَاصَمْتُ اللَّهُمَّ إِنِّي أَعُوذُ بِعِزَّتِكَ لاَ إِلَهَ إِلاَّ أَنْتَ أَنْ تُضِلَّنِي أَنْتَ الْحَىُّ الَّذِي لاَ يَمُوتُ وَالْجِنُّ وَالإِنْسُ يَمُوتُونَ
+--
+
+[.word-by-word]
+--
+--
+
+[.translation-bangla]
+--
+--
+
+[.translation-computer-generated-bangla]
+--
+--
+
+[.translation-english]
+--
+--
+
+[.translation-computer-generated-english]
+--
+O Allah, to You I have submitted, in You I have believed, upon You I have relied, to You I have turned in repentance, and by You I have argued. O Allah, I seek refuge in Your Might—there is no deity except You—from Your leading me astray. You are the Ever-Living who never dies, while the jinn and humankind die.
+--
+
 == Istighfar
 
 [.reference]
@@ -7423,6 +7452,37 @@ O Allah, I have submitted my face (i.e., myself) to You, and I am under Your com
 --
 
 [.reference]
+.whenever you go to your bed (for sleeping) say, ... If you then die on that night, then you will die as a Muslim
+SAB 7488
+SAB 6313
+
+[.arabic-text]
+--
+اللَّهُمَّ أَسْلَمْتُ نَفْسِي إِلَيْكَ، وَوَجَّهْتُ وَجْهِي إِلَيْكَ وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَأَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَرَهْبَةً إِلَيْكَ، لاَ مَلْجَأَ وَلاَ مَنْجَا مِنْكَ إِلاَّ إِلَيْكَ، آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ
+--
+
+[.word-by-word]
+--
+--
+
+[.translation-bangla]
+--
+--
+
+[.translation-computer-generated-bangla]
+--
+--
+
+[.translation-english]
+--
+O Allah! I have surrendered myself over to you and have turned my face towards You, and leave all my affairs to You and depend on You and put my trust in You expecting Your reward and fearing Your punishment. There is neither fleeing from You nor refuge but with You. I believe in the Book (Qur'an) which You have revealed and in Your Prophet (Muhammad) whom You have sent.
+--
+
+[.translation-computer-generated-english]
+--
+--
+
+[.reference]
 .যখন তুমি শোয়ার বিছানায় যেতে চাও, তখন তুমি সালাতের অযূর মত অযূ করবে। এরপর ডান পাশের উপর কাত হয়ে শুয়ে পড়বে। আর এ দু’আ পড়বে। তোমার এ দু’আগুলো যেন তোমার এ রাতের সর্বশেষ কথা হয়
 SAB 6311
 
@@ -7476,7 +7536,7 @@ O Allah! I have submitted my face (i.e., myself) to You, entrusted all my affair
 --
 
 [.reference]
-.When you go to bed, perform ablution as is done for prayer
+.When you go to bed, perform ablution as is done for prayer, ... Make this as the last word of yours (when you go to sleep) and in case you die during that night, you would die upon Fitra (upon Islam).
 SM 2710a
 
 [.arabic-text]
