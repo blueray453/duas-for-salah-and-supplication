@@ -6127,6 +6127,7 @@ I seek refuge in the Perfect Words of Allah, which neither the righteous nor the
 [.reference]
 .Grade: Sahih (authentic) according to Al-Albani. Jibril (AS) taught
 Musnad Aḥmad 15460
+
 [.arabic-text]
 أَعُوذُ بِكَلِمَاتِ اللهِ التَّامَّةِ مِنْ شَرِّ مَا خَلَقَ وَذَرَأَ وَبَرَأَ وَمِنْ شَرِّ مَا يَنْزِلُ مِنَ السَّمَاءِ وَمِنْ شَرِّ مَا يَعْرُجُ فِيهَا وَمِنْ شَرِّ فِتَنِ اللَّيْلِ وَالنَّهَارِ وَمِنْ شَرِّ كُلِّ طَارِقٍ إِلَّا طَارِقًا يَطْرُقُ بِخَيْرٍ يَا رَحْمَنُ
 [.word-by-word]
@@ -6151,36 +6152,12 @@ I seek protection in the perfect words of Allah – which neither the upright no
 --
 
 [.reference]
-.No Grade: https://sunnah.com/malik/51 Khalid ibn al-Walid's nightmares
-Muwatta Malik Book 51, Hadith 1741
-[.arabic-text]
-أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ غَضَبِهِ وَعِقَابِهِ وَشَرِّ عِبَادِهِ وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُونِ
-[.word-by-word]
---
---
-
-[.translation-bangla]
---
---
-
-[.translation-computer-generated-bangla]
---
---
-
-[.translation-english]
---
-I seek refuge with the complete words of Allah from His anger and His punishment and the evil of His slaves, and from the evil suggestions of the shayatin and from their being present (at death).
---
-
-[.translation-computer-generated-english]
---
---
-
-[.reference]
 .No Grade: Kab al-Ahbar, jews would have made me into a donkey.
 Muwatta Malik Book 51, Hadith 1744
+
 [.arabic-text]
 أَعُوذُ بِوَجْهِ اللَّهِ الْعَظِيمِ الَّذِي لَيْسَ شَىْءٌ أَعْظَمَ مِنْهُ وَبِكَلِمَاتِ اللَّهِ التَّامَّاتِ الَّتِي لاَ يُجَاوِزُهُنَّ بَرٌّ وَلاَ فَاجِرٌ وَبِأَسْمَاءِ اللَّهِ الْحُسْنَى كُلِّهَا مَا عَلِمْتُ مِنْهَا وَمَا لَمْ أَعْلَمْ مِنْ شَرِّ مَا خَلَقَ وَبَرَأَ وَذَرَأَ
+
 [.word-by-word]
 --
 --
@@ -6203,10 +6180,40 @@ I seek refuge with the immense Face of Allah - there is nothing greater than it 
 --
 
 [.reference]
+.No Grade: https://sunnah.com/malik/51 Khalid ibn al-Walid's nightmares
+Muwatta Malik Book 51, Hadith 1741
+
+[.arabic-text]
+أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ غَضَبِهِ وَعِقَابِهِ وَشَرِّ عِبَادِهِ وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُونِ
+
+[.word-by-word]
+--
+--
+
+[.translation-bangla]
+--
+--
+
+[.translation-computer-generated-bangla]
+--
+--
+
+[.translation-english]
+--
+I seek refuge with the complete words of Allah from His anger and His punishment and the evil of His slaves, and from the evil suggestions of the shayatin and from their being present (at death).
+--
+
+[.translation-computer-generated-english]
+--
+--
+
+[.reference]
 .হাসান গরীব
 SD 3893
+
 [.arabic-text]
 أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ غَضَبِهِ وَشَرِّ عِبَادِهِ وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُونِ
+
 [.word-by-word]
 --
 --

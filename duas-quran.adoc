@@ -1216,6 +1216,14 @@ Quran 2:32
 --
 
 [.reference]
+Quran 2:214
+
+[.arabic-text]
+--
+إِنَّ نَصْرَ اللَّهِ قَرِيبٌ
+--
+
+[.reference]
 Quran 21:87
 
 [.arabic-text]
