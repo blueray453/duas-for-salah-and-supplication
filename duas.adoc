@@ -1719,7 +1719,6 @@ SM 588a
 SM 590
 SD 983
 SD 1542
-SAB 832, 833
 JT 3494
 SAN 5512
 SAN 2063
@@ -1758,6 +1757,65 @@ SAN 2063
 [.translation-english]
 --
 O Allah! I seek refuge with Thee from the torment of the Hell, from the torment of the grave, from the trial of life and death and from the evil of the trial of Masih al-Dajjal
+--
+
+[.reference]
+SAB 832, 833
+SM 589
+
+[.arabic-text]
+--
+اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْمَأْثَمِ وَالْمَغْرَمِ
+--
+
+[.word-by-word]
+--
+--
+
+[.translation-bangla]
+--
+--
+
+[.translation-computer-generated-bangla]
+--
+--
+
+[.translation-english]
+--
+O Allah, I seek refuge with You from sins and from debt
+--
+
+[.translation-computer-generated-english]
+--
+--
+
+[.reference]
+SAN 1307
+
+[.arabic-text]
+--
+اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ مَا عَمِلْتُ وَمِنْ شَرِّ مَا لَمْ أَعْمَلْ
+--
+
+[.word-by-word]
+--
+--
+
+[.translation-bangla]
+--
+--
+
+[.translation-computer-generated-bangla]
+--
+--
+
+[.translation-english]
+--
+O Allah, I seek refuge with You from the evil of that which I have done, and the evil of that which I have not done.
+--
+
+[.translation-computer-generated-english]
+--
 --
 
 [.reference]
@@ -2664,6 +2722,7 @@ SIM 928
 
 [.reference]
 AAM 690
+SD 1522
 
 [.arabic-text]
 اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ، وَشُكْرِكَ، وَحُسْنِ عِبَادَتِكَ
