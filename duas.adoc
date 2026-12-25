@@ -5681,6 +5681,35 @@ I seek refuge with Allah and with His Power from the evil that I find and that I
 NOTE: We feel distress when we *perceive a situation as a threat and feel we cannot cope with the pressure*, which can stem from events like job loss, financial difficulties, relationship problems, trauma, or a physical or mental health condition. Distress can also be a prolonged, overwhelming version of stress that disrupts our daily life, leading to feelings of being overwhelmed, anxious, sad, or hopeless.
 
 [.reference]
+SAB 7426
+
+[.arabic-text]
+--
+لاَ إِلَهَ إِلاَّ اللَّهُ الْعَلِيمُ الْحَلِيمُ لاَ إِلَهَ إِلاَّ اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ لاَ إِلَهَ إِلاَّ اللَّهُ رَبُّ السَّمَوَاتِ وَرَبُّ الأَرْضِ رَبُّ الْعَرْشِ الْكَرِيمِ
+--
+
+[.word-by-word]
+--
+--
+
+[.translation-bangla]
+--
+--
+
+[.translation-computer-generated-bangla]
+--
+--
+
+[.translation-english]
+--
+--
+
+[.translation-computer-generated-english]
+--
+There is no god worthy of worship except Allah, the All-Knowing, the Forbearing. There is no god worthy of worship except Allah, Lord of the Great Throne. There is no god worthy of worship except Allah, Lord of the heavens and Lord of the earth, Lord of the Noble Throne.
+--
+
+[.reference]
 .যখন কোন বিষয় চিন্তিত করে তুলত
 JT 3524
 JT 3525
@@ -6624,6 +6653,36 @@ O Allah! I ask guidance from Your knowledge, And Power from Your Might and I ask
 [.translation-computer-generated-english]
 --
 O Allah, I seek Your guidance through Your knowledge, and I seek ability through Your power, and I ask You from Your immense bounty. Indeed, You are capable, and I am not. You know, and I do not, and You are the Knower of the unseen. O Allah, if You know that this matter is good for me in my religion, my livelihood, and the outcome of my affairs, then decree it for me, make it easy for me, and bless me in it. But if You know that this matter is bad for me in my religion, my livelihood, and the outcome of my affairs, then turn it away from me and turn me away from it, and decree for me what is good wherever it may be, and make me content with it.
+--
+
+[.reference]
+.you will be forgiven, even though you are already forgiven
+Musnad Ahmad 1363
+
+[.arabic-text]
+--
+لَا إِلَهَ إِلَّا اللَّهُ الْعَلِيُّ الْعَظِيمُ لَا إِلَهَ إِلَّا هُوَ الْحَلِيمُ الْكَرِيمُ سُبْحَانَ اللَّهِ رَبِّ الْعَرْشِ الْعَظِيمِ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ
+--
+
+[.word-by-word]
+--
+--
+
+[.translation-bangla]
+--
+--
+
+[.translation-computer-generated-bangla]
+--
+--
+
+[.translation-english]
+--
+There is no god but Allah, Most High, the Almighty; there is no god but Him, the most Forbearing the Most Generous; glory be to Allah, Lord of the Mighty Throne; praise be to Allah, Lord of the Worlds.
+--
+
+[.translation-computer-generated-english]
+--
 --
 
 == Masnoon Dua
