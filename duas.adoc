@@ -2050,6 +2050,23 @@ O Allah! Indeed, I ask You for the ability to do good deeds, to avoid evil deeds
 --
 
 [.reference]
+SAN 1303
+AAM 690
+SD 1522
+
+[.arabic-text]
+رَبِّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ
+
+[.word-by-word]
+--
+--
+
+[.translation-english]
+--
+My Lord, help me to remember You, give thanks to You and worship You well.
+--
+
+[.reference]
 SD 985
 SAN 1301
 
@@ -2749,24 +2766,6 @@ SIM 928
 ذَا (dha) – যার
 الْجَلاَلِ (al-jalal) – মহিমা
 وَالإِكْرَامِ (wal-ikram) – এবং সম্মান
---
-
-[.reference]
-AAM 690
-SD 1522
-
-[.arabic-text]
-اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ، وَشُكْرِكَ، وَحُسْنِ عِبَادَتِكَ
-
-[.word-by-word]
---
-اللَّهُمَّ (Allahumma) – হে আল্লাহ
-أَعِنِّي (a'inni) – আমাকে সাহায্য করুন
-عَلَى (ala) – উপর
-ذِكْرِكَ (dhikrika) – আপনার স্মরণে
-وَشُكْرِكَ (wa shukrika) – এবং আপনার কৃতজ্ঞতায়
-وَحُسْنِ (wa husni) – এবং উত্তম
-عِبَادَتِكَ (ibadatika) – আপনার ইবাদতে
 --
 
 [.reference]
